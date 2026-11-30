@@ -1,0 +1,24 @@
+services:
+  recorder:
+    build: .
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 2m
+    env_file: .env
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    volumes:
+      - recorder-data:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+volumes:
+  recorder-data:

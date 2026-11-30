@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rika-market-recorder"
+version = "0.1.0"
+description = "Loss-aware, rate-limit-compliant prediction-market order-book recorder"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "aiohttp>=3.10,<4",
+  "azure-storage-blob>=12.24,<13",
+  "orjson>=3.10,<4",
+  "pyarrow>=18,<22",
+  "python-socketio[asyncio_client]>=5.11,<6",
+  "zstandard>=0.23,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<10",
+  "pytest-asyncio>=0.25,<2",
+  "ruff>=0.9,<1",
+]
+convergence = [
+  "hnswlib>=0.8,<1",
+  "numpy>=2,<3",
+]
+
+[project.scripts]
+rika-recorder = "rika_pipeline.cli:main"
+rika-wallet-index = "rika_pipeline.wallets.cli:main"
+rika-convergence = "rika_pipeline.convergence_cli:main"
+rika-convergence-backfill = "rika_pipeline.convergence_backfill:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rika_pipeline"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

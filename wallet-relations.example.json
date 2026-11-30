@@ -1,0 +1,17 @@
+[
+  {
+    "relation_id": "replace-with-canonical-claim-id",
+    "kind": "subset",
+    "status": "candidate",
+    "payload": {
+      "antecedent": {
+        "yes_token_id": "FRANCE_WINS_YES_TOKEN",
+        "no_token_id": "FRANCE_WINS_NO_TOKEN"
+      },
+      "consequent": {
+        "yes_token_id": "FRANCE_SCORES_YES_TOKEN",
+        "no_token_id": "FRANCE_SCORES_NO_TOKEN"
+      }
+    }
+  }
+]

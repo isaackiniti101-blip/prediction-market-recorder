@@ -1,0 +1,8 @@
+[
+  {
+    "candidate_id": "replace-with-semantic-candidate-id",
+    "verdict": "certified",
+    "reviewed_by": "reviewer-key-or-local-committee-id",
+    "attestation": "Exact source versions, resolution windows, sources, and counterexamples reviewed"
+  }
+]

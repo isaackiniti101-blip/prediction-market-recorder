@@ -1,0 +1,4205 @@
+{
+  "version": 1,
+  "markets": [
+    {
+      "market_id": "0x0054f940229f7abe798d733770ab357a254a710f02192e6b338108b2eeec92fa",
+      "asset_ids": [
+        "34586307325999104308904745511421989579712822910289940086509998815187066544992",
+        "21981617893160687518594598014155452773137177154479951147777318280307828989935"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $900 in July?",
+        "slug": "will-ethereum-dip-to-900-in-july-2026-757",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 6987.923,
+        "liquidity": 57636.67588,
+        "volume_total": 43872.59857799998,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee",
+      "asset_ids": [
+        "9894510651052373088408067031031513212801618531203062911959630395716258202132",
+        "20326394798700413571801660749437036272627203479853632032510011746755865615562"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+        "slug": "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 10978.016328000002,
+        "liquidity": 98092.7941,
+        "volume_total": 3559603.7926409952,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x02deb9538f5c123373adaa4ee6217b01745f1662bc902e46ac92f3fe6f8741e8",
+      "asset_ids": [
+        "93694900555669388759405753550770573998169287228984912881955464376232163096213",
+        "55119388124180116303253993098894090042427725500010038140578121972388485050538"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin hit $150k by December 31, 2026?",
+        "slug": "will-bitcoin-hit-150k-by-december-31-2026",
+        "event_id": "36173",
+        "event_slug": "when-will-bitcoin-hit-150k",
+        "event_title": "When will Bitcoin hit $150k?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 2786.3896809999997,
+        "liquidity": 102932.86073,
+        "volume_total": 2669878.2293469636,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x04af67e0ee8a74f6f2d615e27b4ec8fc44a912529fc658b67fc5ed723c55ca4f",
+      "asset_ids": [
+        "114502643453534675945079410008851382814148110558964171333057947745886976805766",
+        "6794420506813808286182518319918984217810484683112170109539312814731199466717"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,500 in July?",
+        "slug": "will-ethereum-dip-to-1500-in-july-2026-446-668",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 8504.550558,
+        "liquidity": 39031.85139,
+        "volume_total": 144525.9663229997,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x05c27d99b4d717289e723d462b19005f9a10b80f4e80934e0534354178522b42",
+      "asset_ids": [
+        "14319929459737863017878091725499205938121281344306018860630477453360771232676",
+        "70628568726167878559985758636868768462808194105275732146114834251936709802613"
+      ],
+      "metadata": {
+        "question": "Will XRP reach $1.80 in July?",
+        "slug": "will-xrp-reach-1pt8-in-july-2026",
+        "event_id": "655633",
+        "event_slug": "what-price-will-xrp-hit-in-july-2026",
+        "event_title": "What price will XRP hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 6961.601483,
+        "liquidity": 14493.88795,
+        "volume_total": 20736.739258,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0x05e810bb49295ec41ca9ce1b9918feb2acc8a6c49be228fd790e06c0a6a29b76",
+      "asset_ids": [
+        "17876209501630951861153059053573867337870649098067095391167558103834108298456",
+        "15882075396564076033758656708896785465817630075510573646724793614930870214534"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $1,600 on July 21?",
+        "slug": "ethereum-above-1600-on-july-21-2026",
+        "event_id": "703237",
+        "event_slug": "ethereum-above-on-july-21-2026",
+        "event_title": "Ethereum above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 846.154009,
+        "liquidity": 55713.45462,
+        "volume_total": 1979.2549920000001,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x06e5478bd9052c19fc7463ee4fa164948310f48c0cc1df05e312077bbba5e90d",
+      "asset_ids": [
+        "17543443874603102773870035939503962160674594506978288762449328723650964802540",
+        "12023915225121598294095819109757031770683593618804863730859503106741995867293"
+      ],
+      "metadata": {
+        "question": "Will Solana reach $160 in July?",
+        "slug": "will-solana-reach-160-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 10000.0,
+        "liquidity": 65148.04962,
+        "volume_total": 52162.415433999995,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x0b60cb2f1895f027f8c80f58bd2fbeeb3c004d1a7f35768e7623152a6cf21c80",
+      "asset_ids": [
+        "49930632272137256332809809548664639508588997461847210659134209382426374573147",
+        "88111355844276409341791118985767906075288257509221894299291994318314807609949"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $69,000 on July 20?",
+        "slug": "will-bitcoin-reach-69k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 6127.702435,
+        "liquidity": 19856.29351,
+        "volume_total": 6127.702434999999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x0b8d41ed5dfa4237974d036cc2d97d6bcd71fe019643ca768fc89d39a95a0298",
+      "asset_ids": [
+        "78110882579935406077620107974875638819691496048050229434653317290858607204068",
+        "23935500692455926606234201162836521597831119824896814263717550405112459764112"
+      ],
+      "metadata": {
+        "question": "Will the price of XRP be above $1.20 on July 24?",
+        "slug": "xrp-above-1pt2-on-july-24-2026",
+        "event_id": "714157",
+        "event_slug": "xrp-above-on-july-24-2026",
+        "event_title": "XRP above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 2475.0,
+        "liquidity": 15712.97238,
+        "volume_total": 2475.0,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0x0d36f9ac102302aeaa4dc9ea2bb4f5310867f2fdc305c14f8393f11f128e5236",
+      "asset_ids": [
+        "61953707735811854406405289794645503092581692208032068990452861009067908472236",
+        "34171315113688516357825642965858395792678794163934186543327789629306930261754"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $66,000 on July 20?",
+        "slug": "will-bitcoin-reach-66k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 34593.304539000004,
+        "liquidity": 12361.38738,
+        "volume_total": 34593.304539000004,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x0ed949b82ca74b949834954468fbc428de94084c77747dda872ccb94037d85bb",
+      "asset_ids": [
+        "87129115149767673565457050785404076355220726930374935409616442719695522595498",
+        "73745529623911020474308272908794827116047152947603862680907655749992314502051"
+      ],
+      "metadata": {
+        "question": "Will Solana dip to $60 in July?",
+        "slug": "will-solana-dip-to-60-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 2838.5100130000005,
+        "liquidity": 12685.38749,
+        "volume_total": 90746.55817699996,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x0fa3f46106ee60aaa8ad5e5fb272bdbc68ea66dd8ee1872949202713132417b6",
+      "asset_ids": [
+        "46221760650929434293387500622296253635368680333363139519213166820260925471312",
+        "83910780434759577905594041168662106474379907147462663798795913006485258140834"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $2,000 on July 22?",
+        "slug": "ethereum-above-2000-on-july-22-2026",
+        "event_id": "706871",
+        "event_slug": "ethereum-above-on-july-22-2026",
+        "event_title": "Ethereum above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 1636.491329,
+        "liquidity": 17971.07052,
+        "volume_total": 1990.564404,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x11f986d9b53dea469e52c18b7adcb03f68241672724c8c732baa8a15c416b801",
+      "asset_ids": [
+        "25646031625531697256848588449602210951606145673329131031978055800414565566987",
+        "56789289767866714549490992544828513122356500089553133370044901394606964711203"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $68,000 July 20-26?",
+        "slug": "will-bitcoin-reach-68k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 3660.673355,
+        "liquidity": 12001.1468,
+        "volume_total": 3660.6733549999994,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x1239389645c8a73b170b78ef3a83d69b6cf1d2711d412829ea8836660b08fc93",
+      "asset_ids": [
+        "27201221676173593121678787264361008606480627771007041356248031697735484721466",
+        "36452998529349325427775896197542954466076820131251505400349046929712654983843"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $85,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-85000-by-december-31-2026-from-june-8",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 12943.224633,
+        "liquidity": 18142.5365,
+        "volume_total": 107811.54469100002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x13dae092813125bf5e892a59dac2154e0fdb6aff600a3996ed0ab3b07d68e683",
+      "asset_ids": [
+        "74462846001112551889381594844341180152175754734494528262426578934481198187772",
+        "93537534336976911376080272006066169933370066189702813520573599340790164491664"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $77,500 in July?",
+        "slug": "will-bitcoin-reach-77pt5k-in-july-2026",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 22410.58303,
+        "liquidity": 91017.14562,
+        "volume_total": 566536.6634590002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x14275baafe77e4b46f7912c9491cd7ce7c81f7042a78350c0abc1ac6d86ad47e",
+      "asset_ids": [
+        "113115396716252980128094315017846612721146570498813442288798186651512160217145",
+        "99703233792346042727878321404396975404287643710079401765661909164094450093587"
+      ],
+      "metadata": {
+        "question": "Will XRP reach $1.40 in July?",
+        "slug": "will-xrp-reach-1pt4-in-july-2026",
+        "event_id": "655633",
+        "event_slug": "what-price-will-xrp-hit-in-july-2026",
+        "event_title": "What price will XRP hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 1637.921561,
+        "liquidity": 11388.61495,
+        "volume_total": 32584.763017000005,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0x14ea3802ada17265002bff37ddc4ea65014d3e37cb80ef2ea8aa2f588a5f78bc",
+      "asset_ids": [
+        "20767774629957089451380232064378889923796792339033424837473107341428141867152",
+        "110392912114474015215799989316265603068880491141189415130753215877084979700406"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $62,500 in July?",
+        "slug": "will-bitcoin-dip-to-62pt5k-in-july-2026-from-july-14",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 63939.23688300001,
+        "liquidity": 32734.05678,
+        "volume_total": 176320.5898700001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x18076e7d0f58a52d3d4f311d0456306edf16d1873cf5eef27d3ff044153e9576",
+      "asset_ids": [
+        "102959890468928530190954086704155483076852880798676895426376704430618826404382",
+        "28476986359136076319657791569918838578469356102120317109012208839383264384477"
+      ],
+      "metadata": {
+        "question": "Bitcoin all time high by December 31, 2026?",
+        "slug": "bitcoin-all-time-high-by-december-31-2026",
+        "event_id": "106811",
+        "event_slug": "bitcoin-all-time-high-by",
+        "event_title": "Bitcoin all time high by ___?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 12438.457769,
+        "liquidity": 138811.32487,
+        "volume_total": 1469897.491159999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x188f030c547515a5c37573401e7ce0dbcc00361d085b8944c330c65b56e9f0c2",
+      "asset_ids": [
+        "5623083412111926262440904907793868236089862730355848186750307169911865985640",
+        "20247607932779191236275602678545214808145784088045721446141969496046883059651"
+      ],
+      "metadata": {
+        "question": "Bitcoin above 65,600 on July 20, 12PM ET?",
+        "slug": "bitcoin-above-65600-on-july-20-2026-12pm-et",
+        "event_id": "725601",
+        "event_slug": "bitcoin-above-on-july-20-2026-12pm-et",
+        "event_title": "Bitcoin above ___ on July 20, 12PM ET?",
+        "end_date": "2026-07-20T16:00:00Z",
+        "volume_24h": 6750.753248,
+        "liquidity": 5246.41159,
+        "volume_total": 6750.753248,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x19cf604466a258c0f59968782c314c44f5b105673734587a2bbb91fe299b8cdf",
+      "asset_ids": [
+        "89059145723176176622743483990329673561784730228124097361969726761471412272279",
+        "101531769901730618803481984631211656432104129588180413577793334627717530629016"
+      ],
+      "metadata": {
+        "question": "Will the price of Solana be above $70 on July 22?",
+        "slug": "solana-above-70-on-july-22-2026",
+        "event_id": "706907",
+        "event_slug": "solana-above-on-july-22-2026",
+        "event_title": "Solana above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 2692.66298,
+        "liquidity": 11292.50854,
+        "volume_total": 2692.66298,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x1a76f4fe42919075b4021360354351cd6dcf3b60704540620a675595dcb3a8cf",
+      "asset_ids": [
+        "96615926912392165973350824108930985779004321517468745167279234469340743276000",
+        "64181675945626372952323128821772321053980258638788461732824523478139203605986"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $74,000 on July 21?",
+        "slug": "bitcoin-above-74k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 12810.136665,
+        "liquidity": 105779.43268,
+        "volume_total": 52655.111182,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x1ad60e2ef2de5edcff07c9a4132c6d07e8a4d7ce9aa035760e1b9b59bef55c3d",
+      "asset_ids": [
+        "50720917088768127441365320993043682656735716728175622953287687394220059919910",
+        "67416700487828837017669227138523205931848036184878961912065716676185642164577"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $66,000 and $68,000 on July 21?",
+        "slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-july-21-2026",
+        "event_id": "703238",
+        "event_slug": "bitcoin-price-on-july-21-2026",
+        "event_title": "Bitcoin price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 1318.716186,
+        "liquidity": 18380.0975,
+        "volume_total": 2203.6020590000003,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x1bcafacb6968f1d6c7870e50c20a430cff5f8b26b6c28e5f3ec43e9e53432950",
+      "asset_ids": [
+        "36451099757293614596210499895243118570245326782086861571491344025336767866463",
+        "74371598227192039230864864147412439830608766538169502991044005561772842989297"
+      ],
+      "metadata": {
+        "question": "Will Microstrategy announce a Bitcoin purchase July 14-20?",
+        "slug": "will-microstrategy-announce-a-bitcoin-purchase-july-14-20",
+        "event_id": "697587",
+        "event_slug": "will-microstrategy-announce-a-bitcoin-purchase-july-14-20",
+        "event_title": "Will Microstrategy announce a Bitcoin purchase July 14-20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 5216.011317,
+        "liquidity": 13548.22561,
+        "volume_total": 5829.214709999999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x1cd969df6c58ec03ac7ec18ef3651b8f8c0462e9309d9d1a43dc4394188a2ec6",
+      "asset_ids": [
+        "24519670358626973717870208524158065677992886487020745841895581305022762587368",
+        "106176752462992424718313307952958072676282184457973061735870399686800593508924"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $66,000 on July 21?",
+        "slug": "bitcoin-above-66k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 33236.82211499999,
+        "liquidity": 24221.7006,
+        "volume_total": 48517.69947300001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x1cdf6e0527177e18f6d020f71a5fc9904ff0f7c11f4c24be99f11e7490e5c278",
+      "asset_ids": [
+        "80620249966880218168993224512752308452881915478015421983634708974851409103018",
+        "51585617649608742304600768095578344278528628920474808604503845900950764623320"
+      ],
+      "metadata": {
+        "question": "Will XRP reach $3.00 in July?",
+        "slug": "will-xrp-reach-3-in-july-2026",
+        "event_id": "655633",
+        "event_slug": "what-price-will-xrp-hit-in-july-2026",
+        "event_title": "What price will XRP hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 16717.006595,
+        "liquidity": 99836.30546,
+        "volume_total": 270241.83202899987,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "asset_ids": [
+        "4255890554350661695724949176183233033027635903850796430457642328613772591960",
+        "69924622127743346860742491804606293768199148137604178160078893238641086573607"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+        "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 9438.028788,
+        "liquidity": 50319.6447,
+        "volume_total": 1246119.392043001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x203062282afa417366f79630df308915cb1cfde21140882c857d1b182e688cf8",
+      "asset_ids": [
+        "21196962882136293715380419351416840724105453790428308164382348356592940163055",
+        "23999901732830105294392648967783826674756822917328560084743681017122752207033"
+      ],
+      "metadata": {
+        "question": "Will Coinbase Global, Inc. (COIN) hit (LOW) $152.50 Week of July 20 2026?",
+        "slug": "will-coin-dip-to-152-50-by-july-20-2026",
+        "event_id": "715281",
+        "event_slug": "will-coin-hit-week-of-july-20-2026",
+        "event_title": "What will Coinbase Global, Inc. (COIN) hit Week of July 20 2026?",
+        "end_date": "2026-07-24T20:00:00Z",
+        "volume_24h": 1234.499837,
+        "liquidity": 1531.4127,
+        "volume_total": 1234.4998369999998,
+        "crypto_matches": [
+          "coinbase"
+        ]
+      }
+    },
+    {
+      "market_id": "0x20bf5260c42b050d41bf4605b90e6972b77cb98ee855c3dad7c3660965210002",
+      "asset_ids": [
+        "75029600465344904509080489313608973285497076299809651382082172986766337616532",
+        "46713204375171769932395784766265408715951379922721530452072500420912133594823"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $62,000 on July 25?",
+        "slug": "bitcoin-above-62k-on-july-25-2026",
+        "event_id": "717846",
+        "event_slug": "bitcoin-above-on-july-25-2026",
+        "event_title": "Bitcoin above ___ on July 25?",
+        "end_date": "2026-07-25T16:00:00Z",
+        "volume_24h": 1232.796374,
+        "liquidity": 15560.7139,
+        "volume_total": 1355.8551940000002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x2106d7c8ef162d425e9d70706fb87a7ee0992f33c1f4e68457cd109c45855daf",
+      "asset_ids": [
+        "66350640579050372165124520588936476341820635848128061622702142342526898137885",
+        "91349426536473341472396950667988584323016085405499092844939105892689673932206"
+      ],
+      "metadata": {
+        "question": "Will Solana reach $150 in July?",
+        "slug": "will-solana-reach-150-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 1446.664,
+        "liquidity": 47811.15961,
+        "volume_total": 12904.827498000017,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x23f3e240432c92d20b3b34df158eebd3e3a097621a4a5d385fe8ea39642a833d",
+      "asset_ids": [
+        "75755738187128977189118944712780306639080445415302757761104091362338786697818",
+        "3632741980012575570082178012744087199853378621796679973116806769704393218124"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $68,000 on July 21?",
+        "slug": "bitcoin-above-68k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 68351.561123,
+        "liquidity": 27632.35746,
+        "volume_total": 76249.22143100003,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x23fb92bb72604ff35bfe591b5506de47f1bf6632ed55c388baa4843118bf69fc",
+      "asset_ids": [
+        "59683974246799525831244219921114455736275705032978487912646746315061494194144",
+        "70122788609892424446260879453076905532394571305671141089347818483236318197772"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $20,000 by December 31, 2026?",
+        "slug": "will-bitcoin-dip-to-20000-by-december-31-2026-121-885-178-397-354-236-731-159",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 15208.931798000001,
+        "liquidity": 76771.96328,
+        "volume_total": 489324.6508730007,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x260c18d84679f93ed3ed5ae35734ad365a851471a80ccb8c31e4267002631e1f",
+      "asset_ids": [
+        "19805706153071685873752016563517932599594703046578870371188337374397077160789",
+        "88695892494874900728731436914800945230091384421802760565168322347708518082251"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $67,000 on July 20?",
+        "slug": "will-bitcoin-reach-67k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 41877.94891,
+        "liquidity": 13523.64906,
+        "volume_total": 41877.94890999999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x271effd2e27e34be12cc6f2f20f1cc08451228987cb86024f4788770c4926ab8",
+      "asset_ids": [
+        "7031771287884534613207969119544318397014289784960494668913073043570491692832",
+        "920300549339874359832736274421193012528992323354057103491588268644204283936"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $66,000 July 20-26?",
+        "slug": "will-bitcoin-reach-66k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 5086.701223,
+        "liquidity": 13392.1297,
+        "volume_total": 5086.701223,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x27aa56bb5f4da2707664ee444688535d4aeb56658917cc601b179cc5cf743dc7",
+      "asset_ids": [
+        "61620798424197287185487463496750314889156915477098957156678536988992650384781",
+        "96094307923796219042245908993292840128557622648587676088102910708661261819189"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,800 on July 20?",
+        "slug": "will-ethereum-dip-to-1800-on-july-20",
+        "event_id": "723977",
+        "event_slug": "what-price-will-ethereum-hit-on-july-20",
+        "event_title": "What price will Ethereum hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 3123.5666179999994,
+        "liquidity": 9480.50275,
+        "volume_total": 3123.566618,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x28a74286edd0bf6461d31c4c610c120a3ce2b92507b59d647b8977ac3a50f28f",
+      "asset_ids": [
+        "100770844920950784937475051665612648257109648970492346699985024071829641517654",
+        "24931764156878846408710711117261094965627361998830961915257479163246991314994"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $62,000 on July 22?",
+        "slug": "bitcoin-above-62k-on-july-22-2026",
+        "event_id": "706882",
+        "event_slug": "bitcoin-above-on-july-22-2026",
+        "event_title": "Bitcoin above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 13938.515005000001,
+        "liquidity": 22525.50123,
+        "volume_total": 17597.757114,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x2a1497965f68a561b3e06fedbffd9c0b2765dc1336012e5cf3db260232017475",
+      "asset_ids": [
+        "29566065017357794383143471407820296952250053296487490970340724497981102977888",
+        "64861883737072621654448745292716698918811702100441467939186094281902587116495"
+      ],
+      "metadata": {
+        "question": "Will XRP dip to $0.20 in July?",
+        "slug": "will-xrp-dip-to-0pt2-in-july-2026",
+        "event_id": "655633",
+        "event_slug": "what-price-will-xrp-hit-in-july-2026",
+        "event_title": "What price will XRP hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 1379.7450000000001,
+        "liquidity": 41448.54824,
+        "volume_total": 20065.35749900002,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0x2a7dcacbf5492904aa61a199adcdeaec13d8f127c9c538c026292a33bc4f0a3a",
+      "asset_ids": [
+        "34830492815015682114375163064970071425300028322831183603337627502077041362247",
+        "37910195271830876786770625319100361381434529592245619995445793277609750079567"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be between $2,000 and $2,100 on July 21?",
+        "slug": "will-the-price-of-ethereum-be-between-2000-2100-on-july-21-2026",
+        "event_id": "703248",
+        "event_slug": "ethereum-price-on-july-21-2026",
+        "event_title": "Ethereum price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 4377.876499,
+        "liquidity": 13408.59174,
+        "volume_total": 4377.876499,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x2be031440c5a571cd4fc3e05e2478d98aee41c7a44d10d3c5e6a24e38b30fabb",
+      "asset_ids": [
+        "51648990218544067436174137903077674890968483826939063393064351432982359534477",
+        "76489196366809276678703167395741335062889477749411701459047587268289649419879"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $57,500 in July?",
+        "slug": "will-bitcoin-dip-to-57pt5k-in-july-2026-618",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 90494.90831200001,
+        "liquidity": 68223.3436,
+        "volume_total": 956294.9664999996,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x2db16701181101068a3e0e1c5ef2813095f0d62a771f79de9320e9875961bd64",
+      "asset_ids": [
+        "100437351227687728701149011840333982005892515051071358540964438215687067442828",
+        "95400635520959507139700979748075968088136666150220840537625317924724638494980"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $62,000 on July 23?",
+        "slug": "bitcoin-above-62k-on-july-23-2026",
+        "event_id": "710427",
+        "event_slug": "bitcoin-above-on-july-23-2026",
+        "event_title": "Bitcoin above ___ on July 23?",
+        "end_date": "2026-07-23T16:00:00Z",
+        "volume_24h": 1603.5604650000002,
+        "liquidity": 20048.19564,
+        "volume_total": 3045.52987,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x2dcea95e810c2dbfa595430d8d362e9cb8b4da9271dce61cc9e44c5a896ce1cc",
+      "asset_ids": [
+        "28567732359592432427397190052879368571693881744617093111304333918346245184445",
+        "19616676077328512206371189452603379168136962309142988153789361327048429184373"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $58,000 on July 22?",
+        "slug": "bitcoin-above-58k-on-july-22-2026",
+        "event_id": "706882",
+        "event_slug": "bitcoin-above-on-july-22-2026",
+        "event_title": "Bitcoin above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 4870.398999999991,
+        "liquidity": 24069.50524,
+        "volume_total": 8697.814525000354,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x2eba85ca94a970994aec34cfddcb085b96ec2e30b92071bb25cb0be4ce0c7425",
+      "asset_ids": [
+        "86390153556458286000918939983840130378429649398255347850861521213838329447091",
+        "100569041952630045775885136396341828765897099356206138912060977919312301866768"
+      ],
+      "metadata": {
+        "question": "Will Coinbase Global, Inc. (COIN) hit (LOW) $150 Week of July 20 2026?",
+        "slug": "will-coin-dip-to-150-by-july-20-2026",
+        "event_id": "715281",
+        "event_slug": "will-coin-hit-week-of-july-20-2026",
+        "event_title": "What will Coinbase Global, Inc. (COIN) hit Week of July 20 2026?",
+        "end_date": "2026-07-24T20:00:00Z",
+        "volume_24h": 1630.7197849999993,
+        "liquidity": 408.5199,
+        "volume_total": 1630.7197849999993,
+        "crypto_matches": [
+          "coinbase"
+        ]
+      }
+    },
+    {
+      "market_id": "0x3146a21a582157f381043104f87cd2faed971b737ecc1fa19efaf4ddcb6a0b5a",
+      "asset_ids": [
+        "15046497621890687577817622859287401908304171645413968110691061317721278767566",
+        "58611916441288940404847449878951069787858153252273591777852833899823209362024"
+      ],
+      "metadata": {
+        "question": "Will Microstrategy announce selling any Bitcoin July 14-20?",
+        "slug": "will-microstrategy-announce-selling-any-bitcoin-july-14-20",
+        "event_id": "697631",
+        "event_slug": "will-microstrategy-announce-selling-any-bitcoin-july-14-20",
+        "event_title": "Will Microstrategy announce selling any Bitcoin July 14-20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 8942.115510000001,
+        "liquidity": 9441.19823,
+        "volume_total": 9235.027204000002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x31a548185c13ec0181c18a363717bd15ba290572b829ed3d3c4157525d683e61",
+      "asset_ids": [
+        "18306829811986265077079172494278544931823414357830724669444521226280176352975",
+        "81673767865935139717590841271362009419266366186612764134093144622898950690006"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $70,000 on July 21?",
+        "slug": "bitcoin-above-70k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 68715.63981899997,
+        "liquidity": 52243.14274,
+        "volume_total": 78538.31063999998,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x33b79216b1ecc1b2a0af1c79d522270739a7577f2ca294873a9807bd73f17822",
+      "asset_ids": [
+        "81326167243998370036002414589680849313566930304278986413471860362146154356740",
+        "76228658334901081052788659747409335156526735336440311770175478225697044974659"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $71,000 on July 20?",
+        "slug": "will-bitcoin-reach-71k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 5285.0479,
+        "liquidity": 16317.82789,
+        "volume_total": 5285.0479,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x344704d91efb3ed0c3e2ecba372dcebbb4f4db899d781ec419ebe64442fff2d7",
+      "asset_ids": [
+        "6430907632998052116814470191717125432093703836620986590946516222943958571588",
+        "48411284349869420658166472953317818853974059903070174202542102148407073928744"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $2,100 in July?",
+        "slug": "will-ethereum-reach-2100-in-july-2026",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 7297.337774000001,
+        "liquidity": 35514.762,
+        "volume_total": 159233.06302799998,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x37721f9651e1861ba49d70aee9199a7b285daeb62bdee0ddb4c6969344dc98fb",
+      "asset_ids": [
+        "85460178206078078858971258011115134598773111645864006425480338880681931047258",
+        "36120865860968057438837108712031001808754524544460462415094757329575129170329"
+      ],
+      "metadata": {
+        "question": "USDC depeg by December 31?",
+        "slug": "usdc-depeg-by-december-31-968",
+        "event_id": "131229",
+        "event_slug": "stablecoins-depeg-before-2027",
+        "event_title": "Stablecoins depeg before 2027?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 1026.0,
+        "liquidity": 28548.20822,
+        "volume_total": 267592.432721,
+        "crypto_matches": [
+          "usdc"
+        ]
+      }
+    },
+    {
+      "market_id": "0x38903ef70b7d9ee41ea22ef2aec6287e4e6c77ec8702ca741e37d5c5df090a4d",
+      "asset_ids": [
+        "65970969945887890144318439517249678603585471578776397377733204695340866631586",
+        "20630231314702235950780035012967697647273190524143230562242546820922973715325"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $72,500 in July?",
+        "slug": "will-bitcoin-reach-72pt5k-in-july-2026",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 126465.02009500006,
+        "liquidity": 72158.90867,
+        "volume_total": 762121.4240069995,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x3a75ac7575605901af5bd6246e8f10360e457f64cd36b624f2b8422ff71b08a0",
+      "asset_ids": [
+        "2358232929057071503348817250262388914778693641251191102456132218657652817581",
+        "34274601823553624005940945473591756515548062490087847805147758892911850168531"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $56,000 on July 21?",
+        "slug": "bitcoin-above-56k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 7933.968,
+        "liquidity": 107497.66347,
+        "volume_total": 10230.444811,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x3aadd4b945ac290bfb99d913b5cb1991d667a38b41d1a620d9613c27e08a3512",
+      "asset_ids": [
+        "60137536591454427836244114974770643098725082398502136089237921601463051025434",
+        "64064566354994061473162587598110838199886635343822063939518597385333406828323"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $74,000 July 20-26?",
+        "slug": "will-bitcoin-reach-74k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 1683.894005,
+        "liquidity": 11688.61584,
+        "volume_total": 1683.8940049999999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x3b0107a80edd066fe987784d7ab5963c177888433efbec10689951c17320606c",
+      "asset_ids": [
+        "112007327373263623178671509828927834172092799802464528122988153704237637965568",
+        "69471008782374192790909758203453762302247599306255707151301915677252063291760"
+      ],
+      "metadata": {
+        "question": "Will Satoshi move any Bitcoin in 2026?",
+        "slug": "will-satoshi-move-any-bitcoin-in-2026",
+        "event_id": "153719",
+        "event_slug": "will-satoshi-move-any-bitcoin-in-2026",
+        "event_title": "Will Satoshi move any Bitcoin in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 2247.0335670000004,
+        "liquidity": 98109.69556,
+        "volume_total": 4464523.226349996,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x3ba33f726b0c339575b1fde1317d6fac064e6cc3fe611bee511adcdf3c218a08",
+      "asset_ids": [
+        "66689711467578481903565146841250921943789033169040200055029869013242550986543",
+        "5969442689563529966725039195592670031905461396623445264399289250656606563524"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,400 in July?",
+        "slug": "will-ethereum-dip-to-1400-in-july-2026-711-181",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 3473.357951,
+        "liquidity": 34437.48423,
+        "volume_total": 123776.90763900008,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x3c791dfca04acc73999a6303597831045b76a746b9765a6d3a4fcca92974efed",
+      "asset_ids": [
+        "44939916731760339777317985023252363435137217318982567482354762919781761993027",
+        "95300142736494667871508092009056823105160688196870722381214900553832710146414"
+      ],
+      "metadata": {
+        "question": "Will XRP reach $1.15 on July 20?",
+        "slug": "will-xrp-reach-1pt15-on-july-20",
+        "event_id": "723986",
+        "event_slug": "what-price-will-xrp-hit-on-july-20",
+        "event_title": "What price will XRP hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 915.341394,
+        "liquidity": 6898.09147,
+        "volume_total": 915.341394,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0x3fde4a62cf6d1dee0381598fdf158317e11e500fd60a07fc6c20a647de65e540",
+      "asset_ids": [
+        "47986295081036275375221155178061667246286004314210754704585877421328983612340",
+        "81606722362545120819622660831111532560799333146054397310371471754528569039899"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $1,900 on July 20?",
+        "slug": "ethereum-above-1900-on-july-20-2026",
+        "event_id": "699251",
+        "event_slug": "ethereum-above-on-july-20-2026",
+        "event_title": "Ethereum above ___ on July 20?",
+        "end_date": "2026-07-20T16:00:00Z",
+        "volume_24h": 98321.34928700002,
+        "liquidity": 69096.17616,
+        "volume_total": 122038.19370300001,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x416388df61406b1d3b01eefcea21b39c660b85c90bc4d2a0c4b5fdae6010ac8e",
+      "asset_ids": [
+        "27507005447793539731725380452762425340295542204971677113340614717508256227422",
+        "61431981914603263711232676805721576801323971406330830529938771470879509195911"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $72,000 July 20-26?",
+        "slug": "will-bitcoin-reach-72k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 9187.276424,
+        "liquidity": 17747.95908,
+        "volume_total": 9187.276424,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x417af81f771a6afa3cf1a60cea9eff124da854d6c26419553ed48329385a5785",
+      "asset_ids": [
+        "112597846815193624423578755190956580268917972520466624159360327109153502431280",
+        "15615588273178927059551472604590643412834067526451095408641412068316222479353"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $2,100 on July 24?",
+        "slug": "ethereum-above-2100-on-july-24-2026",
+        "event_id": "714116",
+        "event_slug": "ethereum-above-on-july-24-2026",
+        "event_title": "Ethereum above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 3782.04357,
+        "liquidity": 16859.74524,
+        "volume_total": 3782.04357,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x42945ea5657d6f6e77969a06661b29d6f6295083d1ef3479b42efd90647c9dfc",
+      "asset_ids": [
+        "114795982188663428564917597167716379346421811703835638076510302263064007011486",
+        "51285366506638443435367264019285898921368420617675748461983918574312009250254"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $3,500 by December 31, 2026?",
+        "slug": "will-ethereum-reach-3500-by-december-31-2026",
+        "event_id": "89519",
+        "event_slug": "what-price-will-ethereum-hit-before-2027",
+        "event_title": "What price will Ethereum hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 9995.7,
+        "liquidity": 42325.7971,
+        "volume_total": 511642.72208999936,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x42ef3297ec9143967cb04374dd661c093181d3cb74a3acf9a3186a9e6aff96f5",
+      "asset_ids": [
+        "97769939750157160778255483795363996634326214040637042694623906830226281788145",
+        "66185561239192165552996213433839818673139217529406154134360056689253747553594"
+      ],
+      "metadata": {
+        "question": "Will Dogecoin reach $0.15 in July?",
+        "slug": "will-dogecoin-reach-0pt15-in-july-2026",
+        "event_id": "655641",
+        "event_slug": "what-price-will-dogecoin-hit-in-july-2026",
+        "event_title": "What price will Dogecoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 1500.0,
+        "liquidity": 38168.31401,
+        "volume_total": 111500.894246,
+        "crypto_matches": [
+          "dogecoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x43c460b88dfaae13eedc29f1d04d7f9e6abea9f13e41a2ba3dbe62659a895557",
+      "asset_ids": [
+        "110303795076340151597830496444259673069669782172917029027388263883914925493783",
+        "44410578538540102124420248395841317144660192977599904101129800186874051196815"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $70,000 on July 25?",
+        "slug": "bitcoin-above-70k-on-july-25-2026",
+        "event_id": "717846",
+        "event_slug": "bitcoin-above-on-july-25-2026",
+        "event_title": "Bitcoin above ___ on July 25?",
+        "end_date": "2026-07-25T16:00:00Z",
+        "volume_24h": 849.8657739999999,
+        "liquidity": 13596.90469,
+        "volume_total": 849.865774,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x44f981a04294d57dc1ae9b0c0b68501133ff4b7d3b235f23ab6b54fbb48b0137",
+      "asset_ids": [
+        "85066531302118288886550041042910224414360430023588736581535409284310471350990",
+        "63646440409551501435300436453880005185715222573971374159213025794429495641744"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $68,000 on July 23?",
+        "slug": "bitcoin-above-68k-on-july-23-2026",
+        "event_id": "710427",
+        "event_slug": "bitcoin-above-on-july-23-2026",
+        "event_title": "Bitcoin above ___ on July 23?",
+        "end_date": "2026-07-23T16:00:00Z",
+        "volume_24h": 1579.721233,
+        "liquidity": 19509.65224,
+        "volume_total": 2488.3211630000005,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x46db2b461109f7026ae889e40a8ebca1af47df1833a9f67f1090002593de2eee",
+      "asset_ids": [
+        "93343326163388876568530836600309685145305485388629701454039289931844494282273",
+        "2913913210478416214695932014228311633471135748658121017616644386407058382683"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $56,000 July 20-26?",
+        "slug": "will-bitcoin-dip-to-56k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 4366.922856,
+        "liquidity": 10101.89684,
+        "volume_total": 4366.922855999999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x4bd2d6744cfb40bd33520963069947643140e9facccec0b44d1e61944aa96997",
+      "asset_ids": [
+        "91810646921497227084241579668235102205462718984593674693010693975258849328842",
+        "51080463689161030375818291005097816690283354390568417705958874093502264623871"
+      ],
+      "metadata": {
+        "question": "Will China unban Bitcoin by 2027?",
+        "slug": "will-china-unban-bitcoin-by-2027",
+        "event_id": "73078",
+        "event_slug": "will-china-unban-bitcoin-by-2027",
+        "event_title": "Will China unban Bitcoin by 2027?",
+        "end_date": "2026-12-31T00:00:00Z",
+        "volume_24h": 1220.509856,
+        "liquidity": 77196.3403,
+        "volume_total": 1010668.0097530087,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x4c1f3e818323b0b248587f6c5d4653977bd716cdf18b94ec13ab794e3a8705d3",
+      "asset_ids": [
+        "72077170594339617321155314326817012499690080985637553349198810888718925054329",
+        "73199816056296477526019095083418387046886767307219892633260500746022807905668"
+      ],
+      "metadata": {
+        "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $165 Week of July 20 2026?",
+        "slug": "will-coin-reach-165-by-july-20-2026",
+        "event_id": "715281",
+        "event_slug": "will-coin-hit-week-of-july-20-2026",
+        "event_title": "What will Coinbase Global, Inc. (COIN) hit Week of July 20 2026?",
+        "end_date": "2026-07-24T20:00:00Z",
+        "volume_24h": 1366.1792819999998,
+        "liquidity": 432.2153,
+        "volume_total": 1366.179282,
+        "crypto_matches": [
+          "coinbase"
+        ]
+      }
+    },
+    {
+      "market_id": "0x4caf2ea087a018a07c2b54bc3b0691454876c008ff31d3cfce01851a5333a94c",
+      "asset_ids": [
+        "65866060106611732456502009824424481640127558842982021807973127904009372774040",
+        "94459295601928004262595511929094902137523678574244616330407656848212558587092"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $64,000 on July 22?",
+        "slug": "bitcoin-above-64k-on-july-22-2026",
+        "event_id": "706882",
+        "event_slug": "bitcoin-above-on-july-22-2026",
+        "event_title": "Bitcoin above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 6355.584313,
+        "liquidity": 22888.2566,
+        "volume_total": 9671.257387000001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x4ff67d6d6d9d0b42982a87bcfeaeaf770c52b6766a3ee47aaac14fcadd0aa023",
+      "asset_ids": [
+        "84591336473374778049805889473606469345009931255787426526456496427157222511656",
+        "49479558476069649497003171798848360623436977984322487017245226791244662144355"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $1,900 on July 21?",
+        "slug": "ethereum-above-1900-on-july-21-2026",
+        "event_id": "703237",
+        "event_slug": "ethereum-above-on-july-21-2026",
+        "event_title": "Ethereum above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 1356.0805020000003,
+        "liquidity": 20875.3513,
+        "volume_total": 1903.803667,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x51997416b691287fa8889118c25e458800231a9c0badac256bb7b02fa47e3543",
+      "asset_ids": [
+        "103022844906977795547571646496986266556681601242742317943580312983047652744410",
+        "10392629271521637025736131247016381628396508123380751884831240458068126963975"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,200 in July?",
+        "slug": "will-ethereum-dip-to-1200-in-july-2026-853",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 9327.459986,
+        "liquidity": 34948.05496,
+        "volume_total": 235567.011801,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x51a343e28b0daeecc910b6983b9bb050569a7f92eb853a2b497ea76daeaab34b",
+      "asset_ids": [
+        "104904487756596198663497690207807781941377898685990415011542477647347070914921",
+        "8699507600616953142699204685043293818431759799338261851957515497876901233516"
+      ],
+      "metadata": {
+        "question": "Will the price of Solana be between $60 and $70 on July 21?",
+        "slug": "will-the-price-of-solana-be-between-60-70-on-july-21-2026",
+        "event_id": "703274",
+        "event_slug": "solana-price-on-july-21-2026",
+        "event_title": "Solana price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 2409.781981,
+        "liquidity": 11522.08293,
+        "volume_total": 2409.781981,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x523467936ce4b2ad056f6422ecf35b8102f17edc54a5d7de60867511ffc87b2e",
+      "asset_ids": [
+        "97139012458352300282472583730646389818259628795184007713325448889762674997444",
+        "38299757401390330247467060971871476361144682940062992975030397002161964628946"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $60,000 July 20-26?",
+        "slug": "will-bitcoin-dip-to-60k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 2084.053518,
+        "liquidity": 12582.8436,
+        "volume_total": 2084.0535179999997,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x52fd47fa5b19ed52fcee4ed143cd613dc9bb87e26951b0f587e6d08ad5706a03",
+      "asset_ids": [
+        "61006664768704077610926643294818298224283851909931383706594588347736676023026",
+        "29925850604628603815939730955758697738354667257478280521020302503636005126218"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $58,000 on July 21?",
+        "slug": "bitcoin-above-58k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 33966.745501,
+        "liquidity": 106074.38871,
+        "volume_total": 45654.100031999995,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x54f26879876be4f035692cbe8e7580f31c2faeb145d51786bad57c8c2e036f08",
+      "asset_ids": [
+        "10442324373579832573687049738340418042252423117159896222093155019401884803993",
+        "95460209616780958754046286032937142193991973377471366168770729547336567019534"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $2,100 on July 25?",
+        "slug": "ethereum-above-2100-on-july-25-2026",
+        "event_id": "717830",
+        "event_slug": "ethereum-above-on-july-25-2026",
+        "event_title": "Ethereum above ___ on July 25?",
+        "end_date": "2026-07-25T16:00:00Z",
+        "volume_24h": 1053.018357,
+        "liquidity": 14151.07724,
+        "volume_total": 1257.099988,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x5523e3b9895124788b2bed38f4b6be72c3f41cd2d2ee4354d93b26a3f533eaf6",
+      "asset_ids": [
+        "91681892620830012792284530162711543188003601755078677255161216263758574510115",
+        "11122870307832213829937141164621963143556849554535072384599725110500454191759"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $75,000 in July?",
+        "slug": "will-bitcoin-reach-75k-in-july-2026",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 105924.17186199999,
+        "liquidity": 63573.83421,
+        "volume_total": 951707.176452003,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x55d83071d8d46d2ce816f70be457be1f442ac7506646cb5f9e304bdc78c65108",
+      "asset_ids": [
+        "50066950721118130409911438533729858590157716516103268859421112462624978080171",
+        "45632684413940858218417112420209158773869271007614893263000563945785308922823"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $61,000 on July 20?",
+        "slug": "will-bitcoin-dip-to-61k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 2093.383904,
+        "liquidity": 18731.31709,
+        "volume_total": 2093.383904,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x561e9279ca4e2fc1cdea5b0c1ae13559bfa8f6bb3be7e3015ffc548db34ab234",
+      "asset_ids": [
+        "17278012384173360502232131272354786231595802723343593413625940837844848366978",
+        "51965191674709676358425523023868240970185898189375965252052701505778028250178"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $64,000 on July 24?",
+        "slug": "bitcoin-above-64k-on-july-24-2026",
+        "event_id": "714129",
+        "event_slug": "bitcoin-above-on-july-24-2026",
+        "event_title": "Bitcoin above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 948.32082,
+        "liquidity": 20616.3567,
+        "volume_total": 3002.0571640000003,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x57d9b09e38fe13ddd8965c2bb8adbecd41b18f7484e74becb99863456d875680",
+      "asset_ids": [
+        "84759306710825817205733769461773540074752832849587449515205762826216544732905",
+        "14245812697929851950799161497114550017198856997034069757854161713737368538418"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $62,000 and $64,000 on July 21?",
+        "slug": "will-the-price-of-bitcoin-be-between-62000-64000-on-july-21-2026",
+        "event_id": "703238",
+        "event_slug": "bitcoin-price-on-july-21-2026",
+        "event_title": "Bitcoin price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 3873.347618999999,
+        "liquidity": 21916.7084,
+        "volume_total": 5188.103056999999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x57f7342084acf780ef8c41d11d9846da1edbc5f7d0a4f853dbc7e7bd825b10f7",
+      "asset_ids": [
+        "28486331606857046177526118091800721926469882669689571705783345705421279395801",
+        "18828102806722512816021130765797086289085590812083354549002687488332423569491"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be between $1,700 and $1,800 on July 21?",
+        "slug": "will-the-price-of-ethereum-be-between-1700-1800-on-july-21-2026",
+        "event_id": "703248",
+        "event_slug": "ethereum-price-on-july-21-2026",
+        "event_title": "Ethereum price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 2941.98101,
+        "liquidity": 8490.21406,
+        "volume_total": 3548.82958,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x587313a1b7d4eae36578004e3333e3d8bc9159177ecd255ff61b947a4e636b02",
+      "asset_ids": [
+        "17988517666865803556038348708000324994436319684963570400912948173818975836974",
+        "49807828932174145293232084873916506431825211937636664234010482922983257841439"
+      ],
+      "metadata": {
+        "question": "Will Hyperliquid dip to $8 by December 31, 2026?",
+        "slug": "will-hyperliquid-dip-to-8-by-december-31-2026-513",
+        "event_id": "89559",
+        "event_slug": "what-price-will-hyperliquid-hit-before-2027",
+        "event_title": "What price will Hyperliquid hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 2130.96,
+        "liquidity": 20399.57362,
+        "volume_total": 226067.5415329997,
+        "crypto_matches": [
+          "hyperliquid"
+        ]
+      }
+    },
+    {
+      "market_id": "0x5b0d0703f82b5ee8e32b19609c84913b48d921b1ad7cc5dbd91a5accc08b1751",
+      "asset_ids": [
+        "87548461692965695248647297986642313981002265320876227080492072155739035388231",
+        "32990747892615586770323050021191899233869539535806097316743219892630692404813"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,300 in July?",
+        "slug": "will-ethereum-dip-to-1300-in-july-2026-715",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 11874.198794,
+        "liquidity": 29329.31165,
+        "volume_total": 107216.69154700005,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x5bcac928493b96fc980f5e08bdd359820f5bc3ad2869fca1eee222d496e7e56a",
+      "asset_ids": [
+        "1917357743121924366585840040589087588161010875184522192363874976967466258896",
+        "18146430208878833279355105362464893846232777502417438341110234083901451404071"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $2,200 on July 21?",
+        "slug": "ethereum-above-2200-on-july-21-2026",
+        "event_id": "703237",
+        "event_slug": "ethereum-above-on-july-21-2026",
+        "event_title": "Ethereum above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 1071.038,
+        "liquidity": 27592.69911,
+        "volume_total": 1818.1966649999997,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x5e2aecc3ca41986f8e5f1a67c4d8f5bed56c10191dd5ea0c4980e66a3d61d680",
+      "asset_ids": [
+        "7428480771562349556510380411979961516226216216423930663566128627393837182739",
+        "107869903358943910743814623586909202593462601296189154693998246996548162094873"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $50,000 in July?",
+        "slug": "will-bitcoin-dip-to-50k-in-july-2026-812",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 25304.309207000006,
+        "liquidity": 68175.91299,
+        "volume_total": 464153.3935940001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x5f45be2ea96a9e552403476315adf010d7874f2a69edbe06437548ac3ae753be",
+      "asset_ids": [
+        "44539351442111255651461563104135701143511928930471046538034932159742161875408",
+        "22537276168094038410008614035449541681924658561498327650000683908277453369313"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $68,000 and $70,000 on July 21?",
+        "slug": "will-the-price-of-bitcoin-be-between-68000-70000-on-july-21-2026",
+        "event_id": "703238",
+        "event_slug": "bitcoin-price-on-july-21-2026",
+        "event_title": "Bitcoin price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 2011.890705,
+        "liquidity": 24429.00017,
+        "volume_total": 2591.8045750000006,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x6123b5cc75c38ba9783f6c8ea260107b546c7d3454a8f9b5280c9921cc39f3d9",
+      "asset_ids": [
+        "50388900663189748675936681554126016850520413670342348778716337126803310768728",
+        "83201388473817538689098699976454044948420942042394344234505504073215269870334"
+      ],
+      "metadata": {
+        "question": "Bitcoin all time high by September 30, 2026?",
+        "slug": "bitcoin-all-time-high-by-september-30-2026",
+        "event_id": "106811",
+        "event_slug": "bitcoin-all-time-high-by",
+        "event_title": "Bitcoin all time high by ___?",
+        "end_date": "2026-10-01T05:00:00Z",
+        "volume_24h": 1719.203528,
+        "liquidity": 86851.05917,
+        "volume_total": 911466.9968769992,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x6132cc91f7a0ad656e890b9040c159f4057f4c44359b3fb68085ec97156c918a",
+      "asset_ids": [
+        "16537215226734710045048844527142067159409454306081743842114211928607874903730",
+        "99625432243305856023409516897537718601994293111805554742206464299633923525276"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $6,000 by December 31, 2026?",
+        "slug": "will-ethereum-reach-6000-by-december-31-2026",
+        "event_id": "89519",
+        "event_slug": "what-price-will-ethereum-hit-before-2027",
+        "event_title": "What price will Ethereum hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 2098.342435,
+        "liquidity": 54805.75944,
+        "volume_total": 309025.87022499996,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x613be69dd5457a4dcfb451dd65a5a97bf3597a699bd3acfe87d9b6c2f8f683cd",
+      "asset_ids": [
+        "54897957787415377517410701297495333630978742733642662409885649758399517772080",
+        "72393252467666746450692779991905996305149467721826400073353739490467578938380"
+      ],
+      "metadata": {
+        "question": "Will Based Polymarket revenue hit $1M before 2027?",
+        "slug": "will-based-polymarket-revenue-hit-1m-before-2027",
+        "event_id": "102557",
+        "event_slug": "what-will-based-prediction-market-revenue-hit-before-2027",
+        "event_title": "What will Based prediction market revenue hit before 2027?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 1088.67,
+        "liquidity": 1472.1247,
+        "volume_total": 16251.759955999996,
+        "crypto_matches": [
+          "polymarket"
+        ]
+      }
+    },
+    {
+      "market_id": "0x650923e1044259238f17948b0c790fdab51110bb42363820e7ab2730338abc5e",
+      "asset_ids": [
+        "55486266869018499236726156533271100748658448729923912295184765092633291408925",
+        "74324808181827332480185470210415486087231213274080102523118816045901037306102"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $1,800 on July 21?",
+        "slug": "ethereum-above-1800-on-july-21-2026",
+        "event_id": "703237",
+        "event_slug": "ethereum-above-on-july-21-2026",
+        "event_title": "Ethereum above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 17265.516905,
+        "liquidity": 18729.24449,
+        "volume_total": 24089.991157000004,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x65743cc084da6baa1245af59ab038a68b7c46d24e493434b76f564796444544d",
+      "asset_ids": [
+        "65583501594282134637556190181923953706337972580183586812713292307275870592835",
+        "19168709414828537653133252275020731520478845536484831545099293726995836067440"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $70,000 and $72,000 on July 21?",
+        "slug": "will-the-price-of-bitcoin-be-between-70000-72000-on-july-21-2026",
+        "event_id": "703238",
+        "event_slug": "bitcoin-price-on-july-21-2026",
+        "event_title": "Bitcoin price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 5962.083,
+        "liquidity": 22343.45659,
+        "volume_total": 6025.0606640000005,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x65ca30aee9dfec7f2f0292049b3a4d950808105864a3895b986402e2d86a631a",
+      "asset_ids": [
+        "53512748418604887081316305598266887203591674378972509404927316632700435576226",
+        "103988361056715557688108806696666000436932711957896745224025885715803818393567"
+      ],
+      "metadata": {
+        "question": "Ethereum above 1,900 on July 20, 12PM ET?",
+        "slug": "ethereum-above-1900-on-july-20-2026-12pm-et",
+        "event_id": "725602",
+        "event_slug": "ethereum-above-on-july-20-2026-12pm-et",
+        "event_title": "Ethereum above ___ on July 20, 12PM ET?",
+        "end_date": "2026-07-20T16:00:00Z",
+        "volume_24h": 1421.5792599999997,
+        "liquidity": 9548.5969,
+        "volume_total": 1421.57926,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x66c52ad2bc67c4a32cf4e4c0a8693dc41b4eeae7c7f7c5ba30075f09d9c08d88",
+      "asset_ids": [
+        "48221485729071077242824423700785325792077326900666628233641947400734541415707",
+        "92825021815841680765679041796445078697519698201637148315619360565478844671513"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $37,500 in July?",
+        "slug": "will-bitcoin-dip-to-37pt5k-in-july-2026-944",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 21222.62,
+        "liquidity": 62720.59203,
+        "volume_total": 318763.01227400004,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x66fbbbdd85018017c1b6de182e27afbefbceb10baea9c5e13a458ea35d853ace",
+      "asset_ids": [
+        "67618687138618616009474379841981387029656591298511163184190255433704137454173",
+        "114412653756823633577819915585136836249665904236940177922695635921203289079836"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $2,000 in July?",
+        "slug": "will-ethereum-reach-2000-in-july-2026",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 13996.87852,
+        "liquidity": 32835.9235,
+        "volume_total": 252931.09930399983,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x670778bbddce7be224aad5462d78d0a40706d04d1d17116a78dbae6201947660",
+      "asset_ids": [
+        "98668332525131737972276092425543384752461149883505964875419145757189334391009",
+        "5466496720169308513715310771989845713390282334108519992157895948024873167264"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $72,000 on July 24?",
+        "slug": "bitcoin-above-72k-on-july-24-2026",
+        "event_id": "714129",
+        "event_slug": "bitcoin-above-on-july-24-2026",
+        "event_title": "Bitcoin above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 1511.602089,
+        "liquidity": 19947.7631,
+        "volume_total": 1531.602089,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x6be715089308064846c3d7988f63bba7fd86df9eba0becea003a54918338a67f",
+      "asset_ids": [
+        "62177639780632135269984202353736980448776740104649224577361143337785874712737",
+        "11500035605881115455834022212749024691650302480500985765948509212241459246534"
+      ],
+      "metadata": {
+        "question": "Will Solana reach $90 in July?",
+        "slug": "will-solana-reach-90-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 5614.47699,
+        "liquidity": 13197.402,
+        "volume_total": 49556.50675300002,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x6fefc0438c7598b23531457c8c60541990d0786bd4bd9dfc3eabc8d95c291092",
+      "asset_ids": [
+        "13433573766910980267981622064090484781359464703732825845886677588040916221533",
+        "68320692409850091190490975441025843632582876963922128660910974326175304515755"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $250,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-250000-by-december-31-2026-579-442",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 2768.545365,
+        "liquidity": 106706.84741,
+        "volume_total": 5319228.788905008,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x70602d1866cad001fa640157895ad229d8edd9bde20348fe809afa4aa8f0f828",
+      "asset_ids": [
+        "75879304901881150595107661902085634739484540708021548915235622657262527575549",
+        "25421689145537773162262442510406348918343029740348993912649287712073499852925"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $60,000 and $62,000 on July 22?",
+        "slug": "will-the-price-of-bitcoin-be-between-60000-62000-on-july-22-2026",
+        "event_id": "706870",
+        "event_slug": "bitcoin-price-on-july-22-2026",
+        "event_title": "Bitcoin price on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 1578.0842,
+        "liquidity": 17750.16309,
+        "volume_total": 3085.9402909999994,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x717ee6f5a85c74709254597001a0e88f0fd8e583f6f6b775e122b44b16c416f7",
+      "asset_ids": [
+        "40828605185206984053208144641877303491104524292758063564223748861698484787927",
+        "2740110649917823124210439413216686796185383339611070245951637631899304996105"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,000 in July?",
+        "slug": "will-ethereum-dip-to-1000-in-july-2026",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 6334.184674000001,
+        "liquidity": 54418.60776,
+        "volume_total": 118897.90233800004,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x72ac4dd67af667c3d7d610fbf4f6ef65c8aa8295deaedc33dac3b80015325664",
+      "asset_ids": [
+        "40046703317043992098679635063420518282540961674894435486570967022646101329653",
+        "100846835844203454468403434431323620252881902911254668525447827619564687074471"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $2,000 on July 21?",
+        "slug": "ethereum-above-2000-on-july-21-2026",
+        "event_id": "703237",
+        "event_slug": "ethereum-above-on-july-21-2026",
+        "event_title": "Ethereum above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 14793.315744,
+        "liquidity": 18227.84001,
+        "volume_total": 15412.443916,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x73e1047da3ab8ed5c5015ed241247ee3aa9e8293d1cafae2f701b9b297cca0dd",
+      "asset_ids": [
+        "24998318177046493586154385514723776387930828758376744519246428367544240992664",
+        "5552316091574592578827782590887836691263721004609899189154754089663147390238"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $2,100 on July 21?",
+        "slug": "ethereum-above-2100-on-july-21-2026",
+        "event_id": "703237",
+        "event_slug": "ethereum-above-on-july-21-2026",
+        "event_title": "Ethereum above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 4379.5289999999995,
+        "liquidity": 20183.63731,
+        "volume_total": 4872.102706999999,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x752fa61c93f16c4b15e85b0bd438d9c684176b0ea7b319a84c8aca34616e8a8c",
+      "asset_ids": [
+        "115462087336983275104521488923966022755348986822352694745153736621832003960847",
+        "48849252416222520684793262794712201381742900852794310345084361317209768152557"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+        "slug": "will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 101844.216565,
+        "liquidity": 109080.6962,
+        "volume_total": 4555168.862550999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x766996108017c3b6452c23db79ab1c714d8d9d9da846a4c316f5e047754a229d",
+      "asset_ids": [
+        "27649489444549776237545541977549844348288139387147015807064757325433660937185",
+        "45703704411582499464332374069133096759975115041207788028520907227627254299472"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,250 by December 31, 2026?",
+        "slug": "will-ethereum-dip-to-1250-by-december-31-2026-from-june-8",
+        "event_id": "89519",
+        "event_slug": "what-price-will-ethereum-hit-before-2027",
+        "event_title": "What price will Ethereum hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 7714.279166,
+        "liquidity": 139530.1281,
+        "volume_total": 158661.63294900005,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x77f512d780315df1f9e355649b927a4c4e59e6cb1bc80e212a7f2044d329bb4a",
+      "asset_ids": [
+        "89485768451601215945403658234945072451593039013677849332433833992259686942976",
+        "66849245122957977492260995279159753000098742287422794287142722700925761024599"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $58,000 on July 25?",
+        "slug": "bitcoin-above-58k-on-july-25-2026",
+        "event_id": "717846",
+        "event_slug": "bitcoin-above-on-july-25-2026",
+        "event_title": "Bitcoin above ___ on July 25?",
+        "end_date": "2026-07-25T16:00:00Z",
+        "volume_24h": 2953.108777000001,
+        "liquidity": 14147.86037,
+        "volume_total": 3036.3564090000073,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x7b9072e6a9cdcf022c4f098564e8ee612d544e179e4a33dcc2790fbaa778daa8",
+      "asset_ids": [
+        "95532524407959903145510583684979049735028502452973932716346555811355282494630",
+        "107869950127184141743772429738701578723770582686430100389837827512148691029625"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $70,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-70000-by-december-31-2026-from-june-8",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 2665.9791110000006,
+        "liquidity": 49849.9341,
+        "volume_total": 111719.45006399998,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x7c11c14664000e9a338d1b2a112d9aba06bc37c900daf52b0df4372ab32367de",
+      "asset_ids": [
+        "28847064819622089121885447488686160222257824825996530777290431497426397529830",
+        "95565721392615186509472302350874831636703662782454424592080836229119045833108"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $80,000 in July?",
+        "slug": "will-bitcoin-reach-80k-in-july-2026",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 18527.047478,
+        "liquidity": 60652.35934,
+        "volume_total": 813116.9291469989,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x7d64a1533a7d69055205382f1f37d5e0057b5fc40c75ee36df30438b1b0992e2",
+      "asset_ids": [
+        "4312305281814395596260593519949619410105089122167753732753658817137735672488",
+        "105407172085094061682215358896200695632001206079993239446329939700599760968157"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $82,500 in July?",
+        "slug": "will-bitcoin-reach-82pt5k-in-july-2026",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 12059.100811000002,
+        "liquidity": 93282.14067,
+        "volume_total": 663900.0098489997,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x7fc7fc18838db95a2e632d450047f356d29c5396ad86061ecbb54cf4e56b1d3a",
+      "asset_ids": [
+        "6170190069474167135920512359921603230552774881321543857661491799020527032832",
+        "40584940100644640651061059905485406714175514650677575951479391251811454258312"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $68,000 on July 22?",
+        "slug": "bitcoin-above-68k-on-july-22-2026",
+        "event_id": "706882",
+        "event_slug": "bitcoin-above-on-july-22-2026",
+        "event_title": "Bitcoin above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 8879.573252,
+        "liquidity": 21087.10783,
+        "volume_total": 11713.601707,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x800f5c6500f2b3ed50e35691ee2eba955af1362627907c2b141fa24bd9df6bf2",
+      "asset_ids": [
+        "36548633826527840666193583444277938184141028872497850584266312014479273475655",
+        "68298433437802577203387950388974805527982051713215974249749686691379451953463"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $68,000 on July 20?",
+        "slug": "will-bitcoin-reach-68k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 17035.331993,
+        "liquidity": 15096.89212,
+        "volume_total": 17035.331993,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x84fdc3f917e34acca874f93d978e84ed0c08969903ddf40a5d65274b3a5b4fdf",
+      "asset_ids": [
+        "110439449768613802110790243898351375650535979513820669361590931221457616396762",
+        "71940078455524699585822697954608343130226662273950516751010200431921477907081"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $75,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-75000-by-december-31-2026-from-june-8",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 2395.387989,
+        "liquidity": 42023.3266,
+        "volume_total": 78650.79068699997,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x87337f8aa06424393c55c3bb895959e55eaf77136a14c569f6c6a069349a6585",
+      "asset_ids": [
+        "57096369256549628110121448303551521492340987074729369337443756645540361947684",
+        "86928526742840396483121295754042955636612018572431581206298718177116571697884"
+      ],
+      "metadata": {
+        "question": "Will the price of Solana be above $70 on July 21?",
+        "slug": "solana-above-70-on-july-21-2026",
+        "event_id": "703273",
+        "event_slug": "solana-above-on-july-21-2026",
+        "event_title": "Solana above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 2589.703417,
+        "liquidity": 9177.94467,
+        "volume_total": 3714.7645270000003,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x87ce569b59cb944493af5ddd228f12ddaf02c489a24261c4a4ce588f1ad5b168",
+      "asset_ids": [
+        "23576808339032091158214876377244000561704347994617051585138898163081337942187",
+        "8694589464978221637857698715368972081444721069779900362834705411939794585063"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $62,000 July 20-26?",
+        "slug": "will-bitcoin-dip-to-62k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 5218.150643999999,
+        "liquidity": 11226.0135,
+        "volume_total": 5218.150644000001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x884ef8255ced1751ec7254922a40422d00907bd4fbbb53db31cfc7cdef91952f",
+      "asset_ids": [
+        "1506948343923525014139221202574664365999788057068588764148409548138102847814",
+        "73742949232015768839164362363676243176422538478258032031608491606173220124333"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $64,000 and $66,000 on July 26?",
+        "slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-july-26-2026",
+        "event_id": "721957",
+        "event_slug": "bitcoin-price-on-july-26-2026",
+        "event_title": "Bitcoin price on July 26?",
+        "end_date": "2026-07-26T16:00:00Z",
+        "volume_24h": 1100.9966650000001,
+        "liquidity": 6415.1151,
+        "volume_total": 1100.9966650000001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x885a6abefad122348b4fbd503473d7fd1f9035d0438cf988a7591620f316a859",
+      "asset_ids": [
+        "106722178102302988256241610384561546855057790384749278490135208236665942286983",
+        "112640187121872104723655834799934821712465419714201363140089615513884600316497"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $130,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-130000-by-december-31-2026-756-151-855",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 3048.6094999999996,
+        "liquidity": 58940.02364,
+        "volume_total": 1080510.9213879998,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x886783d9738f0a5d1c791ac350a8a2407d8413c8ee927c84d699b697c6c2ef84",
+      "asset_ids": [
+        "27731329930697901743173834764430361324995738641763182818160168104943805599401",
+        "64603813064357679536178171289689482448254861410307029005872848693988594556104"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $70,000 on July 22?",
+        "slug": "bitcoin-above-70k-on-july-22-2026",
+        "event_id": "706882",
+        "event_slug": "bitcoin-above-on-july-22-2026",
+        "event_title": "Bitcoin above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 1630.110047,
+        "liquidity": 21892.17079,
+        "volume_total": 4057.612969000001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x8891d1ecf806e8af94b7d1c9a90fc603c46fb9fa321024e2b1abd6ec4a581b63",
+      "asset_ids": [
+        "27583693027086234208023493950998271039361633450616388068369169961775817786302",
+        "58931400593236120709584970574088737914999879065277226760361302654981872079735"
+      ],
+      "metadata": {
+        "question": "Will Solana dip to $30 in July?",
+        "slug": "will-solana-dip-to-30-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 928.332,
+        "liquidity": 37168.18483,
+        "volume_total": 13790.103755000002,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x889b5a8a9e17194cc695bd2953cb7f7e743a91af51458574a7f7305ea3db1a6d",
+      "asset_ids": [
+        "61127485425428123964933523726732962450656482281140385682965080691083315259443",
+        "80605469001320930669020609932374933991787382760238373182892244888821366495591"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $64,000 on July 25?",
+        "slug": "bitcoin-above-64k-on-july-25-2026",
+        "event_id": "717846",
+        "event_slug": "bitcoin-above-on-july-25-2026",
+        "event_title": "Bitcoin above ___ on July 25?",
+        "end_date": "2026-07-25T16:00:00Z",
+        "volume_24h": 1197.28,
+        "liquidity": 16427.564,
+        "volume_total": 2798.1462130000004,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x88bc20150e0efc2f6d508e4f6ee2af88f5c8a37a1f9fe861f3de2919084d01d8",
+      "asset_ids": [
+        "100214147156647696460967207752405358014075479295716996540876401956811715133032",
+        "15398608145287806139091031489759941158000081314021318753966997359319221784491"
+      ],
+      "metadata": {
+        "question": "Will Solana dip to $20 in July?",
+        "slug": "will-solana-dip-to-20-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 2004.0,
+        "liquidity": 28716.15591,
+        "volume_total": 33151.975631,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x8a448de3c48e15f69583596f27b3f20da00729aa0de13f50032d1a713ebdc19d",
+      "asset_ids": [
+        "53940577996893803221457909067921749225886592836692636095339332278369234760242",
+        "24624160791223056643812024436959129721707977271884157111622648132437613898890"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $1,700 on July 22?",
+        "slug": "ethereum-above-1700-on-july-22-2026",
+        "event_id": "706871",
+        "event_slug": "ethereum-above-on-july-22-2026",
+        "event_title": "Ethereum above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 916.2605,
+        "liquidity": 17516.81722,
+        "volume_total": 5866.5256359999985,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x8b665c7839dc9a3285dd46d33cdeb603f06c366b7a1721fe2737fe3fc5f0c334",
+      "asset_ids": [
+        "6201690358834767324118511107104715217017185334422167832701650964980951385373",
+        "99518702552863676412228772832749986557152412263375554689838910533879383278495"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $62,000 on July 21?",
+        "slug": "bitcoin-above-62k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 44248.959634,
+        "liquidity": 27776.61081,
+        "volume_total": 69900.73290700001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef",
+      "asset_ids": [
+        "32100646597103151520708930825184762124585961199171649862922931416837210460836",
+        "9559276321001818883961104494552484062900112508189583684811819214039169792088"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+        "slug": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 11846.545212,
+        "liquidity": 47235.8657,
+        "volume_total": 650574.7633689995,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x909bffb66c842fb092b13780ebbc2e4f2e3b814e3d9ad302fc265cd92d215f85",
+      "asset_ids": [
+        "7654845489125342162845117955949132573815656981473109454549179217329398418381",
+        "43655830760360526484249176371348520458110912261520317691037309959817907587217"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $2,300 on July 22?",
+        "slug": "ethereum-above-2300-on-july-22-2026",
+        "event_id": "706871",
+        "event_slug": "ethereum-above-on-july-22-2026",
+        "event_title": "Ethereum above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 871.0,
+        "liquidity": 22035.90983,
+        "volume_total": 876.0,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x916d89e4ba22568763dd153531efd685a1d465ad157339e0ffc81dbb6885ca61",
+      "asset_ids": [
+        "73769773046007727374531947327192634252875100965138619052100765892266043959135",
+        "15710525480448889254766605820312761373882786549757118431634104562205370863433"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $2,300 in July?",
+        "slug": "will-ethereum-reach-2300-in-july-2026",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 8465.160183,
+        "liquidity": 37082.94807,
+        "volume_total": 167766.00282999908,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x92b9c5b245a8d82669b34c6bdb7a26587b4412fe6d606301c961e904cfa32762",
+      "asset_ids": [
+        "65644757702206950162636707352918025800601834520453373548590833086042343776752",
+        "42836978071647214383005467757168368977853365609558636057915236809715378851740"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $2,500 in July?",
+        "slug": "will-ethereum-reach-2500-in-july-2026",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 51674.510895999985,
+        "liquidity": 30738.9373,
+        "volume_total": 536487.0262740023,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x9405e77e944d4fbb4b717b546bea9b8491578bc14abf7fe198daa75924b08563",
+      "asset_ids": [
+        "51359182832914662941920302633302908854985163079264641753833576900039129835607",
+        "374113709091916838030559526305527792763797116686014020144325610141628787221"
+      ],
+      "metadata": {
+        "question": "Will the price of XRP be above $1.60 on July 25?",
+        "slug": "xrp-above-1pt6-on-july-25-2026",
+        "event_id": "717879",
+        "event_slug": "xrp-above-on-july-25-2026",
+        "event_title": "XRP above ___ on July 25?",
+        "end_date": "2026-07-25T16:00:00Z",
+        "volume_24h": 3033.255812,
+        "liquidity": 13347.89251,
+        "volume_total": 3033.255812,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0x96156036b132d16e711482e44a9f16380b1636d90926f6f1018615e394ad4319",
+      "asset_ids": [
+        "2723581564477591038603539651031208952148439831188648132572886970739705777198",
+        "88150689414853326038163841506526804322244699227765020356650389774211790287192"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,100 in July?",
+        "slug": "will-ethereum-dip-to-1100-in-july-2026",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 1015.582,
+        "liquidity": 30794.15995,
+        "volume_total": 152555.99196499996,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x96227f0ab160811138f0a89a73d62102fdb0b5502fae58054c5e57501e837703",
+      "asset_ids": [
+        "68369083298047416733665407832646898951678982681034404890751618701701422440642",
+        "10546357070097221909373966812038269114436212837622348708035979782027789473970"
+      ],
+      "metadata": {
+        "question": "Will Solana dip to $50 in July?",
+        "slug": "will-solana-dip-to-50-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 9936.4351,
+        "liquidity": 26355.65812,
+        "volume_total": 69759.66919299998,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0x96a08bb811d5da7cf9acf5e6be7ee19b61bfa14d65b2ae6fd7a016db206fa29b",
+      "asset_ids": [
+        "90454419271269607940375616804558278248234863605218123371238917172382999986153",
+        "17083628907177925378298871826203658755641432848492251396882525505334498204654"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $70,000 July 20-26?",
+        "slug": "will-bitcoin-reach-70k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 1521.201629,
+        "liquidity": 12457.8898,
+        "volume_total": 1521.2016289999997,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x96f4c4f946f9f63a3a40ae309898e63bb37750418695b1d6c782725f58d25af2",
+      "asset_ids": [
+        "41878064149386815676353154600518964373139503252597415711259793695317457863142",
+        "55980077957412487238220861787186635043301824079824852768174228156116154628423"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,700 in July?",
+        "slug": "will-ethereum-dip-to-1700-in-july-2026-from-july-6",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 7317.829378,
+        "liquidity": 30648.7045,
+        "volume_total": 100582.94133500001,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0x983c70d1f5abb2ca773c69ff64cb676d9b4bf22dfab99295fa6b0c446abcd619",
+      "asset_ids": [
+        "100860801116945776757475103490941688247967257635881783317269275003446031533241",
+        "10788581255022010909185502558706210209250048321481564586770075110608621752946"
+      ],
+      "metadata": {
+        "question": "Will Coinbase Global, Inc. (COIN) hit (LOW) $155 Week of July 20 2026?",
+        "slug": "will-coin-dip-to-155-by-july-20-2026",
+        "event_id": "715281",
+        "event_slug": "will-coin-hit-week-of-july-20-2026",
+        "event_title": "What will Coinbase Global, Inc. (COIN) hit Week of July 20 2026?",
+        "end_date": "2026-07-24T20:00:00Z",
+        "volume_24h": 1246.810244,
+        "liquidity": 426.8566,
+        "volume_total": 1246.810244,
+        "crypto_matches": [
+          "coinbase"
+        ]
+      }
+    },
+    {
+      "market_id": "0x9a94e72d36ae1a6bb18e9de07202dbfdacbaa14e170b7eed5576bf18192439cf",
+      "asset_ids": [
+        "13127195651321406181065261056148741917367268901499521498921762140732149686777",
+        "107223837814534165591214239062488539813528544672045291453257499981986633202614"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $60,000 on July 22?",
+        "slug": "bitcoin-above-60k-on-july-22-2026",
+        "event_id": "706882",
+        "event_slug": "bitcoin-above-on-july-22-2026",
+        "event_title": "Bitcoin above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 8032.372361999999,
+        "liquidity": 21767.70992,
+        "volume_total": 18510.849498000003,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x9acc543deb6148979bcf1433326d3c87058183b444e9dc39bab7bced0252c52a",
+      "asset_ids": [
+        "76775375296033651317898012041289573382116059705683933691523480898942221844797",
+        "18003564518755876597430706411417865441386293166027128009342507707247056749212"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $60,000 in July?",
+        "slug": "will-bitcoin-dip-to-60000-in-july-20260706151220612-754",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 67826.63488999996,
+        "liquidity": 60217.5495,
+        "volume_total": 396928.0326530001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x9f0c720435d52850546f1490ac5aadfd92cb6e2c68c3b7c44c13d22937ae8852",
+      "asset_ids": [
+        "101847032913374019828041026226814463806314275853830261035026559123258540593215",
+        "114184526717605290177185344629792435692046380912920803923045097882536891969981"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $74,000 on July 22?",
+        "slug": "bitcoin-above-74k-on-july-22-2026",
+        "event_id": "706882",
+        "event_slug": "bitcoin-above-on-july-22-2026",
+        "event_title": "Bitcoin above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 1145.996,
+        "liquidity": 41662.64416,
+        "volume_total": 1804.662665,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0x9f5df8a73f0a10fe6a9d94157ce560695ca06beb5d4b35d6bf5bade122d2396a",
+      "asset_ids": [
+        "6989485561591661636939157686421830370787424824796671331450167278774217648140",
+        "44661697740585097129047787832937936217584467437609930004846901096347824786016"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $64,000 and $66,000 on July 21?",
+        "slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-july-21-2026",
+        "event_id": "703238",
+        "event_slug": "bitcoin-price-on-july-21-2026",
+        "event_title": "Bitcoin price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 5016.275193000001,
+        "liquidity": 19255.7788,
+        "volume_total": 6351.813009999998,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xa153768b7478bfc39370ae3e09d33b6787b74fcf4ecc28f08e8d975834c14aa8",
+      "asset_ids": [
+        "81854718918772282701655062631207026972425604405161668837483008441638842586250",
+        "16247137018138011424163794694762649078602505852551398929581015820935359944288"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $68,000 on July 26?",
+        "slug": "bitcoin-above-68k-on-july-26-2026",
+        "event_id": "721969",
+        "event_slug": "bitcoin-above-on-july-26-2026",
+        "event_title": "Bitcoin above ___ on July 26?",
+        "end_date": "2026-07-26T16:00:00Z",
+        "volume_24h": 2345.421817,
+        "liquidity": 15105.2864,
+        "volume_total": 2345.421817,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xa4b5a510a25f5a4322b1123bdac3b52262e44a3e84ca146d1d56032455e37dfd",
+      "asset_ids": [
+        "78011547634739959429680360090460965397048005458997884500515374944772188597524",
+        "73918358998647084730753477293539194543870611687585018721576002908068817803257"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be greater than $74,000 on July 22?",
+        "slug": "will-the-price-of-bitcoin-be-greater-than-74000-on-july-22-2026",
+        "event_id": "706870",
+        "event_slug": "bitcoin-price-on-july-22-2026",
+        "event_title": "Bitcoin price on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 1051.13,
+        "liquidity": 36595.246,
+        "volume_total": 1861.266666,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xa4cab194f7487ecbe058aa8278a45a51487afe828af6c3c2eed5b096639c23e9",
+      "asset_ids": [
+        "19943765923041986158199567276766087880765721829443680662606688720327096983339",
+        "59531390906589834551222942036774353230155446887615185065265735757617192669055"
+      ],
+      "metadata": {
+        "question": "Will Hyperliquid dip to $20 by December 31, 2026?",
+        "slug": "will-hyperliquid-dip-to-20-by-december-31-2026-588-679",
+        "event_id": "89559",
+        "event_slug": "what-price-will-hyperliquid-hit-before-2027",
+        "event_title": "What price will Hyperliquid hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 5317.61,
+        "liquidity": 1125.4853,
+        "volume_total": 184241.3652880001,
+        "crypto_matches": [
+          "hyperliquid"
+        ]
+      }
+    },
+    {
+      "market_id": "0xa5e68cd1a977e294350c79f37a20181f66fe017a68e24ebacd19e65640946d2a",
+      "asset_ids": [
+        "97305085248939915948076254207246953533710367464980804943159201498255487564681",
+        "74688233996655490813518268761284868354011132001307729243128802204408129419098"
+      ],
+      "metadata": {
+        "question": "Will Solana reach $140 in July?",
+        "slug": "will-solana-reach-140-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 2769.4681010000004,
+        "liquidity": 48426.05052,
+        "volume_total": 85170.661221,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0xa7d7ed69cfd6107e5e005556730dcf45727c1cdd1001f0378f5e471526181c47",
+      "asset_ids": [
+        "18571303954259773157233385333455041418270179723020753158306812650937565180666",
+        "7142024470612936735428754056387382685168052776672130900761925227324373567635"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $1,000,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-1000000-by-december-31-2026-946",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 10150.189792000001,
+        "liquidity": 103182.87664,
+        "volume_total": 1967385.392721015,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xa87d187ede42f427826ea1cf3f8157cc72e8fdd2f77a7c3ecb19f755c8bdba2b",
+      "asset_ids": [
+        "49946918445697190219841430852453250716259446960774976661659215926735205565643",
+        "36490775961315705425855334242688897865419379670257031423846540303813273786668"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $58,000 and $60,000 on July 21?",
+        "slug": "will-the-price-of-bitcoin-be-between-58000-60000-on-july-21-2026",
+        "event_id": "703238",
+        "event_slug": "bitcoin-price-on-july-21-2026",
+        "event_title": "Bitcoin price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 4075.6998980000003,
+        "liquidity": 23705.36279,
+        "volume_total": 14147.814107999991,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
+      "asset_ids": [
+        "111461019317477869113562870983413193129710955692959493083133606404494525367686",
+        "20508072772404576884266330300293267272741800260494416818259836712249628797288"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+        "slug": "will-ethereum-dip-to-1000-by-december-31-2026-273-175",
+        "event_id": "89519",
+        "event_slug": "what-price-will-ethereum-hit-before-2027",
+        "event_title": "What price will Ethereum hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 1259.10051,
+        "liquidity": 47742.8358,
+        "volume_total": 1368209.5579650041,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xacd925c4567873d038546645f3ad7173ddd337dd7ef8a630e4e209792bf2f71a",
+      "asset_ids": [
+        "65148873374690981839093210628944451145610661209739137417192215389388073276307",
+        "52989013325913881325628804383117473386239572672345591786250835306100801610077"
+      ],
+      "metadata": {
+        "question": "Will the price of XRP be between $0.90 and $1.00 on July 21?",
+        "slug": "will-the-price-of-xrp-be-between-0pt90-1pt00-on-july-21-2026",
+        "event_id": "703298",
+        "event_slug": "xrp-price-on-july-21-2026",
+        "event_title": "XRP price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 893.645473,
+        "liquidity": 10227.44474,
+        "volume_total": 893.6454729999999,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0xad20e98ca7442f29e8c805e604070e53d716257ee95b772e220bbcdd234211c2",
+      "asset_ids": [
+        "53664213571742714392006990313854754115760355654090421208519178215971955349148",
+        "48689532505946170364553991441027576471792310133331762152298792513141259986664"
+      ],
+      "metadata": {
+        "question": "Will the price of XRP be above $1.50 on July 24?",
+        "slug": "xrp-above-1pt5-on-july-24-2026",
+        "event_id": "714157",
+        "event_slug": "xrp-above-on-july-24-2026",
+        "event_title": "XRP above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 4458.328437,
+        "liquidity": 15714.91698,
+        "volume_total": 4468.328437,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0xae4aa85b8a3fd462de9b69cdaa30bebf9f0e151612d669a459591b8fa84ccf1a",
+      "asset_ids": [
+        "28382340362788788851764062757181186603514023075043886607558203630520986484344",
+        "17050460211827243929310583606600570598185424102054779588581288779201845091652"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $66,000 on July 22?",
+        "slug": "bitcoin-above-66k-on-july-22-2026",
+        "event_id": "706882",
+        "event_slug": "bitcoin-above-on-july-22-2026",
+        "event_title": "Bitcoin above ___ on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 5325.573051,
+        "liquidity": 22382.808,
+        "volume_total": 14708.525973000002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xae9371b82303032df14dd6d1b2edf57add61a073cd8fa2d4340e1a35e18ed9b5",
+      "asset_ids": [
+        "10664337798123736696260556542432579736128414362383690138653747665465227499179",
+        "100884095534364268769321993699449844260443547762651923948519421267861169635220"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $2,400 in July?",
+        "slug": "will-ethereum-reach-2400-in-july-2026",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 13155.134397999998,
+        "liquidity": 32370.02854,
+        "volume_total": 208766.0631159995,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xaee459df4cb150ae289c6da3bc6f6cc231516ffd591b7ba7259ddd6c0ec387ff",
+      "asset_ids": [
+        "6243596354229250750651961719918504784557464373555430708704356279942387265198",
+        "23911417761439560958708040738840212193505776462965762910886403300145006586887"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $70,000 on July 20?",
+        "slug": "will-bitcoin-reach-70k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 3786.448696,
+        "liquidity": 21226.44034,
+        "volume_total": 3786.448696,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xaf359006ae3fe41cdc8e1dfbaab69a63f1a7fe3c21734a09a9b44bc29549c232",
+      "asset_ids": [
+        "78061150422093577649110238975056256606321931326870330913989313463158076170690",
+        "93540113402372878247185736882740147542664800697535684020079890190752425333347"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $64,000 on July 21?",
+        "slug": "bitcoin-above-64k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 41506.17736099999,
+        "liquidity": 25244.4117,
+        "volume_total": 46103.03928999998,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xaf921d457c537e8df4f0435a4794d7277706f8fcb7199ebb8d3f095429972a5f",
+      "asset_ids": [
+        "114042160384779859593242232021990818884248378692498765481167953482677573927193",
+        "75737260859726145667790924385405946206796996926951769439681474634759254099971"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be between $1,600 and $1,700 on July 21?",
+        "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-july-21-2026",
+        "event_id": "703248",
+        "event_slug": "ethereum-price-on-july-21-2026",
+        "event_title": "Ethereum price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 3768.182221,
+        "liquidity": 16996.88309,
+        "volume_total": 3773.182221,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xb08d7a9424d575066a285651d38185df811483d7f7d26bc3a3e724157ca258a3",
+      "asset_ids": [
+        "63210753987069886856641838375066357501635955560152138186736190816470790828304",
+        "2157906118105545729860608742243761768172454252860662354542481658319806754703"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be greater than $2,400 on July 22?",
+        "slug": "will-the-price-of-ethereum-be-greater-than-2400-on-july-22-2026",
+        "event_id": "706885",
+        "event_slug": "ethereum-price-on-july-22-2026",
+        "event_title": "Ethereum price on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 871.0,
+        "liquidity": 16182.74667,
+        "volume_total": 986.0,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xb36f72535630627791233ed6287f3bdd92bfe44aa9d3066f208d2bb10df3e301",
+      "asset_ids": [
+        "93708427659459100415746932545824331099336730384895014374645530346759063382284",
+        "96739290995617522761248338703210562907742403008930196950927751826124808155297"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $54,000 on July 25?",
+        "slug": "bitcoin-above-54k-on-july-25-2026",
+        "event_id": "717846",
+        "event_slug": "bitcoin-above-on-july-25-2026",
+        "event_title": "Bitcoin above ___ on July 25?",
+        "end_date": "2026-07-25T16:00:00Z",
+        "volume_24h": 1224.252227,
+        "liquidity": 14007.09835,
+        "volume_total": 1305.276727,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xb4da71432a95cc08e97ef131ffc114c00784d4b399e9ed839060f6762f653e08",
+      "asset_ids": [
+        "92254302413614449307141284041798281301713734790797285942120796634226917476159",
+        "28575860387182989694348252994724601317519877383373475944936210926940097488883"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $68,000 on July 24?",
+        "slug": "bitcoin-above-68k-on-july-24-2026",
+        "event_id": "714129",
+        "event_slug": "bitcoin-above-on-july-24-2026",
+        "event_title": "Bitcoin above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 835.984971,
+        "liquidity": 19811.7966,
+        "volume_total": 1567.1466249999996,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xb7ed395ae30a86b7afaadb7ea15a9505561c43154bc29e46dde6a7fc5f72e575",
+      "asset_ids": [
+        "61469169281050860184171805506286825129140302823299790732211298462133430607277",
+        "98904630982683629996335903892800744168820789281522060661113200289758813722016"
+      ],
+      "metadata": {
+        "question": "Will the price of XRP be above $1.00 on July 24?",
+        "slug": "xrp-above-1-on-july-24-2026",
+        "event_id": "714157",
+        "event_slug": "xrp-above-on-july-24-2026",
+        "event_title": "XRP above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 2083.333332,
+        "liquidity": 15767.04763,
+        "volume_total": 2083.333332,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0xb92ed12eacb19f0c9a686eb972a74f1a7a500971ff37ca21865e20342e9c88a1",
+      "asset_ids": [
+        "92271284218309876752996066813424203810170765413108685287489750136993520744263",
+        "49470076180083302187863643835422310529187274508392528161686180231740899912321"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $54,000 on July 23?",
+        "slug": "bitcoin-above-54k-on-july-23-2026",
+        "event_id": "710427",
+        "event_slug": "bitcoin-above-on-july-23-2026",
+        "event_title": "Bitcoin above ___ on July 23?",
+        "end_date": "2026-07-23T16:00:00Z",
+        "volume_24h": 1421.62857,
+        "liquidity": 22034.48385,
+        "volume_total": 1520.7295700000002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xbb379a14cd03f68c35c279ddbd928a6326f4fd2e21827f8cdaaf59715d6df50e",
+      "asset_ids": [
+        "89384721767526056909881321094852287855436067743554155484781205764118128944311",
+        "89935193776001764234914810530894985625350942201527563326613427606200761992090"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 3422.290657,
+        "liquidity": 78655.3599,
+        "volume_total": 1239179.9640859973,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xbe20fcfd54937c2a48a7b8521ca349e6a2c4373566328ebb950a8c35ab1be3d9",
+      "asset_ids": [
+        "70060007759742302808850203923230495967841006347410479320265457231119910877637",
+        "94252409631375149642232709930779092548259642333831512866206597068377247772631"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $67,500 in July?",
+        "slug": "will-bitcoin-reach-67pt5k-in-july-2026",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 95021.92809500001,
+        "liquidity": 54510.6869,
+        "volume_total": 1519348.4394549972,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xbfefe500c3fea4d8067f39246e4d9404a6fe0ea3040e1366d4ac02367d751c46",
+      "asset_ids": [
+        "78686353514705321228801510541034212126706648486090109749813429275530339123120",
+        "113384909315286427895253075840936333609056140759702064505761399190279923771325"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $55,000 in July?",
+        "slug": "will-bitcoin-dip-to-55k-in-july-2026-381",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 39171.15835299999,
+        "liquidity": 71647.81599,
+        "volume_total": 632049.9642970007,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xc1f49b68e8f52d4a117d0fff57da80037048e297b13c76bd333e8f88beee1f18",
+      "asset_ids": [
+        "3447417095483749355805113352091720169007096889791972668209652617946564119253",
+        "113739534097593207235697803633162323602650840860557833875566868536968573603044"
+      ],
+      "metadata": {
+        "question": "Will Solana reach $110 in July?",
+        "slug": "will-solana-reach-110-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 860.06407,
+        "liquidity": 17266.78107,
+        "volume_total": 41700.985127999964,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0xc3fd783dad88fb592fab330d91d7791be39a8e4dbc375c30bfb04692c308c516",
+      "asset_ids": [
+        "101796428304114435817989602994131647488247163181308207841887566297896559505516",
+        "108276362228257201858758483559727939174079677979333834416515264186714521279945"
+      ],
+      "metadata": {
+        "question": "Will Solana reach $80 in July?",
+        "slug": "will-solana-reach-80-in-july-2026-from-july-9",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 1280.351194,
+        "liquidity": 8352.40591,
+        "volume_total": 16949.149284000003,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0xc4246bc25627c79f9ba63a8c8abf99711311439d7ba2ffa20cd67f566f0357cc",
+      "asset_ids": [
+        "92822322236010831657648208458927250244250751634117690475212813747374783609397",
+        "33598807343608180607282443024358468130104046449763118112164539994502304247759"
+      ],
+      "metadata": {
+        "question": "Will Solana reach $100 in July?",
+        "slug": "will-solana-reach-100-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 11641.711064000001,
+        "liquidity": 17815.41244,
+        "volume_total": 42265.962779,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0xc4576af73736e2c4340c049b1c89d11e960dbdf234bd1dc40ee0733c905a3cfe",
+      "asset_ids": [
+        "58186951891672514971583912432799267994339954768202145554996639679903885130717",
+        "59930346619398420654140282523557020757803707204775935168923772831942083776551"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $1,700 on July 21?",
+        "slug": "ethereum-above-1700-on-july-21-2026",
+        "event_id": "703237",
+        "event_slug": "ethereum-above-on-july-21-2026",
+        "event_title": "Ethereum above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 4006.0665589999994,
+        "liquidity": 19992.43159,
+        "volume_total": 8027.686709999999,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xc4ba28df5d685c31301fafe5f2af8bf0d8f8851edad803dc9355abd498a8ac72",
+      "asset_ids": [
+        "12759793343098398752030771290382451977619391805247056068492892737944056050250",
+        "57571796413767916910927214426875647694277417188908613345662803199447193213346"
+      ],
+      "metadata": {
+        "question": "Will Solana dip to $70 on July 20?",
+        "slug": "will-solana-dip-to-70-on-july-20",
+        "event_id": "723985",
+        "event_slug": "what-price-will-solana-hit-on-july-20",
+        "event_title": "What price will Solana hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 2350.7379570000003,
+        "liquidity": 9064.68882,
+        "volume_total": 2350.7379569999994,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0xc564e47b7a853f3e52ea7b8e28d69ed99fcb284929364fd0f8024c2bca03ea96",
+      "asset_ids": [
+        "93924969469939330995194645669345334142528685509853517456507765752635309176671",
+        "97935576048470682856410770515093410471930345625703730314648450517169216708534"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $80,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-80000-by-december-31-2026-from-june-8",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 10342.307974000001,
+        "liquidity": 27471.8544,
+        "volume_total": 136156.83356800003,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xc84688e9a008a57f44b4c032f3c5f633fe27cd6478c1c6d7d4a1c9f49067b092",
+      "asset_ids": [
+        "8708986629762584986635936763958564666447548385498836631917097227840713256666",
+        "84776422857279716847246486265782238307708943830099989353747472871058008827764"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $100,000 in July?",
+        "slug": "will-bitcoin-reach-100k-in-july-2026",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 86283.07141999998,
+        "liquidity": 89847.10919,
+        "volume_total": 1704039.3961950024,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xcb1a7d9576a9ed6cee4042c4685fd74de0da64f2c10eee4c423164a484c4a160",
+      "asset_ids": [
+        "112476881095939957693932713364809488826296999158781069361513920287734699434746",
+        "97747635954744103896891713277981130984834176143569194104298977724991461296957"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $58,000 on July 24?",
+        "slug": "bitcoin-above-58k-on-july-24-2026",
+        "event_id": "714129",
+        "event_slug": "bitcoin-above-on-july-24-2026",
+        "event_title": "Bitcoin above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 5726.946544,
+        "liquidity": 19265.80711,
+        "volume_total": 8265.084114000001,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xce3c54c3e773e8b3bf73e4c12af93205b21195d03b9c386e22f274b9acfc2c56",
+      "asset_ids": [
+        "13887983551129862992605123088744175927084435631400400451585519366058907542147",
+        "41832664285845832459030640969891483663884721696292020563915305291791682631668"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+        "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 26959.075537999997,
+        "liquidity": 133912.5509,
+        "volume_total": 2227946.875142993,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xcf25ccc8360f3952139fb5e3f14cb9bb0636cb53d0e30e947321ceccab7e9780",
+      "asset_ids": [
+        "101639751789549589765350117072740510018809594718571111931328241076831078702528",
+        "38508858428676968447825900892305750232615791339175195608011299023691549494960"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,500 by December 31, 2026?",
+        "slug": "will-ethereum-dip-to-1500-by-december-31-2026-865-787",
+        "event_id": "89519",
+        "event_slug": "what-price-will-ethereum-hit-before-2027",
+        "event_title": "What price will Ethereum hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 6343.327055000001,
+        "liquidity": 93484.1456,
+        "volume_total": 1480965.2221810047,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xcfffaf59b676370a2f7b88524e704cccae45f58baac84a359a773321b1ce7013",
+      "asset_ids": [
+        "42043989924752370071727364671203477877852381891258644762661250168345325374802",
+        "26948192818255334780035232880011515090238682100046896279209626005961788950401"
+      ],
+      "metadata": {
+        "question": "Will Solana dip to $75 on July 20?",
+        "slug": "will-solana-dip-to-75-on-july-20",
+        "event_id": "723985",
+        "event_slug": "what-price-will-solana-hit-on-july-20",
+        "event_title": "What price will Solana hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 6144.51053,
+        "liquidity": 8538.43257,
+        "volume_total": 6144.510529999992,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0xd13af2bf9ed3edb2dd0179bb95027ec045769e9bd88cf2434fdfb6d547bf2676",
+      "asset_ids": [
+        "53896282183793452559884334049853662954520471106674838210393481441861675822636",
+        "66204004198359001040092123718742641879838155377767780307694524843788700790158"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $60,000 on July 23?",
+        "slug": "bitcoin-above-60k-on-july-23-2026",
+        "event_id": "710427",
+        "event_slug": "bitcoin-above-on-july-23-2026",
+        "event_title": "Bitcoin above ___ on July 23?",
+        "end_date": "2026-07-23T16:00:00Z",
+        "volume_24h": 9426.588248,
+        "liquidity": 19473.24552,
+        "volume_total": 11900.077664999999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xd3007efc22704849d2d85624126225f9b2b5a506f5efda3fcef3200066b60279",
+      "asset_ids": [
+        "59887018085591092500754498544156273316700947973299625739436083665467423277157",
+        "17529690285871911515651606974346330741111490475932733813147927130022617709859"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $60,000 and $62,000 on July 21?",
+        "slug": "will-the-price-of-bitcoin-be-between-60000-62000-on-july-21-2026",
+        "event_id": "703238",
+        "event_slug": "bitcoin-price-on-july-21-2026",
+        "event_title": "Bitcoin price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 8041.266609999999,
+        "liquidity": 21932.30039,
+        "volume_total": 9956.427233000002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xd49505ee6f8635f46137d728e5c188c1d8e94c8d31fb36d1c52036963fb312a6",
+      "asset_ids": [
+        "50307365397671027427178755479015178553981844020385582316939629685193228055681",
+        "31157372056892923880397992535147679368092611812296426039907472018606450963721"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $62,000 on July 24?",
+        "slug": "bitcoin-above-62k-on-july-24-2026",
+        "event_id": "714129",
+        "event_slug": "bitcoin-above-on-july-24-2026",
+        "event_title": "Bitcoin above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 7349.115194999999,
+        "liquidity": 19656.4024,
+        "volume_total": 8951.240630000002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xd4bc13efc44a47db010904af16b7d832e55831d2a0b823382747a02a7d1dd47d",
+      "asset_ids": [
+        "3106179667666609455860820786573852427999503050617896962022603299993859280675",
+        "69082182221407966479073364803596880181994307205479038454534040723094070668892"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $63,000 on July 20?",
+        "slug": "will-bitcoin-dip-to-63k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 19346.965166,
+        "liquidity": 12789.07339,
+        "volume_total": 19346.965166,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xd7160ebe07fad2e198bcf26b2b29ca42afc751633686b9a34cc59044afdd81b1",
+      "asset_ids": [
+        "104916561408236350009745493080668660319133546847884574412181836623563467746644",
+        "55311738538821731527757051081363011451580300537545553953630385822860071368121"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $40,000 in July?",
+        "slug": "will-bitcoin-dip-to-40k-in-july-2026-457",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 3844.607,
+        "liquidity": 64940.6613,
+        "volume_total": 123554.37162599985,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xd793522f6b7225d809def141af6b3921d1dc3486e23920b56f1265ce7dd5ac9f",
+      "asset_ids": [
+        "68986129906439223225232106662132282040619758453740199486691873054129032196495",
+        "21963493378720226354940651861872519295495280694472493155287935760558319143038"
+      ],
+      "metadata": {
+        "question": "Will XRP reach $1.20 in July?",
+        "slug": "will-xrp-reach-1pt2-in-july-2026",
+        "event_id": "655633",
+        "event_slug": "what-price-will-xrp-hit-in-july-2026",
+        "event_title": "What price will XRP hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 6036.14815,
+        "liquidity": 13616.2099,
+        "volume_total": 14179.974595,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0xd8a5843555ba95455a28d895660c07c59b615184bf4ae64893992f3504797d29",
+      "asset_ids": [
+        "42439528758178981890895605039938161151582654744978607695897321288347422769852",
+        "97833343862930818195227623308740578715592429030471213372464381617895673543337"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $10,000 by December 31, 2026?",
+        "slug": "will-bitcoin-dip-to-10000-by-december-31-2026-888-644-567-258-946-853-325-494-356",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 2899.422999,
+        "liquidity": 91892.60335,
+        "volume_total": 814193.6532240008,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xda053892ac6cb8667beae9611d182cc328f6c4331e6ad62b685abf0c5876e963",
+      "asset_ids": [
+        "66764653822364402838678590812348828151381133581790740990436569260414934146279",
+        "101510439442653581429862078041333432283265010115647486585501688516183536700951"
+      ],
+      "metadata": {
+        "question": "Will the price of XRP be above $1.30 on July 21?",
+        "slug": "xrp-above-1pt3-on-july-21-2026",
+        "event_id": "703296",
+        "event_slug": "xrp-above-on-july-21-2026",
+        "event_title": "XRP above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 4003.0,
+        "liquidity": 25033.40983,
+        "volume_total": 4008.0,
+        "crypto_matches": [
+          "xrp"
+        ]
+      }
+    },
+    {
+      "market_id": "0xdaa4866bae18be58c5a79d2aeeffd035ec78f1bb49dbd88f72993997778a990f",
+      "asset_ids": [
+        "56078938060096976448086754249497300447360333783952000147427828224794011030104",
+        "11291662904897713174667903388388696640643610556195928998276904135282270136756"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $100,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-100000-by-december-31-2026-571-361-361",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 17798.46479,
+        "liquidity": 76484.4785,
+        "volume_total": 2259012.7700509913,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xdb190d8eff203f274f4abaecb46834f941909ecd5ac62f11e6c992367e0161e8",
+      "asset_ids": [
+        "86923716003196344332820431372509735835080591290172637773294841387219174551933",
+        "111663484922072847157984585908491554258749781306543002229888445863522143167477"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $60,000 on July 21?",
+        "slug": "bitcoin-above-60k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 41695.453857,
+        "liquidity": 68193.4881,
+        "volume_total": 69451.93467499998,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xdc0299aaaaa598726cacaf4d22e82a717b2157b3f809b711d75f9bb74cc67820",
+      "asset_ids": [
+        "86559074540590040157053958929168431173227715331827410181886057374796748610371",
+        "33466803557798409395377133251384901203910569687088359259621191903766057166214"
+      ],
+      "metadata": {
+        "question": "Will Solana reach $80 on July 20?",
+        "slug": "will-solana-reach-80-on-july-20",
+        "event_id": "723985",
+        "event_slug": "what-price-will-solana-hit-on-july-20",
+        "event_title": "What price will Solana hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 951.4981879999999,
+        "liquidity": 6972.45575,
+        "volume_total": 951.498188,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0xdc7f28599ac114610f5beb7d6a8c9f640d8425cd091a4e3804227aa62e88606c",
+      "asset_ids": [
+        "114242500109406458926353262446078757410607220835499402891552998007755774107644",
+        "99579562694663778874510365673895098813925087412444960466497064371616056039332"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $70,000 on July 23?",
+        "slug": "bitcoin-above-70k-on-july-23-2026",
+        "event_id": "710427",
+        "event_slug": "bitcoin-above-on-july-23-2026",
+        "event_title": "Bitcoin above ___ on July 23?",
+        "end_date": "2026-07-23T16:00:00Z",
+        "volume_24h": 907.4403130000001,
+        "liquidity": 19741.14705,
+        "volume_total": 1196.016067,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xdfbe36a1200c4ec361aa20733ede4d33085eef400c11d28a00079a2ba46d3d05",
+      "asset_ids": [
+        "83941365690100705016598436218432611620680744934194407871908427193342275160795",
+        "47232183594524568542746589077732708579086439914687792161683788061218094522412"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $47,500 in July?",
+        "slug": "will-bitcoin-dip-to-47pt5k-in-july-2026-918",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 42681.042766,
+        "liquidity": 86590.72284,
+        "volume_total": 408458.2946890002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xe284a52d608552290b056def0a62e1914b3ebe316407504f56f6361fafc68358",
+      "asset_ids": [
+        "103306680198948704554599811183197844953598147952241074674297011149394308706028",
+        "92816915429998265485709440266340158621084369220656661191529847288128743404723"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $70,000 in July?",
+        "slug": "will-bitcoin-reach-70k-in-july-2026",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 88821.744145,
+        "liquidity": 72490.0392,
+        "volume_total": 1108280.8259889986,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xe308779c32738f2975d399b6ca3b23acb128ca25cc7152131dea95dbc854ee6a",
+      "asset_ids": [
+        "64554848342772001218366691284838527724222035945121730688576856460263924796849",
+        "57271240922751868866023578973773811922232446233662511603285926986565699551012"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $62,000 on July 20?",
+        "slug": "will-bitcoin-dip-to-62k-on-july-20",
+        "event_id": "723967",
+        "event_slug": "what-price-will-bitcoin-hit-on-july-20",
+        "event_title": "What price will Bitcoin hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 9962.39146,
+        "liquidity": 14354.17032,
+        "volume_total": 9962.391459999999,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xe326d1abf5fb59b82ecfdff3348e75f90561eace327ba1bdc8d38d045ddbe775",
+      "asset_ids": [
+        "58908160299895538838177673280060816284346493901538403975218911918392404378292",
+        "44020894143429291435765313920570636537547227867267163638960074550696342100042"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+        "slug": "will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 13994.74,
+        "liquidity": 86253.857,
+        "volume_total": 999806.7957890002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xe3dc6041f4a9347fba0699a9eca602339bc2e58136ec21ec7e020145be5a4d3b",
+      "asset_ids": [
+        "15045613025373420142002888150886164215566260494342081831956930374854916689688",
+        "29653296228339556115849031763909831803310106073522709907374524966581165078203"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $1,950 on July 20?",
+        "slug": "will-ethereum-reach-1950-on-july-20",
+        "event_id": "723977",
+        "event_slug": "what-price-will-ethereum-hit-on-july-20",
+        "event_title": "What price will Ethereum hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 6825.867718,
+        "liquidity": 9630.67734,
+        "volume_total": 6825.867718,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xe498447cc887be42044835ac88ece14c34a158a3e6f5e1be07a89629d7100b61",
+      "asset_ids": [
+        "111980777182041914049532090212067582045951372497433914372279961101755150794640",
+        "54254559855190554676092301700006829028256400418803840241807070630670935253416"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $52,500 in July?",
+        "slug": "will-bitcoin-dip-to-52pt5k-in-july-2026-976",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 74572.747248,
+        "liquidity": 77264.19416,
+        "volume_total": 514481.69939300034,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xe68812553ebaeb81df6796424b099cd552c644fbbab6bcdbed1090c365f567dc",
+      "asset_ids": [
+        "45418434922766044755758595839212880502473738466945813144123330071924038726669",
+        "23471268681193423533058082266243935849403975721502007755712974763774184507839"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be above $2,000 on July 24?",
+        "slug": "ethereum-above-2000-on-july-24-2026",
+        "event_id": "714116",
+        "event_slug": "ethereum-above-on-july-24-2026",
+        "event_title": "Ethereum above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 2784.4742,
+        "liquidity": 17337.3231,
+        "volume_total": 5864.095154,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xea2b10e00e30966a592ceed42d71c0f40d18090cf78ab53fa4c38573f89803c0",
+      "asset_ids": [
+        "17596803097961701649138285505720463954681866990290057524856533552183161621952",
+        "110389923894877771155310379465762968598035385089543298918669471827455774591026"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $70,000 on July 24?",
+        "slug": "bitcoin-above-70k-on-july-24-2026",
+        "event_id": "714129",
+        "event_slug": "bitcoin-above-on-july-24-2026",
+        "event_title": "Bitcoin above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 2224.5722610000003,
+        "liquidity": 20935.52241,
+        "volume_total": 4595.660575,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xeae133a71045c94ab57717d3f4aab62758e2a915a27f9606e383024975264467",
+      "asset_ids": [
+        "55632531164259874581532086463096765375675122310464288883906870061905029632548",
+        "82003890293227858144443690621129151751310907536390973939184375026419648685691"
+      ],
+      "metadata": {
+        "question": "Will Hyperliquid reach $100 by December 31, 2026?",
+        "slug": "will-hyperliquid-reach-100-by-december-31-2026",
+        "event_id": "89559",
+        "event_slug": "what-price-will-hyperliquid-hit-before-2027",
+        "event_title": "What price will Hyperliquid hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 1497.73333,
+        "liquidity": 15465.6349,
+        "volume_total": 461287.2191049992,
+        "crypto_matches": [
+          "hyperliquid"
+        ]
+      }
+    },
+    {
+      "market_id": "0xec540d631a88397ca01a17e48193019b4d680fde10087a38d5c8467bfaae18c0",
+      "asset_ids": [
+        "5421398228940954401467007478148592154055068315416135326259909253093921651338",
+        "38886475756221510427772595680584111551041353863937182139408115177282486572304"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $45,000 in July?",
+        "slug": "will-bitcoin-dip-to-45k-in-july-2026-597",
+        "event_id": "655630",
+        "event_slug": "what-price-will-bitcoin-hit-in-july-2026",
+        "event_title": "What price will Bitcoin hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 5479.763415,
+        "liquidity": 51704.40109,
+        "volume_total": 254651.65932,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xecaffb221993c7e450e236a95c6e28918f94a1d8d1490f41903c2fe5e0278204",
+      "asset_ids": [
+        "57797577216305710908588136633118386846618547376951674862508774670821184087314",
+        "93322562391182983119890058561395697354387878310675684159059554594527267911463"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,600 in July?",
+        "slug": "will-ethereum-dip-to-1600-in-july-2026-from-july-6",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 6888.132197999999,
+        "liquidity": 30565.0424,
+        "volume_total": 72803.94021200004,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xed5ccdd7e012c219762d0aa8c2bac0d2a7b5427a5ce52af47a37940c8afeb183",
+      "asset_ids": [
+        "94560276839981510919105690827332464174580623858541568568287941351342862289594",
+        "251079066642987173591849579717299091725773390467446514681375395201466018923"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $54,000 on July 24?",
+        "slug": "bitcoin-above-54k-on-july-24-2026",
+        "event_id": "714129",
+        "event_slug": "bitcoin-above-on-july-24-2026",
+        "event_title": "Bitcoin above ___ on July 24?",
+        "end_date": "2026-07-24T16:00:00Z",
+        "volume_24h": 7075.577773999999,
+        "liquidity": 20451.09562,
+        "volume_total": 7125.677774,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xee3bd16bf1b5281be41c23ace65f1b2aef7d71fafcb03d4a75486eab46a175dc",
+      "asset_ids": [
+        "42966747596121647619432779203904885513136979057093082897759323955857711372762",
+        "60523487238078676623563873023992707350711182671542404091028347772354176789981"
+      ],
+      "metadata": {
+        "question": "Will Ethereum dip to $1,800 in July?",
+        "slug": "will-ethereum-dip-to-1800-in-july-2026-from-july-14",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 2377.88336,
+        "liquidity": 15039.90898,
+        "volume_total": 23991.950577000025,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xee82a521bd7e0b95b84540439e7740228e973051b6208121b249b664d8224dba",
+      "asset_ids": [
+        "23023456865660280938521491717989009956933712362771746835823523660126492418554",
+        "87285832012481962696204064771049365881497855647882981575133879764846424981201"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $54,000 on July 21?",
+        "slug": "bitcoin-above-54k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 27083.25,
+        "liquidity": 102443.23741,
+        "volume_total": 41829.612694,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xee8f3ba247f5cc180a8457260a55b70f41c6db8f7ebc9ab39d7e47c92ee4718a",
+      "asset_ids": [
+        "101711954244079676680888247882555373327389244196531230737884066297128289502880",
+        "7470238192458384841173695173600371252898216558759770357084925271251374392573"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $66,000 on July 26?",
+        "slug": "bitcoin-above-66k-on-july-26-2026",
+        "event_id": "721969",
+        "event_slug": "bitcoin-above-on-july-26-2026",
+        "event_title": "Bitcoin above ___ on July 26?",
+        "end_date": "2026-07-26T16:00:00Z",
+        "volume_24h": 1515.4536099999998,
+        "liquidity": 17130.5229,
+        "volume_total": 1515.45361,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf0a4c0bc8a8162f0ac95b5a5af7fa665d20a19ca0db03b9117514dafc695f15e",
+      "asset_ids": [
+        "71296910957902084356560391757722633648005498400799774895345285101862220728868",
+        "70543103071492972645151283689391729699226843216132833577173691542490654530110"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $140,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-140000-by-december-31-2026-131-829-299",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 10218.041502,
+        "liquidity": 56088.75961,
+        "volume_total": 971353.0109460022,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf0f8fb68bf1fa66625c2d23753b9147e041444558dda13f8d9c24028a65f9599",
+      "asset_ids": [
+        "76036778785730945664067937033413629114689360673802153584754460804174868708026",
+        "33128458544970238841556693247079283084428620614992088280237971499382324683291"
+      ],
+      "metadata": {
+        "question": "Ethereum above 1,910 on July 20, 2PM ET?",
+        "slug": "ethereum-above-1910-on-july-20-2026-2pm-et",
+        "event_id": "725965",
+        "event_slug": "ethereum-above-on-july-20-2026-2pm-et",
+        "event_title": "Ethereum above ___ on July 20, 2PM ET?",
+        "end_date": "2026-07-20T18:00:00Z",
+        "volume_24h": 968.4001860000001,
+        "liquidity": 7355.7889,
+        "volume_total": 968.4001860000001,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf122b52758dd780907850f7ef84d8af2647751a649685b00800fbdfb2076aaba",
+      "asset_ids": [
+        "60087012571059910728154733472831568711646822247076856098632399182385482527356",
+        "105384586062213702795200681909256680590712944361481292219500650757519675018340"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin dip to $58,000 July 20-26?",
+        "slug": "will-bitcoin-dip-to-58k-july-20-26-2026",
+        "event_id": "723966",
+        "event_slug": "what-price-will-bitcoin-hit-july-20-26-2026",
+        "event_title": "What price will Bitcoin hit July 20-26?",
+        "end_date": "2026-07-27T04:00:00Z",
+        "volume_24h": 3895.362889,
+        "liquidity": 10920.85355,
+        "volume_total": 3895.362889,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf3519e50e99fa353443d45060813453b1b717e463b5b76c306e85e8f5b026116",
+      "asset_ids": [
+        "91920414851381703961459336798965934286338468050347816160274927361190904665656",
+        "12700128702702533667807453941004191183678126015328643827514186554298812796577"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $500,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-500000-by-december-31-2026-864",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 1234.7596700000001,
+        "liquidity": 97372.13171,
+        "volume_total": 1498130.730456996,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf4cbfa89e92834f04228149d0a6706f55d1cdb3d0dc74cc1e170db2aaf4096af",
+      "asset_ids": [
+        "108142772791777001780476949636217847517754924529814459304986933854138203312672",
+        "61015180499736605549871855827352962833924000240649487967134487773870187900067"
+      ],
+      "metadata": {
+        "question": "Will the price of Ethereum be between $2,300 and $2,400 on July 22?",
+        "slug": "will-the-price-of-ethereum-be-between-2300-2400-on-july-22-2026",
+        "event_id": "706885",
+        "event_slug": "ethereum-price-on-july-22-2026",
+        "event_title": "Ethereum price on July 22?",
+        "end_date": "2026-07-22T16:00:00Z",
+        "volume_24h": 871.0,
+        "liquidity": 16245.59113,
+        "volume_total": 981.0,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf5158478f296d81a108c2edcf9d8ba1b0e0f42286d2f819ccc30b17d52e7db17",
+      "asset_ids": [
+        "84793220780455078259110445366032782779939507835695810632327364110147060950798",
+        "92805153133730172466629979574856202918065272696860328253444164602171309423220"
+      ],
+      "metadata": {
+        "question": "Will Solana dip to $70 in July?",
+        "slug": "will-solana-dip-to-70-in-july-2026",
+        "event_id": "655632",
+        "event_slug": "what-price-will-solana-hit-in-july-2026",
+        "event_title": "What price will Solana hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 4682.098936,
+        "liquidity": 16262.6858,
+        "volume_total": 42318.64597800014,
+        "crypto_matches": [
+          "solana"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf7c2f8b27eb72ef1abaf31dada520faa1a09350d00822dc8d0f890b82b7d6a6b",
+      "asset_ids": [
+        "87726897762180447671831065860157961602754244096216591750182880033086049757024",
+        "114747018568658292354732614343289805249060191651102218228014268459727378795513"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $72,000 on July 21?",
+        "slug": "bitcoin-above-72k-on-july-21-2026",
+        "event_id": "703246",
+        "event_slug": "bitcoin-above-on-july-21-2026",
+        "event_title": "Bitcoin above ___ on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 7369.255911,
+        "liquidity": 67661.11742,
+        "volume_total": 12159.376016000004,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf8303ac44e90f17593d08bf0ab3f5bdaf0d71b8e59f773beae562fe3dd501f77",
+      "asset_ids": [
+        "88069106178935910729431281671818424613185778382285809999680137374071348938476",
+        "18688317148569867354260790089613509202740608441172016902044084723983948673387"
+      ],
+      "metadata": {
+        "question": "Over $1.5B crypto hack value in 2026?",
+        "slug": "over-1pt5b-crypto-hack-value-in-2026",
+        "event_id": "400690",
+        "event_slug": "total-crypto-hack-value-in-2026",
+        "event_title": "Total crypto hack value in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 1105.0,
+        "liquidity": 2844.8285,
+        "volume_total": 2840.926125,
+        "crypto_matches": [
+          "crypto"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf83db9e7b4506c6111fd7995dadbbc27c14dfba45f9ef94c5e8770f7075f347e",
+      "asset_ids": [
+        "54053090797080153597094535196033000792037968187241898358275720324382593098245",
+        "59985837000951113006893556012254640433041028870326865954278848214568862857429"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $2,000 on July 20?",
+        "slug": "will-ethereum-reach-2000-on-july-20",
+        "event_id": "723977",
+        "event_slug": "what-price-will-ethereum-hit-on-july-20",
+        "event_title": "What price will Ethereum hit on July 20?",
+        "end_date": "2026-07-21T04:00:00Z",
+        "volume_24h": 17678.752559,
+        "liquidity": 9717.02041,
+        "volume_total": 17678.752559,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf91a7a2554fd48707f80ebe28bb9f4b285c4251ea0da8e2dc7a262e2d9990ae2",
+      "asset_ids": [
+        "34294116310696427419301356521462031109919829790044888271437194189827676407482",
+        "13296403511275522424854834161992496108731086698242297026501323193099578304937"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be between $72,000 and $74,000 on July 21?",
+        "slug": "will-the-price-of-bitcoin-be-between-72000-74000-on-july-21-2026",
+        "event_id": "703238",
+        "event_slug": "bitcoin-price-on-july-21-2026",
+        "event_title": "Bitcoin price on July 21?",
+        "end_date": "2026-07-21T16:00:00Z",
+        "volume_24h": 1202.975666,
+        "liquidity": 17949.46802,
+        "volume_total": 1390.6923720000002,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xf9b6b5c3c6e07afe4aad6ed9ce4fa7545f9c2baa9f1dc632cd81a085c99acfe4",
+      "asset_ids": [
+        "65965214225073605704712365855887384729237451947822407248598722221769498441791",
+        "23087349975908951689849809689657583268158750956541808535385269508170739441669"
+      ],
+      "metadata": {
+        "question": "Will Bitcoin reach $120,000 by December 31, 2026?",
+        "slug": "will-bitcoin-reach-120000-by-december-31-2026-625-425-562",
+        "event_id": "89502",
+        "event_slug": "what-price-will-bitcoin-hit-before-2027",
+        "event_title": "What price will Bitcoin hit in 2026?",
+        "end_date": "2027-01-01T05:00:00Z",
+        "volume_24h": 9687.656841,
+        "liquidity": 56120.6924,
+        "volume_total": 1075882.1335519967,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "market_id": "0xfaaa9bfb1d760d6b1ff56a74658ce00603951614bfc88a766e2e73c7616b18a8",
+      "asset_ids": [
+        "53418818717395642215847700141769754936498028108068862975119193310501747206639",
+        "6168764440388025295272811885103397190427229705572057024534507139457075759600"
+      ],
+      "metadata": {
+        "question": "Will Ethereum reach $2,200 in July?",
+        "slug": "will-ethereum-reach-2200-in-july-2026",
+        "event_id": "655631",
+        "event_slug": "what-price-will-ethereum-hit-in-july-2026",
+        "event_title": "What price will Ethereum hit in July?",
+        "end_date": "2026-08-01T04:00:00Z",
+        "volume_24h": 4926.497636,
+        "liquidity": 39018.44544,
+        "volume_total": 232011.4318479999,
+        "crypto_matches": [
+          "ethereum"
+        ]
+      }
+    },
+    {
+      "market_id": "0xfcaf01d448dfebad6f06af3b9a7a60a282d8f00d9bbdca3d71b2d5cf7282c8e4",
+      "asset_ids": [
+        "23372379081048578830750782125014638045361602243154971595367388768500284127365",
+        "107315157270218225599615630184880750108314719774341659171261143896499620822863"
+      ],
+      "metadata": {
+        "question": "Will the price of Bitcoin be above $64,000 on July 23?",
+        "slug": "bitcoin-above-64k-on-july-23-2026",
+        "event_id": "710427",
+        "event_slug": "bitcoin-above-on-july-23-2026",
+        "event_title": "Bitcoin above ___ on July 23?",
+        "end_date": "2026-07-23T16:00:00Z",
+        "volume_24h": 2663.232306,
+        "liquidity": 21135.9378,
+        "volume_total": 4652.3873189999995,
+        "crypto_matches": [
+          "bitcoin"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+#cloud-config
+package_update: true
+packages:
+  - docker.io
+  - jq
+  - chrony
+
+write_files:
+  - path: /usr/local/sbin/rika-bootstrap
+    owner: root:root
+    permissions: '0700'
+    content: |
+      #!/usr/bin/env bash
+      set -euo pipefail
+
+      decode() {
+        printf '%s' "$1" | base64 -d
+      }
+
+      CLIENT_ID="$(decode '__CLIENT_ID_B64__')"
+      KEY_VAULT_AUDIENCE="$(decode '__KEY_VAULT_AUDIENCE_B64__')"
+      RUNTIME_SECRET_URI="$(decode '__RUNTIME_SECRET_URI_B64__')"
+      IMAGE="$(decode '__CONTAINER_IMAGE_B64__')"
+      REGION="$(decode '__REGION_B64__')"
+      REPLICA_ID="$(decode '__REPLICA_ID_B64__')"
+      BASE_NAME="$(decode '__BASE_NAME_B64__')"
+      SHARD_COUNT=__SHARD_COUNT__
+      MARKET_LIMIT=__MARKET_LIMIT__
+
+      install -d -m 0700 /opt/rika
+      install -d -m 0755 /mnt/rika
+
+      # Regional identity RBAC can propagate after the VM is provisioned.
+      # Try for at least 20 minutes here; systemd retries the unit again if
+      # propagation takes longer.
+      for attempt in $(seq 1 120); do
+        TOKEN="$(
+          curl -fsS             --connect-timeout 2             --max-time 10             --noproxy '*'             -H 'Metadata: true'             --get             --data-urlencode 'api-version=2019-08-01'             --data-urlencode "resource=${KEY_VAULT_AUDIENCE}"             --data-urlencode "client_id=${CLIENT_ID}"             'http://169.254.169.254/metadata/identity/oauth2/token'           | jq -r '.access_token // empty'
+        )" || true
+        if [[ -n "$TOKEN" ]]; then
+          VALUE="$(
+            curl -fsS               --connect-timeout 5               --max-time 10               -H "Authorization: Bearer $TOKEN"               "${RUNTIME_SECRET_URI}?api-version=7.4"             | jq -r '.value // empty'
+          )" || true
+          if [[ -n "$VALUE" ]]; then
+            printf '%s\n' "$VALUE" > /opt/rika/runtime.env
+            chmod 0600 /opt/rika/runtime.env
+            break
+          fi
+        fi
+        sleep 10
+      done
+      test -s /opt/rika/runtime.env
+
+      docker pull "$IMAGE"
+      pids=()
+      for i in $(seq 0 "$((SHARD_COUNT - 1))"); do
+        install -d -m 0755 "/mnt/rika/shard-$i"
+        if [[ "$(docker inspect -f '{{.State.Running}}' "rika-shard-$i" 2>/dev/null || true)" == 'true' ]]; then
+          continue
+        fi
+        docker rm -f "rika-shard-$i" >/dev/null 2>&1 || true
+        docker run -d           --name "rika-shard-$i"           --restart unless-stopped           --network host           --read-only           --tmpfs /tmp:rw,noexec,nosuid,size=64m           --cap-drop ALL           --env-file /opt/rika/runtime.env           -e "RIKA_REGION=$REGION"           -e "RIKA_REPLICA_ID=$REPLICA_ID"           -e "RIKA_COLLECTOR_ID=${BASE_NAME}-s${i}"           -e "RIKA_SHARD_COUNT=$SHARD_COUNT"           -e "RIKA_SHARD_INDEX=$i"           -e "RIKA_MAX_MARKETS_PER_VENUE=$MARKET_LIMIT"           -v "/mnt/rika/shard-$i:/data"           "$IMAGE" &
+        pids+=("$!")
+      done
+      for pid in "${pids[@]}"; do
+        wait "$pid"
+      done
+
+  - path: /etc/systemd/system/rika-bootstrap.service
+    owner: root:root
+    permissions: '0644'
+    content: |
+      [Unit]
+      Description=Rika collector bootstrap
+      Wants=network-online.target
+      After=network-online.target docker.service
+
+      [Service]
+      Type=oneshot
+      ExecStart=/usr/local/sbin/rika-bootstrap
+      RemainAfterExit=yes
+      Restart=on-failure
+      RestartSec=10s
+      TimeoutStartSec=0
+
+      [Install]
+      WantedBy=multi-user.target
+
+runcmd:
+  - systemctl enable --now docker
+  - systemctl enable --now chrony
+  - systemctl daemon-reload
+  - systemctl enable rika-bootstrap.service
+  - systemctl start --no-block rika-bootstrap.service
+  - chronyc tracking > /var/log/rika-chrony-tracking.txt

@@ -1,0 +1,62 @@
+x-recorder: &recorder
+  build: .
+  image: ${RIKA_IMAGE:-rika-market-recorder:local}
+  restart: unless-stopped
+  env_file: .env
+  network_mode: host
+  read_only: true
+  tmpfs:
+    - /tmp:size=64m,noexec,nosuid
+  cap_drop:
+    - ALL
+  stop_grace_period: 2m
+  logging:
+    driver: json-file
+    options:
+      max-size: 20m
+      max-file: "3"
+  environment: &common-environment
+    RIKA_SHARD_COUNT: ${RIKA_SHARD_COUNT:-4}
+    RIKA_MAX_MARKETS_PER_VENUE: ${RIKA_MAX_MARKETS_PER_VENUE:-200}
+    RIKA_REGION: ${RIKA_REGION:-local}
+    RIKA_REPLICA_ID: ${RIKA_REPLICA_ID:-primary}
+
+services:
+  shard-0:
+    <<: *recorder
+    environment:
+      <<: *common-environment
+      RIKA_SHARD_INDEX: 0
+      RIKA_COLLECTOR_ID: ${RIKA_COLLECTOR_PREFIX:-local}-s0
+    volumes:
+      - shard-0-data:/data
+  shard-1:
+    <<: *recorder
+    environment:
+      <<: *common-environment
+      RIKA_SHARD_INDEX: 1
+      RIKA_COLLECTOR_ID: ${RIKA_COLLECTOR_PREFIX:-local}-s1
+    volumes:
+      - shard-1-data:/data
+  shard-2:
+    <<: *recorder
+    environment:
+      <<: *common-environment
+      RIKA_SHARD_INDEX: 2
+      RIKA_COLLECTOR_ID: ${RIKA_COLLECTOR_PREFIX:-local}-s2
+    volumes:
+      - shard-2-data:/data
+  shard-3:
+    <<: *recorder
+    environment:
+      <<: *common-environment
+      RIKA_SHARD_INDEX: 3
+      RIKA_COLLECTOR_ID: ${RIKA_COLLECTOR_PREFIX:-local}-s3
+    volumes:
+      - shard-3-data:/data
+
+volumes:
+  shard-0-data:
+  shard-1-data:
+  shard-2-data:
+  shard-3-data:
