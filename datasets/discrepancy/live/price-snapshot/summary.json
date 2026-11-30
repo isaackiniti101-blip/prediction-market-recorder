@@ -1,0 +1,20 @@
+{
+  "arb_ge_10bps": 4,
+  "closing_7d_gap_ge_2c": 9,
+  "elapsed_s": 215.0,
+  "fetched": {
+    "errors": 8,
+    "limitless": 305,
+    "polymarket": 608
+  },
+  "haircut_bps": 50.0,
+  "mid_gap_ge_2c": 106,
+  "mid_gap_ge_2c_real": 29,
+  "missing_books": 10,
+  "note": "mid_gap is Limitless YES mid \u2212 Polymarket YES mid (same claim). arb uses depth-capped buy YES+NO complete-set after 50bps haircut; quoted only \u2014 not guaranteed fills.",
+  "observed_at": "2026-07-26T23:08:40.953699Z",
+  "pair_count": 307,
+  "positive_arb_after_50bps_haircut": 24,
+  "priced_both_sides": 297,
+  "real_two_sided": 213
+}

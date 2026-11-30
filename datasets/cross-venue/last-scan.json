@@ -1,0 +1,146 @@
+{
+  "catalog": {
+    "counts": {
+      "limitless": {
+        "accepted": 919,
+        "short_horizon_noise": 25
+      },
+      "polymarket": {
+        "accepted": 430,
+        "inactive_or_not_clob": 762
+      }
+    },
+    "paths": {
+      "limitless": "pipeline/data/cross-venue/limitless-active-contracts.jsonl",
+      "polymarket": "pipeline/data/cross-venue/polymarket-active-contracts.jsonl"
+    },
+    "schema_version": 1
+  },
+  "diff": {
+    "added": [
+      "03084ee456ab079704727e54",
+      "07723a493e3a1b9de9442109",
+      "0d6aacc55216680c27640667",
+      "11b2f0ec397ad3fb4b443c12",
+      "161ceebafec119d78ed69edb",
+      "19eb527c1608f3535fd83b65",
+      "1a8041cf9ce5dcd001ce2cce",
+      "1b87df8aebf65a43de3dbbb7",
+      "1ce3a4c5ddcb632dda941c30",
+      "1da3ffeabb6070cd182db337",
+      "1f5535dd955632c617329175",
+      "26e12e9205cfd8c10c2cf036",
+      "3216b3ffff119ac63be753be",
+      "333aa186485ce28b0487e77e",
+      "361f40a93885ffe126eb560c",
+      "371b9760de5bee2b6130df56",
+      "3868616ef77c0605e4599177",
+      "3bbc09ea54c3c0a4952da9dd",
+      "49c68175a2340719e16b1261",
+      "4fc5f4721ee9f3ff747d230a",
+      "50bb63a34cadf59bd49fd827",
+      "526d2eaf7e287b7c991c16ae",
+      "54f7d480bbbf853587d83e3d",
+      "5b7e4e44a47c109293d6d7fb",
+      "6222d36350758593b74bf437",
+      "65a0c39611fdd45fb7e0f8e6",
+      "6ed59d61a8822c25394f0c3f",
+      "75e4f5cb4747515c16d28fd1",
+      "783110ac0f50e85a37912503",
+      "799c86a0995a3467f5f329f9",
+      "7c74ea7de74d17140491f70d",
+      "8e79d6130331d6f7258f236c",
+      "90f6ad75c200978a40d4788d",
+      "9b18f775121ed37a7d9c069c",
+      "9f6a193bb3f2dff9b259a481",
+      "a0618faf12424207b5690cb0",
+      "a083182c08f45dadb5800288",
+      "a1a522efd34d175c25543b5f",
+      "ac6406fe625fc36446821d12",
+      "adf043478497f801790b6baf",
+      "ae187745ef91ea56c2d25871",
+      "ae9c479aa5680ca4fa68a539",
+      "b1ae39d5e4d4d965acf044ac",
+      "b1ee6da6fafa0132387d8507",
+      "b41e528d44b1a8e85f17e713",
+      "b7f0788adbcde69711e2ca01",
+      "bb9e7b865c2d44fe64c43fa0",
+      "bbaf47ec36623978af65a144",
+      "bc9018ac0287e43df664190c",
+      "c180866b84148559bf8b0e69",
+      "c2b3290558dcac358ca9ca14",
+      "c72e6fc486a5f38ea4b0d27c",
+      "ca4d1bed4afcefca084b8732",
+      "cb10622875978d4d8ba6d434",
+      "cb55db79b18af1a5996104b0",
+      "cea0f512021ecc70bd66866f",
+      "d6264247a1e90f9d3699dc2a",
+      "db81210082ede80f40087db7",
+      "e1466fb9bcc233a6a40baf2c",
+      "e5a343566f740158264bd4c4",
+      "e5ae2ceddc7797a3645bcb36",
+      "eebd1c46457f8af4245865e1",
+      "fae6c5196481b966a4dd777d",
+      "fb06cd211b1bfae0c694bb90",
+      "fdb36b30458c0d9296132cf4"
+    ],
+    "changed": true,
+    "removed": [],
+    "unchanged": 0
+  },
+  "discover": {
+    "ann_candidates": 539,
+    "baskets": {
+      "by_template": {
+        "equal_complete_set": 42,
+        "inverse_complete_set": 5,
+        "subset_floor": 18
+      },
+      "count": 65
+    },
+    "claims": {
+      "equal": 42,
+      "inverse": 5,
+      "subset": 18,
+      "total": 65
+    },
+    "embedded_unique_texts": 0,
+    "ingested": [
+      {
+        "inserted": 919,
+        "path": "pipeline/data/cross-venue/limitless-active-contracts.jsonl",
+        "unchanged": 0
+      },
+      {
+        "inserted": 430,
+        "path": "pipeline/data/cross-venue/polymarket-active-contracts.jsonl",
+        "unchanged": 0
+      }
+    ],
+    "paths": {
+      "baskets": "pipeline/data/cross-venue/baskets.jsonl",
+      "claims": "pipeline/data/cross-venue/claims.jsonl",
+      "pairs": "pipeline/data/cross-venue/pairs.jsonl"
+    },
+    "propose": {
+      "candidates": 80,
+      "equal": 42,
+      "errors": 0,
+      "filtered": 76,
+      "inverse": 5,
+      "subset": 18,
+      "unrelated": 11
+    }
+  },
+  "elapsed_s": 244.635,
+  "registry": {
+    "catalog_fingerprints": {
+      "limitless": "9af7a1e6defd13f189841ebeafd2d30c9af8a0c07a8e42e0e403e5ce335f11bf",
+      "polymarket": "53937ca31c702dbdaa362988f5f86e54cb8798fb1d692394f60e6bfeaa669030"
+    },
+    "count": 65,
+    "path": "pipeline/data/cross-venue/basket-registry.json",
+    "revision": 1,
+    "updated_at_ns": 1785039255266610000
+  }
+}

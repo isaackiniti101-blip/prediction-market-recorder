@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-07-25T02:32:07.769099+00:00",
+  "observed_ranges_within_requested_window": {
+    "kalshi": {
+      "end": "2026-07-24T23:59:06.007710+00:00",
+      "start": "2026-06-24T00:00:11.095397+00:00"
+    },
+    "polymarket": {
+      "end": "2026-07-24T23:59:12+00:00",
+      "start": "2026-06-24T00:00:17+00:00"
+    }
+  },
+  "requested_window": {
+    "end": "2026-07-24T23:59:59+00:00",
+    "start": "2026-06-24T00:00:00+00:00"
+  },
+  "schema_version": 2,
+  "venues": {
+    "kalshi": {
+      "counts": {
+        "included": 1422639,
+        "outside_overlap": 7,
+        "outside_window": 7
+      },
+      "maximum_terminal_time": "2026-07-24T23:59:06.007710+00:00",
+      "minimum_terminal_time": "2026-06-24T00:00:31.175705+00:00",
+      "path": "/home/azureuser/experimentation/pipeline/data/convergence/30d/aligned-kalshi-contracts.jsonl",
+      "sha256": "a228e90cbe605cd4ecf47acb004c169cf78ac7be4493818e293624cb4375edb5",
+      "source": "/home/azureuser/experimentation/pipeline/data/convergence/30d/kalshi-overlap-contracts.jsonl"
+    },
+    "polymarket": {
+      "counts": {
+        "included": 378165,
+        "outside_overlap": 4,
+        "outside_window": 4
+      },
+      "maximum_terminal_time": "2026-07-24T23:57:28+00:00",
+      "minimum_terminal_time": "2026-06-24T00:00:17+00:00",
+      "path": "/home/azureuser/experimentation/pipeline/data/convergence/30d/aligned-polymarket-contracts.jsonl",
+      "sha256": "47c2d139dc9ce0f2a08df218041cbb4bbca0db86aff32a635b69d2e68d482e9c",
+      "source": "/home/azureuser/experimentation/pipeline/data/convergence/30d/polymarket-overlap-contracts.jsonl"
+    }
+  },
+  "window": {
+    "end": "2026-07-24T23:59:06.007710+00:00",
+    "start": "2026-06-24T00:00:17+00:00"
+  }
+}

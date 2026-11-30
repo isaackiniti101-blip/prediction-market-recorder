@@ -1,0 +1,16 @@
+{
+  "complete": false,
+  "contracts": 1257000,
+  "counts": {
+    "accepted": 1257000
+  },
+  "cursor": "CgwIv7yA0gYQ8NK1iwMSFEtYSFlQRS0yNkpVTjI3MTUtQjQ2",
+  "end_time": "2026-07-24T23:59:59Z",
+  "historical_cutoff": "2026-05-25T00:00:00+00:00",
+  "pages": 1257,
+  "schema_version": 1,
+  "skip_raw": true,
+  "start_time": "2026-06-24T00:00:00Z",
+  "updated_at": "2026-07-25T02:18:27.914238+00:00",
+  "venue": "kalshi-overlap"
+}

@@ -1,0 +1,28 @@
+{
+  "diagnostics": {
+    "event_components": 0,
+    "verified_edges": 0
+  },
+  "metrics": [
+    {
+      "combination_size": 2,
+      "comparable": 0,
+      "converged": 0,
+      "convergence_rate": null,
+      "convergence_wilson_95": [
+        null,
+        null
+      ],
+      "diverged": 0,
+      "divergence_rate": null,
+      "duplicate_groups": 0,
+      "excluded": 0,
+      "venues": [
+        "kalshi",
+        "polymarket"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "unit": "verified equivalent event group per venue combination"
+}

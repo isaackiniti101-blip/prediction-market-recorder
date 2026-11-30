@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "limitless": {
+      "accepted": 919,
+      "short_horizon_noise": 25
+    },
+    "polymarket": {
+      "accepted": 430,
+      "inactive_or_not_clob": 762
+    }
+  },
+  "paths": {
+    "limitless": "pipeline/data/cross-venue/limitless-active-contracts.jsonl",
+    "polymarket": "pipeline/data/cross-venue/polymarket-active-contracts.jsonl"
+  },
+  "schema_version": 1
+}

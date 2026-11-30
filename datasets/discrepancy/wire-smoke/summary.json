@@ -1,0 +1,15 @@
+{
+  "updated_wall_ns": 1784956478721568000,
+  "pair_count": 1,
+  "rollup": {
+    "quotes": 66,
+    "open_episodes": 0,
+    "closed_episodes": 1,
+    "total_peak_capped_profit": 864.31634,
+    "by_pair": {
+      "wire-smoke-not-equiv": 66
+    }
+  },
+  "active_episodes": [],
+  "label": "measured transferable cross-venue edge (quoted, depth-capped); not Emmett financing P&L"
+}

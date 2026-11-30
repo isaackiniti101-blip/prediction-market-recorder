@@ -1,0 +1,9 @@
+{
+  "combined_path": "data/discrepancy/live/catalog/active-contracts.jsonl",
+  "limitless": 902,
+  "max_markets_per_venue": 0,
+  "note": "Limitless-anchored: every active Limitless CLOB + Polymarket markets retrieved by searching Limitless titles. Not the full Polymarket universe.",
+  "poly_mode": "limitless_anchored",
+  "polymarket": 13412,
+  "unbounded": true
+}

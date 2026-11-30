@@ -1,0 +1,44 @@
+{
+  "ann_candidates": 539,
+  "baskets": {
+    "by_template": {
+      "equal_complete_set": 42,
+      "inverse_complete_set": 5,
+      "subset_floor": 18
+    },
+    "count": 65
+  },
+  "claims": {
+    "equal": 42,
+    "inverse": 5,
+    "subset": 18,
+    "total": 65
+  },
+  "embedded_unique_texts": 0,
+  "ingested": [
+    {
+      "inserted": 919,
+      "path": "pipeline/data/cross-venue/limitless-active-contracts.jsonl",
+      "unchanged": 0
+    },
+    {
+      "inserted": 430,
+      "path": "pipeline/data/cross-venue/polymarket-active-contracts.jsonl",
+      "unchanged": 0
+    }
+  ],
+  "paths": {
+    "baskets": "pipeline/data/cross-venue/baskets.jsonl",
+    "claims": "pipeline/data/cross-venue/claims.jsonl",
+    "pairs": "pipeline/data/cross-venue/pairs.jsonl"
+  },
+  "propose": {
+    "candidates": 80,
+    "equal": 42,
+    "errors": 0,
+    "filtered": 76,
+    "inverse": 5,
+    "subset": 18,
+    "unrelated": 11
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "updated_wall_ns": 1784995737557467000,
+  "pair_count": 16,
+  "rollup": {
+    "quotes": 6975,
+    "open_episodes": 1,
+    "closed_episodes": 0,
+    "total_peak_capped_profit": 0.0,
+    "by_pair": {
+      "lim:will-trump-acquire-greenland-before-2027-1768930762585|poly:0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116": 6975
+    }
+  },
+  "live_opportunities": [
+    {
+      "pair_id": "lim:will-trump-acquire-greenland-before-2027-1768930762585|poly:0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116",
+      "title": "Will Trump acquire Greenland before 2027?",
+      "path": "poly_yes_limitless_no",
+      "polarity": "same",
+      "confidence": 1.0,
+      "edge_per_share": 0.008092137621640932,
+      "all_in_cost": 0.991907862378359,
+      "executable_shares": 57045.97,
+      "executable_notional": 56584.34616,
+      "executable_profit": 461.62384,
+      "haircut": 0.005,
+      "stale": false,
+      "wall_ns": 1784995737513010000,
+      "legs": [
+        {
+          "venue": "polymarket",
+          "side": "BUY_YES",
+          "token_id": "5161623255678193352839985156330393796378434470119114669671615782853260939535",
+          "ask": 0.044,
+          "fee_rate": 0.0,
+          "market_id": "0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116"
+        },
+        {
+          "venue": "limitless",
+          "side": "BUY_NO",
+          "slug": "will-trump-acquire-greenland-before-2027-1768930762585",
+          "ask": 0.946,
+          "fee_rate": 0.0
+        }
+      ],
+      "instructions": "BUY Polymarket YES @ 0.0440 and BUY Limitless NO @ 0.9460 for up to 57045.97 shares (~$461.62 quoted floor profit)."
+    }
+  ],
+  "active_episodes": [
+    {
+      "pair_id": "lim:will-trump-acquire-greenland-before-2027-1768930762585|poly:0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116",
+      "path": "poly_yes_limitless_no",
+      "peak_edge": 0.008100660282585308,
+      "peak_capped_profit": 464.14094,
+      "age_ms": 689906.101
+    }
+  ],
+  "label": "quoted depth-capped transferable cross-venue arb board; not guaranteed fills / not Emmett financing P&L"
+}

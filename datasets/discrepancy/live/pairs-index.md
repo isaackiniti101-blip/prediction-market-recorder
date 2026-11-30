@@ -1,0 +1,225 @@
+# Active Poly↔Limitless pairs
+
+- Catalog: 902 Limitless / 13412 Polymarket
+- Exported pairs (1:1 greedy): **206**
+- Polarity: {'same': 200, 'inverse': 6}
+
+## By theme
+
+- Crypto / tokens: 51
+- Sports (non-NBA): 32
+- Macro / Fed: 31
+- NBA Finals 2027: 30
+- US politics 2026–28: 23
+- Esports: 17
+- Other: 14
+- SpaceX: 8
+
+## All pairs
+
+- `same` (1.00) Will 11-12 SpaceX Starship launches successfully reach Space in 2026?
+- `same` (1.00) Will 13-14 SpaceX Starship launches successfully reach Space in 2026?
+- `same` (1.00) Will the DFM Real Estate Index hit 14,000 in 2026?
+- `same` (1.00) Will 15-16 SpaceX Starship launches successfully reach Space in 2026?
+- `same` (1.00) Will US GDP growth in Q2 2026 be between 1.5% and 2.0%?
+- `same` (1.00) Will the DFM Real Estate Index hit 16,000 in 2026?
+- `same` (1.00) Will South Korea’s 2026 Annual Inflation be between 1.8% and 2.0%?
+- `same` (1.00) Will US GDP growth in Q2 2026 be between 2.0% and 2.5%?
+- `same` (1.00) Will US GDP growth in Q2 2026 be between 2.5% and 3.0%?
+- `same` (1.00) Will US GDP growth in Q2 2026 be between 3.0% and 3.5%?
+- `same` (1.00) Will US GDP growth in Q2 2026 be greater than 3.5%?
+- `same` (1.00) Will Four Angry Men win the EWC 2026 PUBG: BATTLEGROUNDS tournament?
+- `same` (1.00) Will 5-6 SpaceX Starship launches successfully reach Space in 2026?
+- `same` (1.00) Will the Fed increase interest rates by 50+ bps after the July 2026 meeting?
+- `same` (1.00) Will 7-8 SpaceX Starship launches successfully reach Space in 2026?
+- `same` (1.00) Will the DFM Real Estate Index dip to 8,000 in 2026?
+- `same` (1.00) Will 9-10 SpaceX Starship launches successfully reach Space in 2026?
+- `same` (1.00) Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?
+- `same` (1.00) Will Andy Beshear win the 2028 Democratic presidential nomination?
+- `same` (1.00) Anthropic acquired before 2027?
+- `same` (1.00) Will Atlanta Hawks win the 2027 NBA Finals?
+- `same` (1.00) Will OpenAI IPO by August 31 2026?
+- `same` (1.00) Will Boston Celtics win the 2027 NBA Finals?
+- `same` (1.00) Will Brooklyn Nets win the 2027 NBA Finals?
+- `same` (1.00) Will Charlotte Hornets win the 2027 NBA Finals?
+- `same` (1.00) Will Chicago Bulls win the 2027 NBA Finals?
+- `same` (1.00) Will Cleveland Cavaliers win the 2027 NBA Finals?
+- `same` (1.00) Will Dallas Mavericks win the 2027 NBA Finals?
+- `same` (1.00) Another crypto hack over $100m by December 31?
+- `same` (1.00) Bitcoin all time high by December 31, 2026?
+- `same` (1.00) Ethereum all time high by December 31, 2026?
+- `same` (1.00) Solana all time high by December 31, 2026?
+- `same` (1.00) XRP all time high by December 31, 2026?
+- `same` (1.00) Will Base launch a token by December 31, 2026?
+- `same` (1.00) Will OpenAI IPO by December 31 2026?
+- `same` (1.00) Will Ink launch a token by December 31, 2026?
+- `same` (1.00) Will Ink launch a token by December 31, 2027?
+- `same` (1.00) Fed rate cut by December 2026 meeting?
+- `same` (1.00) Will the Democratic Party control the House after the 2026 Midterm elections?
+- `same` (1.00) Will Denver Nuggets win the 2027 NBA Finals?
+- `same` (1.00) Will Detroit Pistons win the 2027 NBA Finals?
+- `same` (1.00) Will Donald Trump win the 2028 Republican presidential nomination?
+- `same` (1.00) Will Donald Trump Jr. win the 2028 Republican presidential nomination?
+- `same` (1.00) Will Elena Rybakina win the 2026 Women’s US Open?
+- `same` (1.00) EPL: Will Jeff Bezos Be Announced as New Liverpool Owner in 2026?
+- `same` (1.00) Will Gavin Newsom win the 2028 Democratic presidential nomination?
+- `same` (1.00) Will Gavin Newsom win the 2028 US Presidential Election?
+- `same` (1.00) Will Golden State Warriors win the 2027 NBA Finals?
+- `same` (1.00) Will more than 16 SpaceX Starship launches successfully reach Space in 2026?
+- `same` (1.00) Will Houston Rockets win the 2027 NBA Finals?
+- `same` (1.00) Will Indiana Pacers win the 2027 NBA Finals?
+- `same` (1.00) Will J.D. Vance win the 2028 Republican presidential nomination?
+- `same` (1.00) Will Josh Shapiro win the 2028 Democratic presidential nomination?
+- `same` (1.00) Will Josh Shapiro win the 2028 US Presidential Election?
+- `same` (1.00) Will OpenAI IPO by July 31 2026?
+- `same` (1.00) Fed rate cut by July 2026 meeting?
+- `same` (1.00) Will Kamala Harris win the 2028 Democratic presidential nomination?
+- `same` (1.00) Will Los Angeles Clippers win the 2027 NBA Finals?
+- `same` (1.00) Will Los Angeles Lakers win the 2027 NBA Finals?
+- `same` (1.00) Will Marco Rubio win the 2028 US Presidential Election?
+- `same` (1.00) Will Marco Rubio win the 2028 Republican presidential nomination?
+- `same` (1.00) Will Memphis Grizzlies win the 2027 NBA Finals?
+- `same` (1.00) Will Miami Heat win the 2027 NBA Finals?
+- `same` (1.00) Will Milwaukee Bucks win the 2027 NBA Finals?
+- `same` (1.00) Will Minnesota Timberwolves win the 2027 NBA Finals?
+- `same` (1.00) Will Natus Vincere win the EWC 2026 PUBG: BATTLEGROUNDS tournament?
+- `same` (1.00) Will New York Knicks win the 2027 NBA Finals?
+- `same` (1.00) Will Anthropic not IPO by December 31, 2027?
+- `same` (1.00) Will Novak Djokovic win the 2026 Men's US Open?
+- `same` (1.00) Fed rate cut by October 2026 meeting?
+- `same` (1.00) Will Oklahoma City Thunder win the 2027 NBA Finals?
+- `same` (1.00) Will Orlando Magic win the 2027 NBA Finals?
+- `same` (1.00) Pacifica FDV above $300M one day after launch?
+- `same` (1.00) Pacifica FDV above $500M one day after launch?
+- `same` (1.00) Pacifica FDV above $800M one day after launch?
+- `same` (1.00) Will Pete Buttigieg win the 2028 Democratic presidential nomination?
+- `same` (1.00) Will Philadelphia 76ers win the 2027 NBA Finals?
+- `same` (1.00) Will Phoenix Suns win the 2027 NBA Finals?
+- `same` (1.00) Will Portland Trail Blazers win the 2027 NBA Finals?
+- `same` (1.00) Puffpaw FDV above $100M one day after launch?
+- `same` (1.00) Puffpaw FDV above $200M one day after launch?
+- `same` (1.00) Puffpaw FDV above $300M one day after launch?
+- `same` (1.00) Puffpaw FDV above $50M one day after launch?
+- `same` (1.00) Will the Republican Party control the House after the 2026 Midterm elections?
+- `same` (1.00) Reya FDV above $150M one day after launch?
+- `same` (1.00) Reya FDV above $200M one day after launch?
+- `same` (1.00) Reya FDV above $300M one day after launch?
+- `same` (1.00) Will Ron DeSantis win the 2028 Republican presidential nomination?
+- `same` (1.00) Will Sacramento Kings win the 2027 NBA Finals?
+- `same` (1.00) Will San Antonio Spurs win the 2027 NBA Finals?
+- `same` (1.00) Bitcoin all time high by September 30, 2026?
+- `same` (1.00) Ethereum all time high by September 30, 2026?
+- `same` (1.00) Solana all time high by September 30, 2026?
+- `same` (1.00) XRP all time high by September 30, 2026?
+- `same` (1.00) Will OpenAI IPO by September 30 2026?
+- `same` (1.00) Will Ink launch a token by September 30, 2026?
+- `same` (1.00) Will Ink launch a token by September 30, 2027?
+- `same` (1.00) Fed rate cut by September 2026 meeting?
+- `same` (1.00) Will Spirit Win BLAST Bounty 2026 Season 2?
+- `same` (1.00) StandX FDV above $1B one day after launch?
+- `same` (1.00) StandX FDV above $2B one day after launch?
+- `same` (1.00) StandX FDV above $800M one day after launch?
+- `same` (1.00) Will Ted Cruz win the 2028 Republican presidential nomination?
+- `same` (1.00) Will The MongolZ Win BLAST Bounty 2026 Season 2?
+- `same` (1.00) Theo FDV above $100M one day after launch?
+- `same` (1.00) Theo FDV above $300M one day after launch?
+- `same` (1.00) Theo FDV above $700M one day after launch?
+- `same` (1.00) Will Toronto Raptors win the 2027 NBA Finals?
+- `same` (1.00) Trump out as President before 2027?
+- `same` (1.00) Will Tucker Carlson win the 2028 Republican presidential nomination?
+- `same` (1.00) US national Bitcoin reserve before 2027?
+- `same` (1.00) US national Ethereum reserve before 2027?
+- `same` (1.00) US recession by end of 2026?
+- `same` (1.00) Will Utah Jazz win the 2027 NBA Finals?
+- `same` (1.00) Will Washington Wizards win the 2027 NBA Finals?
+- `same` (1.00) Will Rodri win the 2026 Ballon d'Or?
+- `same` (1.00) Will China invade Taiwan by end of 2026?
+- `same` (1.00) Will Cristiano Ronaldo announce his retirement in 2026?
+- `same` (1.00) Will Harry Kane win the 2026 Ballon d'Or?
+- `same` (1.00) Will MicroStrategy announce holding 1M+ BTC by December 31, 2026?-bV81
+- `same` (1.00) Will Ostium launch a token by December 31, 2026?
+- `same` (1.00) Will Pacifica launch a token by December 31 2026?
+- `same` (1.00) Will Pacifica launch a token by September 30 2026?
+- `same` (1.00) Will Pedri win the 2026 Ballon d'Or?
+- `same` (1.00) Will stablecoins hit $500B before 2027?
+- `same` (1.00) Will Stripe acquire Paypal in 2026?
+- `same` (1.00) Will Theo launch a token by September 30 2026?
+- `same` (1.00) Will Trump acquire Greenland before 2027?
+- `same` (0.99) Will the Fed decrease interest rates by 25 bps after the July 2026 meeting?
+- `same` (0.99) Will the Fed increase interest rates by 25 bps after the July 2026 meeting?
+- `same` (0.99) Will the Fed decrease interest rates by 50+ bps after the July 2026 meeting?
+- `same` (0.99) Will Slingshot launch a token by June 30, 2027?
+- `same` (0.99) Will Tuyo launch a token by March 31, 2027?
+- `same` (0.99) Metamask FDV above $1B one day after launch?
+- `same` (0.99) Metamask FDV above $2B one day after launch?
+- `same` (0.99) Metamask FDV above $700M one day after launch?
+- `same` (0.99) Netanyahu out by end of 2026?
+- `same` (0.99) Will there be no change in Fed interest rates after the July 2026 meeting?
+- `same` (0.99) Opensea FDV above $1B one day after launch?
+- `same` (0.99) Opensea FDV above $3B one day after launch?
+- `same` (0.99) Opensea FDV above $500M one day after launch?
+- `same` (0.99) Will ZywOo reach 36 HLTV MVP awards by December 31, 2026?
+- `same` (0.98) Will 100 Thieves Win BLAST Bounty 2026 Season 2?
+- `same` (0.98) Will 17 Gaming win the EWC 2026 PUBG: BATTLEGROUNDS tournament?
+- `same` (0.98) Will Core PCE YoY be 3.4% in June?
+- `same` (0.98) Will Core PCE YoY be 3.5% in June?
+- `same` (0.98) Will Core PCE YoY be 3.6% in June?
+- `same` (0.98) Will Core PCE YoY be 3.7% in June?
+- `same` (0.98) Will Core PCE YoY be 3.8% in June?
+- `same` (0.98) Will Alexander Zverev win the 2026 Men's US Open?
+- `same` (0.98) Will Alexandria Ocasio-Cortez win the 2028 US Presidential Election?
+- `same` (0.98) Will Newcastle United win the 2026-27 English Premier League (EPL) Championship?
+- `same` (0.98) Will Anyone's Legend win the LPL 2026 season?
+- `same` (0.98) Will Aryna Sabalenka win the 2026 Women’s US Open?
+- `same` (0.98) Will Ben Shelton win the 2026 Men's US Open?
+- `same` (0.98) Will Bilibili Gaming win the LPL 2026 season?
+- `same` (0.98) Will Bruno Fernandes win the 2026 PFA Player of the Year?
+- `same` (0.98) Will Bukayo Saka win the 2026 PFA Player of the Year?
+- `same` (0.98) Will Carlos Alcaraz win the 2026 Men's US Open?
+- `same` (0.98) Will Coco Gauff win the 2026 Women’s US Open?
+- `same` (0.98) Will Cole Palmer win the 2026 PFA Player of the Year?
+- `same` (0.98) Will Declan Rice win the 2026 PFA Player of the Year?
+- `same` (0.98) Will Donald Trump win the 2028 US Presidential Election?
+- `same` (0.98) Will Dplus win the LCK 2026 season playoffs?
+- `same` (0.98) Will Erling Haaland win the 2026 PFA Player of the Year?
+- `same` (0.98) Will Gen.G Esports win the LCK 2026 season playoffs?
+- `same` (0.98) Will Liverpool win the 2026-27 English Premier League (EPL) Championship?
+- `same` (0.98) Will Hanwha Life Esports win the LCK 2026 season playoffs?
+- `same` (0.98) Will Iga Swiatek win the 2026 Women’s US Open?
+- `same` (0.98) Will Arsenal win the 2026-27 English Premier League (EPL) Championship?
+- `same` (0.98) Will Jannik Sinner win the 2026 Men's US Open?
+- `same` (0.98) Will JD Gaming win the LPL 2026 season?
+- `same` (0.98) Will JD Vance win the 2028 US Presidential Election?
+- `same` (0.98) Will Manchester United win the 2026-27 English Premier League (EPL) Championship?
+- `same` (0.98) Will Kamala Harris win the 2028 US Presidential Election?
+- `same` (0.98) Will Aston Villa win the 2026-27 English Premier League (EPL) Championship?
+- `same` (0.98) Will KT Rolster win the LCK 2026 season playoffs?
+- `same` (0.98) Will Manchester City win the 2026-27 English Premier League (EPL) Championship?
+- `same` (0.98) Will Mirra Andreeva win the 2026 Women’s US Open?
+- `same` (0.98) Will New Orleans Pelicans win the 2027 NBA Finals?
+- `same` (0.98) Will the Republicans win the 2028 US Presidential Election?
+- `same` (0.98) Another crypto hack over $100m by September 30?
+- `same` (0.98) Will Top Esports win the LPL 2026 season?
+- `same` (0.98) Will Twisted Minds win the EWC 2026 PUBG: BATTLEGROUNDS tournament?
+- `same` (0.98) Will Weibo Gaming win the LPL 2026 season?
+- `same` (0.98) Will Erling Haaland win the 2026 Ballon d'Or?
+- `same` (0.98) Will Lionel Messi win the 2026 Ballon d'Or?
+- `same` (0.98) Will Kylian Mbappé win the 2026 Ballon d'Or?
+- `same` (0.98) Will Lamine Yamal win the 2026 Ballon d'Or?
+- `same` (0.98) Will Mohamed Salah win the 2026 Ballon d'Or?
+- `same` (0.98) Will Ousmane Dembélé win the 2026 Ballon d'Or?
+- `same` (0.98) Will Vinícius Júnior win the 2026 Ballon d'Or?
+- `same` (0.90) Will US GDP growth in Q2 2026 be between 1.0% and 1.5%?
+- `same` (0.90) Will the DFM Real Estate Index dip to 10,000 in 2026?
+- `same` (0.90) Will South Korea’s 2026 Annual Inflation be between 1.5% and 1.7%?
+- `same` (0.90) Will South Korea’s 2026 Annual Inflation be between 2.1% and 2.3%?
+- `same` (0.90) Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%?
+- `same` (0.90) Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?
+- `same` (0.90) Will South Korea’s 2026 Annual Inflation be at least 3.0%?
+- `inverse` (0.90) Will Core PCE YoY be 3.3% or less in June?
+- `inverse` (0.90) Will Core PCE YoY be 3.9% or more in June?
+- `inverse` (0.90) Will ground beef hit $9 per pound in 2026?
+- `inverse` (0.90) Will ground beef hit $8 per pound in 2026?
+- `inverse` (0.90) Will US GDP growth in Q2 2026 be less than 1.0%?
+- `same` (0.90) Will South Korea’s 2026 Annual Inflation be less than 1.5%?
+- `inverse` (0.90) Will less than 5 SpaceX Starship launches successfully reach Space in 2026?

@@ -1,0 +1,28 @@
+{
+  "catalog": {
+    "combined_path": "data/discrepancy/live/catalog/active-contracts.jsonl",
+    "limitless": 902,
+    "max_markets_per_venue": 0,
+    "note": "Limitless-anchored: every active Limitless CLOB + Polymarket markets retrieved by searching Limitless titles. Not the full Polymarket universe.",
+    "poly_mode": "limitless_anchored",
+    "polymarket": 13412,
+    "unbounded": true
+  },
+  "exported_pairs": 206,
+  "polarity": {
+    "same": 200,
+    "inverse": 6
+  },
+  "by_theme": {
+    "Crypto / tokens": 51,
+    "Sports (non-NBA)": 32,
+    "Macro / Fed": 31,
+    "NBA Finals 2027": 30,
+    "US politics 2026\u201328": 23,
+    "Esports": 17,
+    "Other": 14,
+    "SpaceX": 8
+  },
+  "coverage_note": "Limitless-anchored: all 902 active Limitless CLOBs + 13,412 Polymarket markets found via title search. Verifier hit OpenAI quota at ~66% of candidates (~11.5k unverified remaining); rescues filled many identical-title gaps.",
+  "pairs_path": "data/discrepancy/live/pairs.jsonl"
+}

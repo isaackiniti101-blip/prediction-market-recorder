@@ -1,0 +1,26 @@
+{
+  "artifacts": {
+    "baskets_jsonl": "pipeline/data/cross-venue/baskets.jsonl"
+  },
+  "basket_count": 65,
+  "by_template": {
+    "equal_complete_set": 42,
+    "inverse_complete_set": 5,
+    "subset_floor": 18
+  },
+  "by_venue_pair": {
+    "limitless+polymarket": 65
+  },
+  "disclaimer": "Cross-venue non-mergeable floor baskets only. Same-venue complete-set / neg-risk baskets are excluded because native merge/redeem can close them. Assumed floors are discoverer mock floors, not protocol-certified F. Depth metrics are quoted executable capacity, not fills or searcher inventory.",
+  "kept_claim_count": null,
+  "metric": "cross_venue_nonmergeable_floor_universe",
+  "schema_version": 1,
+  "source_basket_count": 65,
+  "source_claim_count": null,
+  "templates_excluded_reason": "same-venue binary_complete_set / exhaustive_all_no are mergeable or not product-shaped for Emmett financing",
+  "templates_included": [
+    "equal_complete_set",
+    "inverse_complete_set",
+    "subset_floor"
+  ]
+}

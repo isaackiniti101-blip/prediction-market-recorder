@@ -1,0 +1,53 @@
+{
+  "by_template_gated": {},
+  "campaign": {
+    "baskets_path": "pipeline/data/cross-venue/baskets.jsonl",
+    "duration_seconds": 28800.0,
+    "haircut_bps": "50",
+    "interval_seconds": 3600.0,
+    "last_fetched_books": {
+      "errors": 0,
+      "limitless": 43,
+      "polymarket": 86
+    },
+    "last_sample_at": "2026-07-26T04:50:23.905548Z",
+    "refresh_baskets": false,
+    "samples_completed": 1,
+    "started_at": "2026-07-26T04:50:06.088271Z"
+  },
+  "disclaimer": "Cross-venue non-mergeable floor baskets only. Same-venue complete-set / neg-risk baskets are excluded because native merge/redeem can close them. Assumed floors are discoverer mock floors, not protocol-certified F. Depth metrics are quoted executable capacity, not fills or searcher inventory.",
+  "distinct_sample_timestamps": 2,
+  "explicit_non_claims": [
+    "Not evidence of searcher willingness to sell baskets at A.",
+    "Assumed floors are discoverer mock floors, not protocol-certified F.",
+    "Quoted REST capacity, not fills."
+  ],
+  "gated_opportunity_count": 0,
+  "gates": {
+    "min_edge_bps": "10",
+    "min_notional_usd": "100",
+    "require_exit_worse_than_hold": true,
+    "templates_excluded": [
+      "subset_floor",
+      "binary_complete_set",
+      "exhaustive_all_no"
+    ],
+    "templates_included": [
+      "equal_complete_set",
+      "inverse_complete_set"
+    ]
+  },
+  "median_gated_edge_bps": "0",
+  "median_gated_notional": "0",
+  "metric": "overnight_cross_venue_equal_inverse_capacity",
+  "p90_gated_notional": "0",
+  "pass": false,
+  "peak_gated_edge_bps": "0",
+  "peak_gated_notional": "0",
+  "sample_count": 0,
+  "schema_version": 1,
+  "tick_count": 2,
+  "top_gated": [],
+  "top_titles_for_semantic_skim": [],
+  "verdict": "FAIL: no financeable cross-venue EQUAL/INVERSE depth observed in this window; thesis not supported by these samples"
+}

@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "not_equivalent": 46
+  },
+  "exported_pairs": 307,
+  "pairs_path": "pipeline/data/discrepancy/live/pairs.jsonl",
+  "still_unverified": 0,
+  "verified_this_run": 46
+}

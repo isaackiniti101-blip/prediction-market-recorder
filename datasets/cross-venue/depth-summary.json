@@ -1,0 +1,91 @@
+{
+  "baskets_path": "data/cross-venue/baskets.jsonl",
+  "disclaimer": "Cross-venue non-mergeable floor baskets only. Same-venue complete-set / neg-risk baskets are excluded because native merge/redeem can close them. Assumed floors are discoverer mock floors, not protocol-certified F. Depth metrics are quoted executable capacity, not fills or searcher inventory.",
+  "discover": null,
+  "duration_seconds": 180.0,
+  "metric_label": "cross_venue_nonmergeable_quoted_executable_capacity",
+  "monitored_baskets": 65,
+  "rollup": {
+    "board_tick_count": 8147,
+    "clearing": {
+      "100": {
+        "count": 0,
+        "episode_count": 0,
+        "share_of_edged_quotes": 0.0,
+        "share_of_episodes": 0.0,
+        "share_of_observations": 0.0,
+        "share_of_quotes": 0.0
+      },
+      "1000": {
+        "count": 0,
+        "episode_count": 0,
+        "share_of_edged_quotes": 0.0,
+        "share_of_episodes": 0.0,
+        "share_of_observations": 0.0,
+        "share_of_quotes": 0.0
+      }
+    },
+    "edged_quote_count": 0,
+    "episode_count": 0,
+    "episode_duration_ms": {
+      "count": 0,
+      "mean": 0.0,
+      "median": 0,
+      "p90": 0,
+      "peak": 0
+    },
+    "episode_peak_executable_notional": {
+      "count": 0,
+      "median": "0",
+      "p90": "0",
+      "peak": "0"
+    },
+    "median_edged_notional": "0",
+    "median_executable_notional": "0",
+    "metric_label": "quoted_executable_capacity_not_fills",
+    "metric_notes": {
+      "clearing": "Threshold counts require positive edge after the configured haircut. share_of_episodes uses each episode's peak executable notional.",
+      "quoted_executable_capacity_not_fills": "All depth metrics are quoted executable capacity from visible order books, not observed fills or guaranteed future execution."
+    },
+    "observation_count": 8147,
+    "peak_edged_notional": "0",
+    "peak_executable_notional": "0",
+    "persistence": {
+      "mean_duration_ms": 0.0,
+      "median_duration_ms": 0,
+      "source": "quote_streaks",
+      "streak_count": 0
+    },
+    "quote_count": 0,
+    "quotes_path": "data/cross-venue/stream/quotes.jsonl",
+    "template_breakdown": {},
+    "unique_baskets_quoted": 0
+  },
+  "universe": {
+    "artifacts": {
+      "baskets_jsonl": "pipeline/data/cross-venue/baskets.jsonl",
+      "summary_json": "pipeline/data/cross-venue/universe-summary.json"
+    },
+    "basket_count": 65,
+    "by_template": {
+      "equal_complete_set": 42,
+      "inverse_complete_set": 5,
+      "subset_floor": 18
+    },
+    "by_venue_pair": {
+      "limitless+polymarket": 65
+    },
+    "disclaimer": "Cross-venue non-mergeable floor baskets only. Same-venue complete-set / neg-risk baskets are excluded because native merge/redeem can close them. Assumed floors are discoverer mock floors, not protocol-certified F. Depth metrics are quoted executable capacity, not fills or searcher inventory.",
+    "kept_claim_count": null,
+    "metric": "cross_venue_nonmergeable_floor_universe",
+    "schema_version": 1,
+    "source_basket_count": 65,
+    "source_claim_count": null,
+    "templates_excluded_reason": "same-venue binary_complete_set / exhaustive_all_no are mergeable or not product-shaped for Emmett financing",
+    "templates_included": [
+      "equal_complete_set",
+      "inverse_complete_set",
+      "subset_floor"
+    ]
+  }
+}

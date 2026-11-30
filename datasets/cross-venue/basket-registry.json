@@ -1,0 +1,3392 @@
+{
+  "baskets": {
+    "03084ee456ab079704727e54": {
+      "assumed_floor": "1",
+      "basket_id": "03084ee456ab079704727e54",
+      "claim_ids": [
+        "a1d7a350ec45af1f8ccd9d81"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "tucker-carlson-1768931335067",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Republican Presidential Nominee 2028",
+            "slug": "tucker-carlson-1768931335067",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Republican Presidential Nominee 2028: Tucker Carlson",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x4273517fc8141d57ad1528ede46efdceebdb6a4da746d5de5bad216564209a1e",
+          "metadata": {
+            "clob_token_ids": [
+              "78994573210477487932611223094751007094801552166562252085708682076112788032998",
+              "8140793935596394912663577132141762112024484538385519683062085870219967913900"
+            ],
+            "event_id": "31875",
+            "event_slug": "republican-presidential-nominee-2028",
+            "market_id": "561996",
+            "market_slug": "will-tucker-carlson-win-the-2028-republican-presidential-nomination",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "8140793935596394912663577132141762112024484538385519683062085870219967913900",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "78994573210477487932611223094751007094801552166562252085708682076112788032998"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Tucker Carlson win the 2028 Republican presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Republican Presidential Nominee 2028: Tucker Carlson / Will Tucker Carlson win the 2028 Republican presidential nomination?"
+    },
+    "07723a493e3a1b9de9442109": {
+      "assumed_floor": "1",
+      "basket_id": "07723a493e3a1b9de9442109",
+      "claim_ids": [
+        "01614ff1621aa2a2bc6ddc0a"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xb8a8833f60836f1a4860727dfebed0cb0fc59a6f9cd22ec840a2e7f6a7dbb2a3",
+          "metadata": {
+            "clob_token_ids": [
+              "3783874556587832518151104525711027133710881159533628607061884012946071097261",
+              "29716487828077677624936744987136860057352876387602701554356088666423234994000"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "936450",
+            "market_slug": "opensea-fdv-above-2b-one-day-after-launch-771-639-367-482-177-837",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "29716487828077677624936744987136860057352876387602701554356088666423234994000",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "3783874556587832518151104525711027133710881159533628607061884012946071097261"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $2B one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $1B one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $2B one day after launch?) + YES(Opensea FDV above $1B one day after launch?)"
+    },
+    "0d6aacc55216680c27640667": {
+      "assumed_floor": "1",
+      "basket_id": "0d6aacc55216680c27640667",
+      "claim_ids": [
+        "093f9cd7bd591312bd7e3aca"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-erling-haaland-win-the-2026-ballon-dor-1777994998987",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-erling-haaland-win-the-2026-ballon-dor-1777994998987",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Erling Haaland",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xc89266786402aaabe78111eb91c6764d86857bbc4427c82b91d60a5ef69a70d0",
+          "metadata": {
+            "clob_token_ids": [
+              "28452090262595806306683841543702974671789939255165753137157118490078999198778",
+              "41582690056299530319797949041927935989019869883198101581541874744777936907826"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608541",
+            "market_slug": "will-erling-haaland-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "41582690056299530319797949041927935989019869883198101581541874744777936907826",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "28452090262595806306683841543702974671789939255165753137157118490078999198778"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Erling Haaland win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Erling Haaland / Will Erling Haaland win the 2026 Ballon d'Or?"
+    },
+    "11b2f0ec397ad3fb4b443c12": {
+      "assumed_floor": "1",
+      "basket_id": "11b2f0ec397ad3fb4b443c12",
+      "claim_ids": [
+        "c0d833e1835f9cc24afafa14"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-ostium-launch-a-token-by-december-31-2026-1765820489836",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "will-ostium-launch-a-token-by-december-31-2026-1765820489836",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will Ostium launch a token by December 31, 2026?",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xf9ef8c1386d8ee35b4ea45c585a8b9ea0e61e755b43a721cc8a784ea1c210970",
+          "metadata": {
+            "clob_token_ids": [
+              "50908696008507958169271205996986336942909727840896678702670002065843972440441",
+              "3393189601984328357714967753890220292627220333135579847770592023632567525419"
+            ],
+            "event_id": "44989",
+            "event_slug": "will-ostium-launch-a-token-in-2025",
+            "market_id": "690631",
+            "market_slug": "will-ostium-launch-a-token-by-december-31-2026",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "3393189601984328357714967753890220292627220333135579847770592023632567525419",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "50908696008507958169271205996986336942909727840896678702670002065843972440441"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Ostium launch a token by December 31, 2026?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Will Ostium launch a token by December 31, 2026? / Will Ostium launch a token by December 31, 2026?"
+    },
+    "161ceebafec119d78ed69edb": {
+      "assumed_floor": "1",
+      "basket_id": "161ceebafec119d78ed69edb",
+      "claim_ids": [
+        "b781d65df3c3f3652f9a5a10"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-ousmane-dembele-win-the-2026-ballon-dor-1777994998993",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-ousmane-dembele-win-the-2026-ballon-dor-1777994998993",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Ousmane Demb\u00e9l\u00e9",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x26f410f7518fa199678ef57f02637fc88be9b3b593346b00946d7ea451f4521b",
+          "metadata": {
+            "clob_token_ids": [
+              "98995454929502090253677005499136815786618457974539379472945759013797338791883",
+              "109359154677724641879093510140547924238031773808324195577981722875545957189531"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608543",
+            "market_slug": "will-ousmane-dembl-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "109359154677724641879093510140547924238031773808324195577981722875545957189531",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "98995454929502090253677005499136815786618457974539379472945759013797338791883"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Ousmane Demb\u00e9l\u00e9 win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Ousmane Demb\u00e9l\u00e9 / Will Ousmane Demb\u00e9l\u00e9 win the 2026 Ballon d'Or?"
+    },
+    "19eb527c1608f3535fd83b65": {
+      "assumed_floor": "1",
+      "basket_id": "19eb527c1608f3535fd83b65",
+      "claim_ids": [
+        "f861ffbe348c35d64307240b"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xa0192d11031455f486dd13d43438c815e5ba135e2595039991a7d09a6b438989",
+          "metadata": {
+            "clob_token_ids": [
+              "42645635688384173938505005153732536262139883933750646945028210271328873690888",
+              "91676177432668319691663213694187810112009835951397620031461215327421238319426"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "618454",
+            "market_slug": "opensea-fdv-above-500m-one-day-after-launch-221-468-166-873-514-375-468-384",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "91676177432668319691663213694187810112009835951397620031461215327421238319426",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "42645635688384173938505005153732536262139883933750646945028210271328873690888"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $500M one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $1B one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $500M one day after launch?) + YES(Opensea FDV above $1B one day after launch?)"
+    },
+    "1a8041cf9ce5dcd001ce2cce": {
+      "assumed_floor": "1",
+      "basket_id": "1a8041cf9ce5dcd001ce2cce",
+      "claim_ids": [
+        "40e9e6c367635e012a3427dc"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xe98dcebda874fe4bddc1d55a86e2d44c59faad0a58b2d87f4e5c0962fdd6c953",
+          "metadata": {
+            "clob_token_ids": [
+              "46636592743319383924405256772168587714503779223013840936712367884124732324660",
+              "35420552064573957890054377289453060181883377972622279203964713014618594895479"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "1535124",
+            "market_slug": "opensea-fdv-above-300m-one-day-after-launch-444-132-763-296",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "35420552064573957890054377289453060181883377972622279203964713014618594895479",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "46636592743319383924405256772168587714503779223013840936712367884124732324660"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $300M one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $1B one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $300M one day after launch?) + YES(Opensea FDV above $1B one day after launch?)"
+    },
+    "1b87df8aebf65a43de3dbbb7": {
+      "assumed_floor": "1",
+      "basket_id": "1b87df8aebf65a43de3dbbb7",
+      "claim_ids": [
+        "1a2461b1caefbd0eabc0c8ef"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xb8a8833f60836f1a4860727dfebed0cb0fc59a6f9cd22ec840a2e7f6a7dbb2a3",
+          "metadata": {
+            "clob_token_ids": [
+              "3783874556587832518151104525711027133710881159533628607061884012946071097261",
+              "29716487828077677624936744987136860057352876387602701554356088666423234994000"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "936450",
+            "market_slug": "opensea-fdv-above-2b-one-day-after-launch-771-639-367-482-177-837",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "29716487828077677624936744987136860057352876387602701554356088666423234994000",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "3783874556587832518151104525711027133710881159533628607061884012946071097261"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $2B one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $500M one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $2B one day after launch?) + YES(Opensea FDV above $500M one day after launch?)"
+    },
+    "1ce3a4c5ddcb632dda941c30": {
+      "assumed_floor": "1",
+      "basket_id": "1ce3a4c5ddcb632dda941c30",
+      "claim_ids": [
+        "62e6e1c16bfd63ee780b48b8"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-bruno-fernandes-win-the-2026-ballon-dor-1777994999040",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-bruno-fernandes-win-the-2026-ballon-dor-1777994999040",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Rodri",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x30f729ef18553d8956bfd7ae7a1e96dbad07e2476160239b23ec10e6cdc5f01b",
+          "metadata": {
+            "clob_token_ids": [
+              "78803948342995070838836736012795017072053448960983345349841661545681081452350",
+              "9168297785662696773016718610761665603800700668560812756827962314315323235689"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608566",
+            "market_slug": "will-rodri-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "9168297785662696773016718610761665603800700668560812756827962314315323235689",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "78803948342995070838836736012795017072053448960983345349841661545681081452350"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Rodri win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Rodri / Will Rodri win the 2026 Ballon d'Or?"
+    },
+    "1da3ffeabb6070cd182db337": {
+      "assumed_floor": "1",
+      "basket_id": "1da3ffeabb6070cd182db337",
+      "claim_ids": [
+        "499888c1ece3b0746f4907d3"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "marco-rubio-1768930592495",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Presidential Election Winner 2028",
+            "slug": "marco-rubio-1768930592495",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Presidential Election Winner 2028: Marco Rubio",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x2053d8515f1b8cbeea4ccdb56e60e89c2617e43a8660d95166b8e71d27865277",
+          "metadata": {
+            "clob_token_ids": [
+              "11171618905857319805355893398009978356002287408842633593535559412449299952250",
+              "65892530750232246342273648992064742042382898919201083513241874070914353628268"
+            ],
+            "event_id": "31552",
+            "event_slug": "presidential-election-winner-2028",
+            "market_id": "561234",
+            "market_slug": "will-marco-rubio-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "65892530750232246342273648992064742042382898919201083513241874070914353628268",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "11171618905857319805355893398009978356002287408842633593535559412449299952250"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Marco Rubio win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Presidential Election Winner 2028: Marco Rubio / Will Marco Rubio win the 2028 US Presidential Election?"
+    },
+    "1f5535dd955632c617329175": {
+      "assumed_floor": "1",
+      "basket_id": "1f5535dd955632c617329175",
+      "claim_ids": [
+        "bcd2ef7426c6b888a4f2c1ec"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "alexandria-ocasio-cortez-1768930592500",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Presidential Election Winner 2028",
+            "slug": "alexandria-ocasio-cortez-1768930592500",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Presidential Election Winner 2028: Alexandria Ocasio-Cortez",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xf232b565995e4b3a3e7fa6cef775eeff1cecd20ad7c013cb9fc8dadabfe279a9",
+          "metadata": {
+            "clob_token_ids": [
+              "8113830512143065501177519557124858581375945005490796772950589720955457782465",
+              "11493926619286817179231142642565394485790380952577225820901334479399429951651"
+            ],
+            "event_id": "31552",
+            "event_slug": "presidential-election-winner-2028",
+            "market_id": "561231",
+            "market_slug": "will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "11493926619286817179231142642565394485790380952577225820901334479399429951651",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "8113830512143065501177519557124858581375945005490796772950589720955457782465"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Alexandria Ocasio-Cortez win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Presidential Election Winner 2028: Alexandria Ocasio-Cortez / Will Alexandria Ocasio-Cortez win the 2028 US Presidential Election?"
+    },
+    "26e12e9205cfd8c10c2cf036": {
+      "assumed_floor": "1",
+      "basket_id": "26e12e9205cfd8c10c2cf036",
+      "claim_ids": [
+        "af6c9e7a5a410b39827cf239"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0x2d3c4fc5cde6dfb43448402b912e41bd4453e3f030448ed026bff8f1a0bc072e",
+          "metadata": {
+            "clob_token_ids": [
+              "67028631656597977031363620447645908995417871899828777750494099295092202422178",
+              "92435534412344629891924787958876018882926476169555134960124357040149315497159"
+            ],
+            "event_id": "31552",
+            "event_slug": "presidential-election-winner-2028",
+            "market_id": "561263",
+            "market_slug": "will-eric-trump-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "92435534412344629891924787958876018882926476169555134960124357040149315497159",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "67028631656597977031363620447645908995417871899828777750494099295092202422178"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Eric Trump win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "donald-trump-1768930592512",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Presidential Election Winner 2028",
+            "slug": "donald-trump-1768930592512",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Presidential Election Winner 2028: Donald Trump",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Will Eric Trump win the 2028 US Presidential Election?) + YES(Presidential Election Winner 2028: Donald Trump)"
+    },
+    "3216b3ffff119ac63be753be": {
+      "assumed_floor": "1",
+      "basket_id": "3216b3ffff119ac63be753be",
+      "claim_ids": [
+        "97b0da2e078ff9723dee9cbe"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "kamala-harris-1768927395509",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Democratic Presidential Nominee 2028",
+            "slug": "kamala-harris-1768927395509",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Democratic Presidential Nominee 2028: Kamala Harris",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x909659c9436228e2be56d5582ba6188166f2f8bf3c596335512c8f2e380d01ec",
+          "metadata": {
+            "clob_token_ids": [
+              "38171024903091354977195167437673496224420673639143973968032407064172828043588",
+              "26930844951471612827925270830087046333229637930899178134435055616497220846773"
+            ],
+            "event_id": "30829",
+            "event_slug": "democratic-presidential-nominee-2028",
+            "market_id": "559658",
+            "market_slug": "will-kamala-harris-win-the-2028-democratic-presidential-nomination-641",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "26930844951471612827925270830087046333229637930899178134435055616497220846773",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "38171024903091354977195167437673496224420673639143973968032407064172828043588"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Kamala Harris win the 2028 Democratic presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Democratic Presidential Nominee 2028: Kamala Harris / Will Kamala Harris win the 2028 Democratic presidential nomination?"
+    },
+    "333aa186485ce28b0487e77e": {
+      "assumed_floor": "1",
+      "basket_id": "333aa186485ce28b0487e77e",
+      "claim_ids": [
+        "b81e46a0887ada60ebd2d510"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $1B one day after launch?",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xe67c947bf8eeb8dffdeea19806cf266fe65f6d20f3e5bbf5135e11e544fe9b7f",
+          "metadata": {
+            "clob_token_ids": [
+              "55736535775539231856682158017890031261644294952589300517957218393676136917293",
+              "71718402031669298364238907670733752499185585238670546354636156779359681992646"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "618455",
+            "market_slug": "opensea-fdv-above-1b-one-day-after-launch-426-422-754-756-879-328-494",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "71718402031669298364238907670733752499185585238670546354636156779359681992646",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "55736535775539231856682158017890031261644294952589300517957218393676136917293"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $1B one day after launch?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Opensea FDV above $1B one day after launch? / Opensea FDV above $1B one day after launch?"
+    },
+    "361f40a93885ffe126eb560c": {
+      "assumed_floor": "1",
+      "basket_id": "361f40a93885ffe126eb560c",
+      "claim_ids": [
+        "b5491fbb8239345001be417d"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "ron-desantis-1768931335065",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Republican Presidential Nominee 2028",
+            "slug": "ron-desantis-1768931335065",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Republican Presidential Nominee 2028: Ron DeSantis",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x64d31a2af85518c6718a5757a35b840f08eca20c1e22c0eb1e96ec01cc55b8b6",
+          "metadata": {
+            "clob_token_ids": [
+              "12127975650736113116407758794754973741525044713193258995588171654429754588610",
+              "95344728193244020854716971584323868633691370479151373416918812532794690491367"
+            ],
+            "event_id": "31875",
+            "event_slug": "republican-presidential-nominee-2028",
+            "market_id": "561979",
+            "market_slug": "will-ron-desantis-win-the-2028-republican-presidential-nomination",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "95344728193244020854716971584323868633691370479151373416918812532794690491367",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "12127975650736113116407758794754973741525044713193258995588171654429754588610"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Republican Presidential Nominee 2028: Ron DeSantis / Will Ron DeSantis win the 2028 Republican presidential nomination?"
+    },
+    "371b9760de5bee2b6130df56": {
+      "assumed_floor": "1",
+      "basket_id": "371b9760de5bee2b6130df56",
+      "claim_ids": [
+        "e1f511cdcb92bdec46c7d2b3"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "democratic-1769089740520",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Which party wins 2028 US Presidential Election?",
+            "slug": "democratic-1769089740520",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Which party wins 2028 US Presidential Election?: Democratic",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xb106a3c9d1c59ed8117493dae6459a3ff79369a8f7cddaf62f4a05828b89195e",
+          "metadata": {
+            "clob_token_ids": [
+              "49084048476353771153083262278964615095037480324537117350127265918750912547378",
+              "1376044590327709616459174469529480611299625159235587466149878628404281805565"
+            ],
+            "event_id": "33228",
+            "event_slug": "which-party-wins-2028-us-presidential-election",
+            "market_id": "565065",
+            "market_slug": "will-the-democrats-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "1376044590327709616459174469529480611299625159235587466149878628404281805565",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "49084048476353771153083262278964615095037480324537117350127265918750912547378"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will the Democrats win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Which party wins 2028 US Presidential Election?: Democratic / Will the Democrats win the 2028 US Presidential Election?"
+    },
+    "3868616ef77c0605e4599177": {
+      "assumed_floor": "1",
+      "basket_id": "3868616ef77c0605e4599177",
+      "claim_ids": [
+        "f49014c49d8c9b4914c91ca8"
+      ],
+      "confidence": 0.98,
+      "legs": [
+        {
+          "market_id": "donald-trump-1768930592512",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Presidential Election Winner 2028",
+            "slug": "donald-trump-1768930592512",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Presidential Election Winner 2028: Donald Trump",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xce9a5fa30fe74e323b4a8f15afbb0b7a41a537aa880779ddf7dee22223b2f34a",
+          "metadata": {
+            "clob_token_ids": [
+              "11807691644868166983390207408868795383945915035851758101409310535538572683733",
+              "72656506786460378316387284276713856836841708169262528054985577978493419440428"
+            ],
+            "event_id": "31552",
+            "event_slug": "presidential-election-winner-2028",
+            "market_id": "561243",
+            "market_slug": "will-donald-trump-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "72656506786460378316387284276713856836841708169262528054985577978493419440428",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "11807691644868166983390207408868795383945915035851758101409310535538572683733"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Donald Trump win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Presidential Election Winner 2028: Donald Trump / Will Donald Trump win the 2028 US Presidential Election?"
+    },
+    "3bbc09ea54c3c0a4952da9dd": {
+      "assumed_floor": "1",
+      "basket_id": "3bbc09ea54c3c0a4952da9dd",
+      "claim_ids": [
+        "1a5b5fcfe46aa0b714efc3a7"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "donald-trump-1768931335062",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Republican Presidential Nominee 2028",
+            "slug": "donald-trump-1768931335062",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Republican Presidential Nominee 2028: Donald Trump",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x895e01dbf3e6a33cd9a44ca0f8cdb5df1bd2b0b6ebed5300d28f8da7145145e4",
+          "metadata": {
+            "clob_token_ids": [
+              "3039641309958397001906153616677074061284510636204155275446291716739429262374",
+              "27828976648682466778776999076215423777766972981338264154049603024771135223200"
+            ],
+            "event_id": "31875",
+            "event_slug": "republican-presidential-nominee-2028",
+            "market_id": "561973",
+            "market_slug": "will-donald-trump-win-the-2028-republican-presidential-nomination",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "27828976648682466778776999076215423777766972981338264154049603024771135223200",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "3039641309958397001906153616677074061284510636204155275446291716739429262374"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Republican Presidential Nominee 2028: Donald Trump / Will Donald Trump win the 2028 Republican presidential nomination?"
+    },
+    "49c68175a2340719e16b1261": {
+      "assumed_floor": "1",
+      "basket_id": "49c68175a2340719e16b1261",
+      "claim_ids": [
+        "8902577a0d69aade8d8342bc"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "donald-trump-jr-1768931335074",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Republican Presidential Nominee 2028",
+            "slug": "donald-trump-jr-1768931335074",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Republican Presidential Nominee 2028: Donald Trump Jr.",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x4a9d58d4da874e26708f5bdb014eb07a06aeebb927068d169d43831595386557",
+          "metadata": {
+            "clob_token_ids": [
+              "96972794085445478502118386209219626048407104930213167197946285611747327241358",
+              "17764541728623556463430129981248514099360802330077857891779810164830347138778"
+            ],
+            "event_id": "31875",
+            "event_slug": "republican-presidential-nominee-2028",
+            "market_id": "561978",
+            "market_slug": "will-donald-trump-jr-win-the-2028-republican-presidential-nomination",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "17764541728623556463430129981248514099360802330077857891779810164830347138778",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "96972794085445478502118386209219626048407104930213167197946285611747327241358"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Donald Trump Jr. win the 2028 Republican presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Republican Presidential Nominee 2028: Donald Trump Jr. / Will Donald Trump Jr. win the 2028 Republican presidential nomination?"
+    },
+    "4fc5f4721ee9f3ff747d230a": {
+      "assumed_floor": "1",
+      "basket_id": "4fc5f4721ee9f3ff747d230a",
+      "claim_ids": [
+        "519c06826c74e5573de8b2e3"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "december-31-2026-1779880512277",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Will Base launch a token by __ ?",
+            "slug": "december-31-2026-1779880512277",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will Base launch a token by __ ?: December 31, 2026",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x1a659ad303630472713278ed1f3d6489eaaaa0171098dba04df2793dfc16a302",
+          "metadata": {
+            "clob_token_ids": [
+              "44816229620748629831606438593495518497709847643579849056284090396785477672494",
+              "25537301018568558689509959375134200843374787525809263597130671425208747239474"
+            ],
+            "event_id": "44955",
+            "event_slug": "will-base-launch-a-token-in-2025-341",
+            "market_id": "690693",
+            "market_slug": "will-base-launch-a-token-by-december-31-2026-154",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "25537301018568558689509959375134200843374787525809263597130671425208747239474",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "44816229620748629831606438593495518497709847643579849056284090396785477672494"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Base launch a token by December 31, 2026?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Will Base launch a token by __ ?: December 31, 2026 / Will Base launch a token by December 31, 2026?"
+    },
+    "50bb63a34cadf59bd49fd827": {
+      "assumed_floor": "1",
+      "basket_id": "50bb63a34cadf59bd49fd827",
+      "claim_ids": [
+        "65b9235d80691da2ac92078c"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xe98dcebda874fe4bddc1d55a86e2d44c59faad0a58b2d87f4e5c0962fdd6c953",
+          "metadata": {
+            "clob_token_ids": [
+              "46636592743319383924405256772168587714503779223013840936712367884124732324660",
+              "35420552064573957890054377289453060181883377972622279203964713014618594895479"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "1535124",
+            "market_slug": "opensea-fdv-above-300m-one-day-after-launch-444-132-763-296",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "35420552064573957890054377289453060181883377972622279203964713014618594895479",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "46636592743319383924405256772168587714503779223013840936712367884124732324660"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $300M one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $500M one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $300M one day after launch?) + YES(Opensea FDV above $500M one day after launch?)"
+    },
+    "526d2eaf7e287b7c991c16ae": {
+      "assumed_floor": "1",
+      "basket_id": "526d2eaf7e287b7c991c16ae",
+      "claim_ids": [
+        "66bd82d7fef7e2aa540bcb0e"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-kylian-mbappe-win-the-2026-ballon-dor-1777994998978",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-kylian-mbappe-win-the-2026-ballon-dor-1777994998978",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Kylian Mbapp\u00e9",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x87091dc5932f015d80c40e71e47cb043c3f8b6098484eb5bc3943cf35ee9afc1",
+          "metadata": {
+            "clob_token_ids": [
+              "95640549996905293510297955529586737178285694064878854803914367446504739764113",
+              "43681720319477188597878188429504394796986333625436226983885469009299707562545"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608540",
+            "market_slug": "will-kylian-mbapp-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "43681720319477188597878188429504394796986333625436226983885469009299707562545",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "95640549996905293510297955529586737178285694064878854803914367446504739764113"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Kylian Mbapp\u00e9 win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Kylian Mbapp\u00e9 / Will Kylian Mbapp\u00e9 win the 2026 Ballon d'Or?"
+    },
+    "54f7d480bbbf853587d83e3d": {
+      "assumed_floor": "1",
+      "basket_id": "54f7d480bbbf853587d83e3d",
+      "claim_ids": [
+        "93dac4f825b3873f20dbed84"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xc20be6636f316125da44ca53f6631cc00086e9fba8e1ad8d9012ae20ee7006a8",
+          "metadata": {
+            "clob_token_ids": [
+              "48038385638420877977396364502718350116889021443391903481044114768441218972760",
+              "7742946842895540103245705204391121242771062476077199058127347573343705347619"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "620682",
+            "market_slug": "opensea-fdv-above-5b-one-day-after-launch-919-666-825-992-543-333",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "7742946842895540103245705204391121242771062476077199058127347573343705347619",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "48038385638420877977396364502718350116889021443391903481044114768441218972760"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $5B one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $3B one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $5B one day after launch?) + YES(Opensea FDV above $3B one day after launch?)"
+    },
+    "5b7e4e44a47c109293d6d7fb": {
+      "assumed_floor": "1",
+      "basket_id": "5b7e4e44a47c109293d6d7fb",
+      "claim_ids": [
+        "3591c439f8bae6a5a5e8e7d5"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xe67c947bf8eeb8dffdeea19806cf266fe65f6d20f3e5bbf5135e11e544fe9b7f",
+          "metadata": {
+            "clob_token_ids": [
+              "55736535775539231856682158017890031261644294952589300517957218393676136917293",
+              "71718402031669298364238907670733752499185585238670546354636156779359681992646"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "618455",
+            "market_slug": "opensea-fdv-above-1b-one-day-after-launch-426-422-754-756-879-328-494",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "71718402031669298364238907670733752499185585238670546354636156779359681992646",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "55736535775539231856682158017890031261644294952589300517957218393676136917293"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $1B one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $500M one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $1B one day after launch?) + YES(Opensea FDV above $500M one day after launch?)"
+    },
+    "6222d36350758593b74bf437": {
+      "assumed_floor": "1",
+      "basket_id": "6222d36350758593b74bf437",
+      "claim_ids": [
+        "cad61aaae26db365fd772369"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "december-31-2026-1779881117603",
+          "metadata": {
+            "fee": null,
+            "parent_title": "OpenAI IPO by __?",
+            "slug": "december-31-2026-1779881117603",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "OpenAI IPO by __?: December 31, 2026",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x3849e1d62e0807801913d3e2427e8caf3cc6dd1c8ef42d8d5c08c6f9c449dc5e",
+          "metadata": {
+            "clob_token_ids": [
+              "56615676606297588259337956203332341775475048285080710344367729433788967812170",
+              "8070607953656787024050950499598687532281829563384949938603247089607814583142"
+            ],
+            "event_id": "48292",
+            "event_slug": "openai-ipo-closing-market-cap",
+            "market_id": "608368",
+            "market_slug": "will-openai-not-ipo-by-december-31-2026",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "8070607953656787024050950499598687532281829563384949938603247089607814583142",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "56615676606297588259337956203332341775475048285080710344367729433788967812170"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will OpenAI not IPO by December 31, 2026?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "inverse_complete_set",
+      "title": "INVERSE complete-set: OpenAI IPO by __?: December 31, 2026 / Will OpenAI not IPO by December 31, 2026?"
+    },
+    "65a0c39611fdd45fb7e0f8e6": {
+      "assumed_floor": "1",
+      "basket_id": "65a0c39611fdd45fb7e0f8e6",
+      "claim_ids": [
+        "8a9a01b2cd75a3148a260e2f"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-federico-valverde-win-the-2026-ballon-dor-1777994999027",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-federico-valverde-win-the-2026-ballon-dor-1777994999027",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Lionel Messi",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x7034c00a24f9edbf325fd5a0b9a63412e469fc8cd2aa9b060fb5ba8e10d7ebef",
+          "metadata": {
+            "clob_token_ids": [
+              "14940935985254400645996902276818598247231942791302218826999289776538227075176",
+              "107516035603650985174253368241692944789056496652916551006453839235487841190002"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608565",
+            "market_slug": "will-lionel-messi-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "107516035603650985174253368241692944789056496652916551006453839235487841190002",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "14940935985254400645996902276818598247231942791302218826999289776538227075176"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Lionel Messi win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Lionel Messi / Will Lionel Messi win the 2026 Ballon d'Or?"
+    },
+    "6ed59d61a8822c25394f0c3f": {
+      "assumed_floor": "1",
+      "basket_id": "6ed59d61a8822c25394f0c3f",
+      "claim_ids": [
+        "0751f0b2409a905365456016"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "josh-shapiro-1768930592504",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Presidential Election Winner 2028",
+            "slug": "josh-shapiro-1768930592504",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Presidential Election Winner 2028: Josh Shapiro",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x5969cbb46aca5319b19e19a3c6f63de098950b675bf268f30f4d035508da1957",
+          "metadata": {
+            "clob_token_ids": [
+              "1420113190297259908358916251277696183671602680024474979931472444792502392139",
+              "9195312844128905514645503106857912558078141569888031031723687687489317147622"
+            ],
+            "event_id": "31552",
+            "event_slug": "presidential-election-winner-2028",
+            "market_id": "561233",
+            "market_slug": "will-josh-shapiro-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "9195312844128905514645503106857912558078141569888031031723687687489317147622",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "1420113190297259908358916251277696183671602680024474979931472444792502392139"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Josh Shapiro win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Presidential Election Winner 2028: Josh Shapiro / Will Josh Shapiro win the 2028 US Presidential Election?"
+    },
+    "75e4f5cb4747515c16d28fd1": {
+      "assumed_floor": "1",
+      "basket_id": "75e4f5cb4747515c16d28fd1",
+      "claim_ids": [
+        "0b5042703aa850383262947d"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $500M one day after launch?",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xa0192d11031455f486dd13d43438c815e5ba135e2595039991a7d09a6b438989",
+          "metadata": {
+            "clob_token_ids": [
+              "42645635688384173938505005153732536262139883933750646945028210271328873690888",
+              "91676177432668319691663213694187810112009835951397620031461215327421238319426"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "618454",
+            "market_slug": "opensea-fdv-above-500m-one-day-after-launch-221-468-166-873-514-375-468-384",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "91676177432668319691663213694187810112009835951397620031461215327421238319426",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "42645635688384173938505005153732536262139883933750646945028210271328873690888"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $500M one day after launch?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Opensea FDV above $500M one day after launch? / Opensea FDV above $500M one day after launch?"
+    },
+    "783110ac0f50e85a37912503": {
+      "assumed_floor": "1",
+      "basket_id": "783110ac0f50e85a37912503",
+      "claim_ids": [
+        "2f563e264598547e3a052908"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "june-30-2026-1779880512270",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Will Base launch a token by __ ?",
+            "slug": "june-30-2026-1779880512270",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Base launch a token by __ ?: June 30, 2026",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x1a659ad303630472713278ed1f3d6489eaaaa0171098dba04df2793dfc16a302",
+          "metadata": {
+            "clob_token_ids": [
+              "44816229620748629831606438593495518497709847643579849056284090396785477672494",
+              "25537301018568558689509959375134200843374787525809263597130671425208747239474"
+            ],
+            "event_id": "44955",
+            "event_slug": "will-base-launch-a-token-in-2025-341",
+            "market_id": "690693",
+            "market_slug": "will-base-launch-a-token-by-december-31-2026-154",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "25537301018568558689509959375134200843374787525809263597130671425208747239474",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "44816229620748629831606438593495518497709847643579849056284090396785477672494"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will Base launch a token by December 31, 2026?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Will Base launch a token by __ ?: June 30, 2026) + YES(Will Base launch a token by December 31, 2026?)"
+    },
+    "799c86a0995a3467f5f329f9": {
+      "assumed_floor": "1",
+      "basket_id": "799c86a0995a3467f5f329f9",
+      "claim_ids": [
+        "c87980bb9fd8fa551a1c3ef2"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "republican-party-1769088464329",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Which party will win the House in 2026?",
+            "slug": "republican-party-1769088464329",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Which party will win the House in 2026?: Republican Party",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x4e4f77e7dbf4cab666e9a1943674d7ae66348e862df03ea6f44b11eb95731928",
+          "metadata": {
+            "clob_token_ids": [
+              "65139230827417363158752884968303867495725894165574887635816574090175320800482",
+              "17371217118862125782438074585166210555214661810823929795910191856905580975576"
+            ],
+            "event_id": "32225",
+            "event_slug": "which-party-will-win-the-house-in-2026",
+            "market_id": "562803",
+            "market_slug": "will-the-republican-party-control-the-house-after-the-2026-midterm-elections",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "17371217118862125782438074585166210555214661810823929795910191856905580975576",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "65139230827417363158752884968303867495725894165574887635816574090175320800482"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will the Republican Party control the House after the 2026 Midterm elections?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Which party will win the House in 2026?: Republican Party / Will the Republican Party control the House after the 2026 Midterm elections?"
+    },
+    "7c74ea7de74d17140491f70d": {
+      "assumed_floor": "1",
+      "basket_id": "7c74ea7de74d17140491f70d",
+      "claim_ids": [
+        "1da23d59261d94aa531fb149"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-pedri-win-the-2026-ballon-dor-1777994999008",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-pedri-win-the-2026-ballon-dor-1777994999008",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Pedri",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x1eac56852d62aec470b9151ac79496384afc0cb0b8a1be56aee07540765f4628",
+          "metadata": {
+            "clob_token_ids": [
+              "53552470495843725048812481677645073699559091521993186199190332652220611054074",
+              "15088271960879255514674916121009958893050751523818352795843020762513178004940"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608548",
+            "market_slug": "will-pedri-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "15088271960879255514674916121009958893050751523818352795843020762513178004940",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "53552470495843725048812481677645073699559091521993186199190332652220611054074"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Pedri win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Pedri / Will Pedri win the 2026 Ballon d'Or?"
+    },
+    "8e79d6130331d6f7258f236c": {
+      "assumed_floor": "1",
+      "basket_id": "8e79d6130331d6f7258f236c",
+      "claim_ids": [
+        "4cd7d003c2ae3f60bed1ceba"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xc20be6636f316125da44ca53f6631cc00086e9fba8e1ad8d9012ae20ee7006a8",
+          "metadata": {
+            "clob_token_ids": [
+              "48038385638420877977396364502718350116889021443391903481044114768441218972760",
+              "7742946842895540103245705204391121242771062476077199058127347573343705347619"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "620682",
+            "market_slug": "opensea-fdv-above-5b-one-day-after-launch-919-666-825-992-543-333",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "7742946842895540103245705204391121242771062476077199058127347573343705347619",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "48038385638420877977396364502718350116889021443391903481044114768441218972760"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $5B one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar500m-one-day-after-launch-1764857001399",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $500M one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $5B one day after launch?) + YES(Opensea FDV above $500M one day after launch?)"
+    },
+    "90f6ad75c200978a40d4788d": {
+      "assumed_floor": "1",
+      "basket_id": "90f6ad75c200978a40d4788d",
+      "claim_ids": [
+        "dc2c737e65f12e76a008d978"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "kamala-harris-1768930592516",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Presidential Election Winner 2028",
+            "slug": "kamala-harris-1768930592516",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Presidential Election Winner 2028: Kamala Harris",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xb3298af85e00aafad937c119444a5f2800a55343b7482eb75581f6e454432501",
+          "metadata": {
+            "clob_token_ids": [
+              "70663352401606372246362604193214664065595751757222752105245221905399175050480",
+              "4988819538339626436114997160558538168652916536529198363646261454228218983102"
+            ],
+            "event_id": "31552",
+            "event_slug": "presidential-election-winner-2028",
+            "market_id": "561239",
+            "market_slug": "will-kamala-harris-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "4988819538339626436114997160558538168652916536529198363646261454228218983102",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "70663352401606372246362604193214664065595751757222752105245221905399175050480"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Kamala Harris win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Presidential Election Winner 2028: Kamala Harris / Will Kamala Harris win the 2028 US Presidential Election?"
+    },
+    "9b18f775121ed37a7d9c069c": {
+      "assumed_floor": "1",
+      "basket_id": "9b18f775121ed37a7d9c069c",
+      "claim_ids": [
+        "cfae79666491a6a31782d689"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xe98dcebda874fe4bddc1d55a86e2d44c59faad0a58b2d87f4e5c0962fdd6c953",
+          "metadata": {
+            "clob_token_ids": [
+              "46636592743319383924405256772168587714503779223013840936712367884124732324660",
+              "35420552064573957890054377289453060181883377972622279203964713014618594895479"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "1535124",
+            "market_slug": "opensea-fdv-above-300m-one-day-after-launch-444-132-763-296",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "35420552064573957890054377289453060181883377972622279203964713014618594895479",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "46636592743319383924405256772168587714503779223013840936712367884124732324660"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $300M one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $3B one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $300M one day after launch?) + YES(Opensea FDV above $3B one day after launch?)"
+    },
+    "9f6a193bb3f2dff9b259a481": {
+      "assumed_floor": "1",
+      "basket_id": "9f6a193bb3f2dff9b259a481",
+      "claim_ids": [
+        "bbbb6a45447e02007911fea3"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "andy-beshear-1768927395504",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Democratic Presidential Nominee 2028",
+            "slug": "andy-beshear-1768927395504",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Democratic Presidential Nominee 2028: Andy Beshear",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x1d519b87999e3d4e90e1e8f57b5eee73a0ba488ff3fdb70867f294733aba84a9",
+          "metadata": {
+            "clob_token_ids": [
+              "26468656392978559668331516709623917078428425933265692717836103090220693717685",
+              "26335362363448644358593284423242327477307616743233875606762153873424287882825"
+            ],
+            "event_id": "30829",
+            "event_slug": "democratic-presidential-nominee-2028",
+            "market_id": "559660",
+            "market_slug": "will-andy-beshear-win-the-2028-democratic-presidential-nomination-832",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "26335362363448644358593284423242327477307616743233875606762153873424287882825",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "26468656392978559668331516709623917078428425933265692717836103090220693717685"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Andy Beshear win the 2028 Democratic presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Democratic Presidential Nominee 2028: Andy Beshear / Will Andy Beshear win the 2028 Democratic presidential nomination?"
+    },
+    "a0618faf12424207b5690cb0": {
+      "assumed_floor": "1",
+      "basket_id": "a0618faf12424207b5690cb0",
+      "claim_ids": [
+        "f43d88c7b13da39de9d2134a"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "netanyahu-out-by-end-of-2026-1768997302182",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "netanyahu-out-by-end-of-2026-1768997302182",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Netanyahu out by end of 2026?",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xd1796c09d0d6f876f8580086ae9808ec991784e3a74b25a1830a25de71a78c96",
+          "metadata": {
+            "clob_token_ids": [
+              "114694726451307654528948558967898493662917070661203465131156925998487819889437",
+              "66255671088804707681511323064315150986307471908131081808279119719218775249892"
+            ],
+            "event_id": "34051",
+            "event_slug": "netanyahu-out-before-2027",
+            "market_id": "567688",
+            "market_slug": "netanyahu-out-before-2027-684-719-226-657",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "66255671088804707681511323064315150986307471908131081808279119719218775249892",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "114694726451307654528948558967898493662917070661203465131156925998487819889437"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Netanyahu out by end of 2026?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Netanyahu out by end of 2026? / Netanyahu out by end of 2026?"
+    },
+    "a083182c08f45dadb5800288": {
+      "assumed_floor": "1",
+      "basket_id": "a083182c08f45dadb5800288",
+      "claim_ids": [
+        "ffb07bb9d144e5e8a94d7906"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "republican-1769089740541",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Which party wins 2028 US Presidential Election?",
+            "slug": "republican-1769089740541",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Which party wins 2028 US Presidential Election?: Republican",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x0a99479228e93524b25676ae69b94bd3f4278a6bca8d8c265c84d24755399cf5",
+          "metadata": {
+            "clob_token_ids": [
+              "67109747366255871599717338045111308888043498275177238365560740200996017915657",
+              "103845791232328975452762372781150730610824357544180691092497335946993481308222"
+            ],
+            "event_id": "33228",
+            "event_slug": "which-party-wins-2028-us-presidential-election",
+            "market_id": "565064",
+            "market_slug": "will-the-republicans-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "103845791232328975452762372781150730610824357544180691092497335946993481308222",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "67109747366255871599717338045111308888043498275177238365560740200996017915657"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will the Republicans win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Which party wins 2028 US Presidential Election?: Republican / Will the Republicans win the 2028 US Presidential Election?"
+    },
+    "a1a522efd34d175c25543b5f": {
+      "assumed_floor": "1",
+      "basket_id": "a1a522efd34d175c25543b5f",
+      "claim_ids": [
+        "548f0c73ba756b94ec84865d"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "jd-vance-1768931335052",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Republican Presidential Nominee 2028",
+            "slug": "jd-vance-1768931335052",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Republican Presidential Nominee 2028: J.D. Vance",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x18b1c135d0a40c5894da9412e77311827d9caf16cf4cd6591b247a34730af919",
+          "metadata": {
+            "clob_token_ids": [
+              "40081275558852222228080198821361202017557872256707631666334039001378518619916",
+              "78633590736077251574794513664747155551297291244492840448622550955320930591622"
+            ],
+            "event_id": "31875",
+            "event_slug": "republican-presidential-nominee-2028",
+            "market_id": "561974",
+            "market_slug": "will-jd-vance-win-the-2028-republican-presidential-nomination",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "78633590736077251574794513664747155551297291244492840448622550955320930591622",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "40081275558852222228080198821361202017557872256707631666334039001378518619916"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Republican Presidential Nominee 2028: J.D. Vance / Will J.D. Vance win the 2028 Republican presidential nomination?"
+    },
+    "ac6406fe625fc36446821d12": {
+      "assumed_floor": "1",
+      "basket_id": "ac6406fe625fc36446821d12",
+      "claim_ids": [
+        "585c646086b4355088d808da"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "republican-1769089740541",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Which party wins 2028 US Presidential Election?",
+            "slug": "republican-1769089740541",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Which party wins 2028 US Presidential Election?: Republican",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xb106a3c9d1c59ed8117493dae6459a3ff79369a8f7cddaf62f4a05828b89195e",
+          "metadata": {
+            "clob_token_ids": [
+              "49084048476353771153083262278964615095037480324537117350127265918750912547378",
+              "1376044590327709616459174469529480611299625159235587466149878628404281805565"
+            ],
+            "event_id": "33228",
+            "event_slug": "which-party-wins-2028-us-presidential-election",
+            "market_id": "565065",
+            "market_slug": "will-the-democrats-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "1376044590327709616459174469529480611299625159235587466149878628404281805565",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "49084048476353771153083262278964615095037480324537117350127265918750912547378"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will the Democrats win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "inverse_complete_set",
+      "title": "INVERSE complete-set: Which party wins 2028 US Presidential Election?: Republican / Will the Democrats win the 2028 US Presidential Election?"
+    },
+    "adf043478497f801790b6baf": {
+      "assumed_floor": "1",
+      "basket_id": "adf043478497f801790b6baf",
+      "claim_ids": [
+        "d738758b64ce6d61e4c18d73"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xb8a8833f60836f1a4860727dfebed0cb0fc59a6f9cd22ec840a2e7f6a7dbb2a3",
+          "metadata": {
+            "clob_token_ids": [
+              "3783874556587832518151104525711027133710881159533628607061884012946071097261",
+              "29716487828077677624936744987136860057352876387602701554356088666423234994000"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "936450",
+            "market_slug": "opensea-fdv-above-2b-one-day-after-launch-771-639-367-482-177-837",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "29716487828077677624936744987136860057352876387602701554356088666423234994000",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "3783874556587832518151104525711027133710881159533628607061884012946071097261"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $2B one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $3B one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $2B one day after launch?) + YES(Opensea FDV above $3B one day after launch?)"
+    },
+    "ae187745ef91ea56c2d25871": {
+      "assumed_floor": "1",
+      "basket_id": "ae187745ef91ea56c2d25871",
+      "claim_ids": [
+        "9785319c48ee7f62f564acf4"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xc20be6636f316125da44ca53f6631cc00086e9fba8e1ad8d9012ae20ee7006a8",
+          "metadata": {
+            "clob_token_ids": [
+              "48038385638420877977396364502718350116889021443391903481044114768441218972760",
+              "7742946842895540103245705204391121242771062476077199058127347573343705347619"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "620682",
+            "market_slug": "opensea-fdv-above-5b-one-day-after-launch-919-666-825-992-543-333",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "7742946842895540103245705204391121242771062476077199058127347573343705347619",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "48038385638420877977396364502718350116889021443391903481044114768441218972760"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $5B one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar1b-one-day-after-launch-1764856992367",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $1B one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $5B one day after launch?) + YES(Opensea FDV above $1B one day after launch?)"
+    },
+    "ae9c479aa5680ca4fa68a539": {
+      "assumed_floor": "1",
+      "basket_id": "ae9c479aa5680ca4fa68a539",
+      "claim_ids": [
+        "1c5948f19c9652c38ef0e7cf"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "alexandria-ocasio-cortez-1768927395488",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Democratic Presidential Nominee 2028",
+            "slug": "alexandria-ocasio-cortez-1768927395488",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Democratic Presidential Nominee 2028: Alexandria Ocasio-Cortez",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xe6bcc2f1dd025ce5e1833190f7c60a71171c94f805df55b9ab0ded695ec93565",
+          "metadata": {
+            "clob_token_ids": [
+              "107064985435494333113391038470401719113272800530429703182710416066774068907304",
+              "65176072261324737856085688071627118509549293922582857186996392180609764586527"
+            ],
+            "event_id": "30829",
+            "event_slug": "democratic-presidential-nominee-2028",
+            "market_id": "559653",
+            "market_slug": "will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "65176072261324737856085688071627118509549293922582857186996392180609764586527",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "107064985435494333113391038470401719113272800530429703182710416066774068907304"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Democratic Presidential Nominee 2028: Alexandria Ocasio-Cortez / Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?"
+    },
+    "b1ae39d5e4d4d965acf044ac": {
+      "assumed_floor": "1",
+      "basket_id": "b1ae39d5e4d4d965acf044ac",
+      "claim_ids": [
+        "7f0be49bd511bd4d10d20c0b"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-lamine-yamal-win-the-2026-ballon-dor-1777994998999",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-lamine-yamal-win-the-2026-ballon-dor-1777994998999",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Lamine Yamal",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xa34edb6c898232378a9cc08744842df2cd89d278ba45b012bed3ac10c7241c4d",
+          "metadata": {
+            "clob_token_ids": [
+              "10466835326554416965099784068156829774726248334728156046559014834812912458273",
+              "115364229170068359509280114761107502298430910856477421813089992309112580316620"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608545",
+            "market_slug": "will-lamine-yamal-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "115364229170068359509280114761107502298430910856477421813089992309112580316620",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "10466835326554416965099784068156829774726248334728156046559014834812912458273"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Lamine Yamal win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Lamine Yamal / Will Lamine Yamal win the 2026 Ballon d'Or?"
+    },
+    "b1ee6da6fafa0132387d8507": {
+      "assumed_floor": "1",
+      "basket_id": "b1ee6da6fafa0132387d8507",
+      "claim_ids": [
+        "35be641e3e149bf1e8cc675e"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0x06cd4673b8fc846667f7c7de93c10d0499767030c5d9b92bfee07dba445c9f55",
+          "metadata": {
+            "clob_token_ids": [
+              "45002865706330666132592395348485552513139680613495603565866307034165415519168",
+              "103636053646450401093766353765470391940053976581673820100904017915649851776012"
+            ],
+            "event_id": "44955",
+            "event_slug": "will-base-launch-a-token-in-2025-341",
+            "market_id": "2491342",
+            "market_slug": "will-base-launch-a-token-by-september-30-2026",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "103636053646450401093766353765470391940053976581673820100904017915649851776012",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "45002865706330666132592395348485552513139680613495603565866307034165415519168"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Base launch a token by September 30, 2026?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "december-31-2026-1779880512277",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Will Base launch a token by __ ?",
+            "slug": "december-31-2026-1779880512277",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will Base launch a token by __ ?: December 31, 2026",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Will Base launch a token by September 30, 2026?) + YES(Will Base launch a token by __ ?: December 31, 2026)"
+    },
+    "b41e528d44b1a8e85f17e713": {
+      "assumed_floor": "1",
+      "basket_id": "b41e528d44b1a8e85f17e713",
+      "claim_ids": [
+        "cda6730cf6113aa0a71c7262"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "democratic-party-1769088464320",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Which party will win the House in 2026?",
+            "slug": "democratic-party-1769088464320",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Which party will win the House in 2026?: Democratic Party",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xd5d9fc47718bd553592d126b1fa5e87183d27f3936975b0c04cc0f2dec1f1bb4",
+          "metadata": {
+            "clob_token_ids": [
+              "83247781037352156539108067944461291821683755894607244160607042790356561625563",
+              "33156410999665902694791064431724433042010245771106314074312009703157423879038"
+            ],
+            "event_id": "32225",
+            "event_slug": "which-party-will-win-the-house-in-2026",
+            "market_id": "562802",
+            "market_slug": "will-the-democratic-party-control-the-house-after-the-2026-midterm-elections",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "33156410999665902694791064431724433042010245771106314074312009703157423879038",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "83247781037352156539108067944461291821683755894607244160607042790356561625563"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will the Democratic Party control the House after the 2026 Midterm elections?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Which party will win the House in 2026?: Democratic Party / Will the Democratic Party control the House after the 2026 Midterm elections?"
+    },
+    "b7f0788adbcde69711e2ca01": {
+      "assumed_floor": "1",
+      "basket_id": "b7f0788adbcde69711e2ca01",
+      "claim_ids": [
+        "0f47a617a5861886ea359b2e"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "june-30-2026-1779880512270",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Will Base launch a token by __ ?",
+            "slug": "june-30-2026-1779880512270",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Base launch a token by __ ?: June 30, 2026",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x06cd4673b8fc846667f7c7de93c10d0499767030c5d9b92bfee07dba445c9f55",
+          "metadata": {
+            "clob_token_ids": [
+              "45002865706330666132592395348485552513139680613495603565866307034165415519168",
+              "103636053646450401093766353765470391940053976581673820100904017915649851776012"
+            ],
+            "event_id": "44955",
+            "event_slug": "will-base-launch-a-token-in-2025-341",
+            "market_id": "2491342",
+            "market_slug": "will-base-launch-a-token-by-september-30-2026",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "103636053646450401093766353765470391940053976581673820100904017915649851776012",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "45002865706330666132592395348485552513139680613495603565866307034165415519168"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will Base launch a token by September 30, 2026?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Will Base launch a token by __ ?: June 30, 2026) + YES(Will Base launch a token by September 30, 2026?)"
+    },
+    "bb9e7b865c2d44fe64c43fa0": {
+      "assumed_floor": "1",
+      "basket_id": "bb9e7b865c2d44fe64c43fa0",
+      "claim_ids": [
+        "66aa0f10a6d54a6ffa2f7728"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "democratic-1769089740520",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Which party wins 2028 US Presidential Election?",
+            "slug": "democratic-1769089740520",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Which party wins 2028 US Presidential Election?: Democratic",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x0a99479228e93524b25676ae69b94bd3f4278a6bca8d8c265c84d24755399cf5",
+          "metadata": {
+            "clob_token_ids": [
+              "67109747366255871599717338045111308888043498275177238365560740200996017915657",
+              "103845791232328975452762372781150730610824357544180691092497335946993481308222"
+            ],
+            "event_id": "33228",
+            "event_slug": "which-party-wins-2028-us-presidential-election",
+            "market_id": "565064",
+            "market_slug": "will-the-republicans-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "103845791232328975452762372781150730610824357544180691092497335946993481308222",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "67109747366255871599717338045111308888043498275177238365560740200996017915657"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will the Republicans win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "inverse_complete_set",
+      "title": "INVERSE complete-set: Which party wins 2028 US Presidential Election?: Democratic / Will the Republicans win the 2028 US Presidential Election?"
+    },
+    "bbaf47ec36623978af65a144": {
+      "assumed_floor": "1",
+      "basket_id": "bbaf47ec36623978af65a144",
+      "claim_ids": [
+        "320f0fd280dba06eed1b4dda"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "pete-buttigieg-1768927395496",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Democratic Presidential Nominee 2028",
+            "slug": "pete-buttigieg-1768927395496",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Democratic Presidential Nominee 2028: Pete Buttigieg",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x4c325469d9b516ef4e6b8f73a81a12607dec075e3c2fd454f91765aaeafc4760",
+          "metadata": {
+            "clob_token_ids": [
+              "91031279171981959197361710127213577102576826515163085396576756946418341946256",
+              "18494065527924073750217237765784380365430319396356251245973222791140100738948"
+            ],
+            "event_id": "30829",
+            "event_slug": "democratic-presidential-nominee-2028",
+            "market_id": "559654",
+            "market_slug": "will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "18494065527924073750217237765784380365430319396356251245973222791140100738948",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "91031279171981959197361710127213577102576826515163085396576756946418341946256"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Pete Buttigieg win the 2028 Democratic presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Democratic Presidential Nominee 2028: Pete Buttigieg / Will Pete Buttigieg win the 2028 Democratic presidential nomination?"
+    },
+    "bc9018ac0287e43df664190c": {
+      "assumed_floor": "1",
+      "basket_id": "bc9018ac0287e43df664190c",
+      "claim_ids": [
+        "b985a29db5445d48a5882d07"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0x448f73e89890ae9d0e42ad0b592f63b53c0ae05d1ca3fa8d80b30027781f1be7",
+          "metadata": {
+            "clob_token_ids": [
+              "82496570332984679554195177789706736795170417640692739176832196524671988217379",
+              "74453252193148717007972627387565739933229360141591660605434616142548704822067"
+            ],
+            "event_id": "34349",
+            "event_slug": "will-trump-resign-by-december-31-2026",
+            "market_id": "568117",
+            "market_slug": "will-trump-resign-by-december-31-2026",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "74453252193148717007972627387565739933229360141591660605434616142548704822067",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "82496570332984679554195177789706736795170417640692739176832196524671988217379"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Trump resign by December 31, 2026?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "trump-out-as-president-before-2027-1768933068297",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "trump-out-as-president-before-2027-1768933068297",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Trump out as President before 2027?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Will Trump resign by December 31, 2026?) + YES(Trump out as President before 2027?)"
+    },
+    "c180866b84148559bf8b0e69": {
+      "assumed_floor": "1",
+      "basket_id": "c180866b84148559bf8b0e69",
+      "claim_ids": [
+        "eee48c9cd20ef9c1ef9640ac"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "marco-rubio-1768931335058",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Republican Presidential Nominee 2028",
+            "slug": "marco-rubio-1768931335058",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Republican Presidential Nominee 2028: Marco Rubio",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x21ad31a46bfaa51650766eff6dc69c866959e32d965ffb116020e37694b6317d",
+          "metadata": {
+            "clob_token_ids": [
+              "13565458761220145250977753098276900790902214604876327357986816739576288755859",
+              "75720156002519829912361786945091022242706922246722836126941546028340974330171"
+            ],
+            "event_id": "31875",
+            "event_slug": "republican-presidential-nominee-2028",
+            "market_id": "561975",
+            "market_slug": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "75720156002519829912361786945091022242706922246722836126941546028340974330171",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "13565458761220145250977753098276900790902214604876327357986816739576288755859"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Republican Presidential Nominee 2028: Marco Rubio / Will Marco Rubio win the 2028 Republican presidential nomination?"
+    },
+    "c2b3290558dcac358ca9ca14": {
+      "assumed_floor": "1",
+      "basket_id": "c2b3290558dcac358ca9ca14",
+      "claim_ids": [
+        "55daa06e89a5ad83b0207698"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "us-recession-by-end-of-2026-1767804297592",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "us-recession-by-end-of-2026-1767804297592",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "US recession by end of 2026?",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xfdc73f10edf0266756686f35b5712cffa828b0940fc015e0426c76c934c2105d",
+          "metadata": {
+            "clob_token_ids": [
+              "100379208559626151022751801118534484742123694725746262280150222742563282755057",
+              "113732820231608904682346496304917888352004831436510840986547065248348999143469"
+            ],
+            "event_id": "48802",
+            "event_slug": "us-recession-by-end-of-2026",
+            "market_id": "609655",
+            "market_slug": "us-recession-by-end-of-2026",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "113732820231608904682346496304917888352004831436510840986547065248348999143469",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "100379208559626151022751801118534484742123694725746262280150222742563282755057"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "US recession by end of 2026?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: US recession by end of 2026? / US recession by end of 2026?"
+    },
+    "c72e6fc486a5f38ea4b0d27c": {
+      "assumed_floor": "1",
+      "basket_id": "c72e6fc486a5f38ea4b0d27c",
+      "claim_ids": [
+        "8ec0aa197f63bb4a30228f15"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "gavin-newsom-1768930592490",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Presidential Election Winner 2028",
+            "slug": "gavin-newsom-1768930592490",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Presidential Election Winner 2028: Gavin Newsom",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x4567b275e6b667a6217f5cb4f06a797d3a1eaf1d0281fb5bc8c75e2046ae7e57",
+          "metadata": {
+            "clob_token_ids": [
+              "98250445447699368679516529207365255018790721464590833209064266254238063117329",
+              "18823838997443878656879952590502524526556504037944392973476854588563571859850"
+            ],
+            "event_id": "31552",
+            "event_slug": "presidential-election-winner-2028",
+            "market_id": "561230",
+            "market_slug": "will-gavin-newsom-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "18823838997443878656879952590502524526556504037944392973476854588563571859850",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "98250445447699368679516529207365255018790721464590833209064266254238063117329"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Gavin Newsom win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Presidential Election Winner 2028: Gavin Newsom / Will Gavin Newsom win the 2028 US Presidential Election?"
+    },
+    "ca4d1bed4afcefca084b8732": {
+      "assumed_floor": "1",
+      "basket_id": "ca4d1bed4afcefca084b8732",
+      "claim_ids": [
+        "f8e6117fdd9841212b832f5d"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xe67c947bf8eeb8dffdeea19806cf266fe65f6d20f3e5bbf5135e11e544fe9b7f",
+          "metadata": {
+            "clob_token_ids": [
+              "55736535775539231856682158017890031261644294952589300517957218393676136917293",
+              "71718402031669298364238907670733752499185585238670546354636156779359681992646"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "618455",
+            "market_slug": "opensea-fdv-above-1b-one-day-after-launch-426-422-754-756-879-328-494",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "71718402031669298364238907670733752499185585238670546354636156779359681992646",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "55736535775539231856682158017890031261644294952589300517957218393676136917293"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $1B one day after launch?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $3B one day after launch?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $1B one day after launch?) + YES(Opensea FDV above $3B one day after launch?)"
+    },
+    "cb10622875978d4d8ba6d434": {
+      "assumed_floor": "1",
+      "basket_id": "cb10622875978d4d8ba6d434",
+      "claim_ids": [
+        "12678d86523484513ab5c103"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "ted-cruz-1768931335071",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Republican Presidential Nominee 2028",
+            "slug": "ted-cruz-1768931335071",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Republican Presidential Nominee 2028: Ted Cruz",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x0ac23db1e56971022bc7e822b907a2466c618b34104ea72bc9fa95e41c86a9c6",
+          "metadata": {
+            "clob_token_ids": [
+              "75602319799101799832214450648958470414659751617273540482126444460192042893239",
+              "67427191791815068910367164354907762897739120962449893449251138341231627575633"
+            ],
+            "event_id": "31875",
+            "event_slug": "republican-presidential-nominee-2028",
+            "market_id": "561989",
+            "market_slug": "will-ted-cruz-win-the-2028-republican-presidential-nomination",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "67427191791815068910367164354907762897739120962449893449251138341231627575633",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "75602319799101799832214450648958470414659751617273540482126444460192042893239"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Ted Cruz win the 2028 Republican presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Republican Presidential Nominee 2028: Ted Cruz / Will Ted Cruz win the 2028 Republican presidential nomination?"
+    },
+    "cb55db79b18af1a5996104b0": {
+      "assumed_floor": "1",
+      "basket_id": "cb55db79b18af1a5996104b0",
+      "claim_ids": [
+        "763eb1e57ed8d3018aea8f96"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "josh-shapiro-1768927395492",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Democratic Presidential Nominee 2028",
+            "slug": "josh-shapiro-1768927395492",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Democratic Presidential Nominee 2028: Josh Shapiro",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c",
+          "metadata": {
+            "clob_token_ids": [
+              "71169839497420596285841847514123589847893415750912355173877524195175834054354",
+              "55290827599553280245963175724940496753557722439999671239772487781170052583987"
+            ],
+            "event_id": "30829",
+            "event_slug": "democratic-presidential-nominee-2028",
+            "market_id": "559655",
+            "market_slug": "will-josh-shapiro-win-the-2028-democratic-presidential-nomination-977",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "55290827599553280245963175724940496753557722439999671239772487781170052583987",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "71169839497420596285841847514123589847893415750912355173877524195175834054354"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Josh Shapiro win the 2028 Democratic presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Democratic Presidential Nominee 2028: Josh Shapiro / Will Josh Shapiro win the 2028 Democratic presidential nomination?"
+    },
+    "cea0f512021ecc70bd66866f": {
+      "assumed_floor": "1",
+      "basket_id": "cea0f512021ecc70bd66866f",
+      "claim_ids": [
+        "1892c4a35bd577a836c770e5"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "jd-vance-1768930592480",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Presidential Election Winner 2028",
+            "slug": "jd-vance-1768930592480",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Presidential Election Winner 2028: JD Vance",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x7ad403c3508f8e3912940fd1a913f227591145ca0614074208e0b962d5fcc422",
+          "metadata": {
+            "clob_token_ids": [
+              "16040015440196279900485035793550429453516625694844857319147506590755961451627",
+              "94476829201604408463453426454480212459887267917122244941405244686637914508323"
+            ],
+            "event_id": "31552",
+            "event_slug": "presidential-election-winner-2028",
+            "market_id": "561229",
+            "market_slug": "will-jd-vance-win-the-2028-us-presidential-election",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "94476829201604408463453426454480212459887267917122244941405244686637914508323",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "16040015440196279900485035793550429453516625694844857319147506590755961451627"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will JD Vance win the 2028 US Presidential Election?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Presidential Election Winner 2028: JD Vance / Will JD Vance win the 2028 US Presidential Election?"
+    },
+    "d6264247a1e90f9d3699dc2a": {
+      "assumed_floor": "1",
+      "basket_id": "d6264247a1e90f9d3699dc2a",
+      "claim_ids": [
+        "b63192374f0a6fe6f5630faf"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "republican-party-1769088464329",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Which party will win the House in 2026?",
+            "slug": "republican-party-1769088464329",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Which party will win the House in 2026?: Republican Party",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xd5d9fc47718bd553592d126b1fa5e87183d27f3936975b0c04cc0f2dec1f1bb4",
+          "metadata": {
+            "clob_token_ids": [
+              "83247781037352156539108067944461291821683755894607244160607042790356561625563",
+              "33156410999665902694791064431724433042010245771106314074312009703157423879038"
+            ],
+            "event_id": "32225",
+            "event_slug": "which-party-will-win-the-house-in-2026",
+            "market_id": "562802",
+            "market_slug": "will-the-democratic-party-control-the-house-after-the-2026-midterm-elections",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "33156410999665902694791064431724433042010245771106314074312009703157423879038",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "83247781037352156539108067944461291821683755894607244160607042790356561625563"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will the Democratic Party control the House after the 2026 Midterm elections?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "inverse_complete_set",
+      "title": "INVERSE complete-set: Which party will win the House in 2026?: Republican Party / Will the Democratic Party control the House after the 2026 Midterm elections?"
+    },
+    "db81210082ede80f40087db7": {
+      "assumed_floor": "1",
+      "basket_id": "db81210082ede80f40087db7",
+      "claim_ids": [
+        "02609d70849479cfb4d78968"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-mohamed-salah-win-the-2026-ballon-dor-1777994998997",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-mohamed-salah-win-the-2026-ballon-dor-1777994998997",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Mohamed Salah",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xf6f3ab86ba22d9d362e2429701722f15115e4a10a3d790c18f88df2ddff7f4ed",
+          "metadata": {
+            "clob_token_ids": [
+              "22345057978170613931592043277589233735172149549017708866084569271517555595376",
+              "906483870487372479858429761450406582967205564885378986322797309932205437063"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608544",
+            "market_slug": "will-mohamed-salah-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "906483870487372479858429761450406582967205564885378986322797309932205437063",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "22345057978170613931592043277589233735172149549017708866084569271517555595376"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Mohamed Salah win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Mohamed Salah / Will Mohamed Salah win the 2026 Ballon d'Or?"
+    },
+    "e1466fb9bcc233a6a40baf2c": {
+      "assumed_floor": "1",
+      "basket_id": "e1466fb9bcc233a6a40baf2c",
+      "claim_ids": [
+        "a211c78a4fff53dd4f153e1f"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-china-invade-taiwan-by-end-of-2026-1768932552478",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "will-china-invade-taiwan-by-end-of-2026-1768932552478",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will China invade Taiwan by end of 2026?",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4",
+          "metadata": {
+            "clob_token_ids": [
+              "94559586571241563470235664821564670251180951772614764383113614156422396181162",
+              "90772332434487149264114862115632028379978765245278600275169585501290867536237"
+            ],
+            "event_id": "34044",
+            "event_slug": "will-china-invade-taiwan-before-2027",
+            "market_id": "567621",
+            "market_slug": "will-china-invade-taiwan-before-2027",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "90772332434487149264114862115632028379978765245278600275169585501290867536237",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "94559586571241563470235664821564670251180951772614764383113614156422396181162"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will China invade Taiwan by end of 2026?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Will China invade Taiwan by end of 2026? / Will China invade Taiwan by end of 2026?"
+    },
+    "e5a343566f740158264bd4c4": {
+      "assumed_floor": "1",
+      "basket_id": "e5a343566f740158264bd4c4",
+      "claim_ids": [
+        "d404b06a231058cf4810a0d1"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-vinicius-junior-win-the-2026-ballon-dor-1777994999002",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-vinicius-junior-win-the-2026-ballon-dor-1777994999002",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Vin\u00edcius J\u00fanior",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x92546439b64eb75474e85860546f9b46d5965be9f6b39d834b5d952f25137ec0",
+          "metadata": {
+            "clob_token_ids": [
+              "87463122783250401770409006373017832501980573239347362136882847193417885543780",
+              "97952862579836119400061130049052339741997214184800200176298039013253952161001"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608546",
+            "market_slug": "will-vincius-jnior-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "97952862579836119400061130049052339741997214184800200176298039013253952161001",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "87463122783250401770409006373017832501980573239347362136882847193417885543780"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Vin\u00edcius J\u00fanior win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Vin\u00edcius J\u00fanior / Will Vin\u00edcius J\u00fanior win the 2026 Ballon d'Or?"
+    },
+    "e5ae2ceddc7797a3645bcb36": {
+      "assumed_floor": "1",
+      "basket_id": "e5ae2ceddc7797a3645bcb36",
+      "claim_ids": [
+        "8ec716c902764393693ff3af"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "will-harry-kane-win-the-2026-ballon-dor-1777994999005",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Ballon d'Or Winner 2026",
+            "slug": "will-harry-kane-win-the-2026-ballon-dor-1777994999005",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Ballon d'Or Winner 2026: Harry Kane",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x12dc2b61723b2a54fc1947a307389b5f32038e7a29a0e936ad1fe410b969d06a",
+          "metadata": {
+            "clob_token_ids": [
+              "72710166409980712002774407052535905861151156175854323762835102340552522606004",
+              "77740376296468109233042620775325425521895874827413068707200627224591548200577"
+            ],
+            "event_id": "48361",
+            "event_slug": "ballon-dor-winner-2026",
+            "market_id": "608547",
+            "market_slug": "will-harry-kane-win-the-2026-ballon-dor",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "77740376296468109233042620775325425521895874827413068707200627224591548200577",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "72710166409980712002774407052535905861151156175854323762835102340552522606004"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Harry Kane win the 2026 Ballon d'Or?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Ballon d'Or Winner 2026: Harry Kane / Will Harry Kane win the 2026 Ballon d'Or?"
+    },
+    "eebd1c46457f8af4245865e1": {
+      "assumed_floor": "1",
+      "basket_id": "eebd1c46457f8af4245865e1",
+      "claim_ids": [
+        "cd4d6a39b91cb57260d7ac4d"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "democratic-party-1769088464320",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Which party will win the House in 2026?",
+            "slug": "democratic-party-1769088464320",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Which party will win the House in 2026?: Democratic Party",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x4e4f77e7dbf4cab666e9a1943674d7ae66348e862df03ea6f44b11eb95731928",
+          "metadata": {
+            "clob_token_ids": [
+              "65139230827417363158752884968303867495725894165574887635816574090175320800482",
+              "17371217118862125782438074585166210555214661810823929795910191856905580975576"
+            ],
+            "event_id": "32225",
+            "event_slug": "which-party-will-win-the-house-in-2026",
+            "market_id": "562803",
+            "market_slug": "will-the-republican-party-control-the-house-after-the-2026-midterm-elections",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "17371217118862125782438074585166210555214661810823929795910191856905580975576",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.01",
+            "yes_token_id": "65139230827417363158752884968303867495725894165574887635816574090175320800482"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Will the Republican Party control the House after the 2026 Midterm elections?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "inverse_complete_set",
+      "title": "INVERSE complete-set: Which party will win the House in 2026?: Democratic Party / Will the Republican Party control the House after the 2026 Midterm elections?"
+    },
+    "fae6c5196481b966a4dd777d": {
+      "assumed_floor": "1",
+      "basket_id": "fae6c5196481b966a4dd777d",
+      "claim_ids": [
+        "ecdec1ecffbf4d038603f34a"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "0xc553d06377f1f3768d3d302748609f5d01c035744dddc327ccc7e55c0067a504",
+          "metadata": {
+            "clob_token_ids": [
+              "59998658781035476778449418646398730088700792908221657065358591513871102835151",
+              "81884166811074002028138369660127588420358639269194135906770008813817544349172"
+            ],
+            "event_id": "34051",
+            "event_slug": "netanyahu-out-before-2027",
+            "market_id": "2555383",
+            "market_slug": "netanyahu-out-by-july-31",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "81884166811074002028138369660127588420358639269194135906770008813817544349172",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "59998658781035476778449418646398730088700792908221657065358591513871102835151"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Netanyahu out by July 31?",
+          "venue": "polymarket"
+        },
+        {
+          "market_id": "netanyahu-out-by-end-of-2026-1768997302182",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "netanyahu-out-by-end-of-2026-1768997302182",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Netanyahu out by end of 2026?",
+          "venue": "limitless"
+        }
+      ],
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Netanyahu out by July 31?) + YES(Netanyahu out by end of 2026?)"
+    },
+    "fb06cd211b1bfae0c694bb90": {
+      "assumed_floor": "1",
+      "basket_id": "fb06cd211b1bfae0c694bb90",
+      "claim_ids": [
+        "f82c6fad6e546c6e29e3ab8e"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "gavin-newsom-1768927395479",
+          "metadata": {
+            "fee": null,
+            "parent_title": "Democratic Presidential Nominee 2028",
+            "slug": "gavin-newsom-1768927395479",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Democratic Presidential Nominee 2028: Gavin Newsom",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75",
+          "metadata": {
+            "clob_token_ids": [
+              "54533043819946592547517511176940999955633860128497669742211153063842200957669",
+              "87854174148074652060467921081181402357467303721471806610111179101805869578687"
+            ],
+            "event_id": "30829",
+            "event_slug": "democratic-presidential-nominee-2028",
+            "market_id": "559652",
+            "market_slug": "will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
+            "minimum_size": "5",
+            "neg_risk": true,
+            "no_token_id": "87854174148074652060467921081181402357467303721471806610111179101805869578687",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "54533043819946592547517511176940999955633860128497669742211153063842200957669"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Democratic Presidential Nominee 2028: Gavin Newsom / Will Gavin Newsom win the 2028 Democratic presidential nomination?"
+    },
+    "fdb36b30458c0d9296132cf4": {
+      "assumed_floor": "1",
+      "basket_id": "fdb36b30458c0d9296132cf4",
+      "claim_ids": [
+        "400a293442872cbf978361ed"
+      ],
+      "confidence": 0.9,
+      "legs": [
+        {
+          "market_id": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+          "metadata": {
+            "fee": null,
+            "parent_title": null,
+            "slug": "opensea-fdv-above-dollar3b-one-day-after-launch-1764857000239",
+            "trade_type": "clob"
+          },
+          "quantity": "1",
+          "side": "yes",
+          "title": "Opensea FDV above $3B one day after launch?",
+          "venue": "limitless"
+        },
+        {
+          "market_id": "0xa75027ddbd883169b0fef4779c912106fe9460536240a1d613d175f04b75ca25",
+          "metadata": {
+            "clob_token_ids": [
+              "10354824396290237452261900772542438328647475212250295212595180489652143431127",
+              "83261092708741880503037907376981005952477099100574431635229306895516342056435"
+            ],
+            "event_id": "52130",
+            "event_slug": "opensea-fdv-above-one-day-after-launch",
+            "market_id": "618456",
+            "market_slug": "opensea-fdv-above-3b-one-day-after-launch-786-419-967-433-241-436",
+            "minimum_size": "5",
+            "neg_risk": false,
+            "no_token_id": "83261092708741880503037907376981005952477099100574431635229306895516342056435",
+            "outcomes": [
+              "Yes",
+              "No"
+            ],
+            "seconds_delay": null,
+            "tick_size": "0.001",
+            "yes_token_id": "10354824396290237452261900772542438328647475212250295212595180489652143431127"
+          },
+          "quantity": "1",
+          "side": "no",
+          "title": "Opensea FDV above $3B one day after launch?",
+          "venue": "polymarket"
+        }
+      ],
+      "template": "equal_complete_set",
+      "title": "EQUAL complete-set: Opensea FDV above $3B one day after launch? / Opensea FDV above $3B one day after launch?"
+    }
+  },
+  "catalog_fingerprints": {
+    "limitless": "9af7a1e6defd13f189841ebeafd2d30c9af8a0c07a8e42e0e403e5ce335f11bf",
+    "polymarket": "53937ca31c702dbdaa362988f5f86e54cb8798fb1d692394f60e6bfeaa669030"
+  },
+  "count": 65,
+  "revision": 1,
+  "schema_version": 2,
+  "updated_at_ns": 1785039255266610000
+}

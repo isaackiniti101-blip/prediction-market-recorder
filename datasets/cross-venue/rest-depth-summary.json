@@ -1,0 +1,92 @@
+{
+  "clearing": {
+    "100": {
+      "count": 4,
+      "share_of_edged_baskets": 1.0,
+      "share_of_universe": 0.06153846153846154
+    },
+    "1000": {
+      "count": 4,
+      "share_of_edged_baskets": 1.0,
+      "share_of_universe": 0.06153846153846154
+    }
+  },
+  "disclaimer": "Cross-venue non-mergeable floor baskets only. Same-venue complete-set / neg-risk baskets are excluded because native merge/redeem can close them. Assumed floors are discoverer mock floors, not protocol-certified F. Depth metrics are quoted executable capacity, not fills or searcher inventory.",
+  "edged_basket_count": 4,
+  "fetched_books": {
+    "errors": 1,
+    "limitless": 44,
+    "polymarket": 56
+  },
+  "median_executable_notional": "5102.9421682",
+  "metric_label": "cross_venue_nonmergeable_rest_quoted_executable_capacity",
+  "mode": "rest_snapshot_max_depth",
+  "note": "One-shot REST books (not live WS). Positive edge is quoted capacity at snapshot time after haircut.",
+  "peak_executable_notional": "9839.2651524",
+  "top_opportunities": [
+    {
+      "basket_id": "19eb527c1608f3535fd83b65",
+      "cost": "5102.9421682",
+      "edge": "0.0000063",
+      "edge_bps": "0.00001228408981650709081535958134",
+      "floor": "5128.5851",
+      "quantity": "5128.5851",
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $500M one day after launch?) + YES(Opensea FDV above $1B one day after launch?)"
+    },
+    {
+      "basket_id": "9b18f775121ed37a7d9c069c",
+      "cost": "9839.2651524",
+      "edge": "0.0000041",
+      "edge_bps": "0.000004146142964045447106759247545",
+      "floor": "9888.7087",
+      "quantity": "9888.7087",
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $300M one day after launch?) + YES(Opensea FDV above $3B one day after launch?)"
+    },
+    {
+      "basket_id": "ca4d1bed4afcefca084b8732",
+      "cost": "4385.6805022",
+      "edge": "0.0000023",
+      "edge_bps": "0.000005218118368749950512953513757",
+      "floor": "4407.7191",
+      "quantity": "4407.7191",
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $1B one day after launch?) + YES(Opensea FDV above $3B one day after launch?)"
+    },
+    {
+      "basket_id": "1a8041cf9ce5dcd001ce2cce",
+      "cost": "2414.068899",
+      "edge": "0.0000015",
+      "edge_bps": "0.000006182507879915418346196453145",
+      "floor": "2426.1999",
+      "quantity": "2426.1999",
+      "template": "subset_floor",
+      "title": "SUBSET floor: NO(Opensea FDV above $300M one day after launch?) + YES(Opensea FDV above $1B one day after launch?)"
+    }
+  ],
+  "universe": {
+    "basket_count": 65,
+    "by_template": {
+      "equal_complete_set": 42,
+      "inverse_complete_set": 5,
+      "subset_floor": 18
+    },
+    "by_venue_pair": {
+      "limitless+polymarket": 65
+    },
+    "disclaimer": "Cross-venue non-mergeable floor baskets only. Same-venue complete-set / neg-risk baskets are excluded because native merge/redeem can close them. Assumed floors are discoverer mock floors, not protocol-certified F. Depth metrics are quoted executable capacity, not fills or searcher inventory.",
+    "kept_claim_count": null,
+    "metric": "cross_venue_nonmergeable_floor_universe",
+    "schema_version": 1,
+    "source_basket_count": null,
+    "source_claim_count": null,
+    "templates_excluded_reason": "same-venue binary_complete_set / exhaustive_all_no are mergeable or not product-shaped for Emmett financing",
+    "templates_included": [
+      "equal_complete_set",
+      "inverse_complete_set",
+      "subset_floor"
+    ]
+  },
+  "universe_basket_count": 65
+}

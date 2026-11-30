@@ -1,0 +1,1176 @@
+{
+  "observed_at": "2026-07-26T23:13:15.539142Z",
+  "fetched": {
+    "limitless": 9,
+    "polymarket": 18,
+    "errors": 0
+  },
+  "limitless_scale": 1000000.0,
+  "pairs": [
+    {
+      "title": "US GDP growth in Q2 2026? \u2014 <1.0%",
+      "verdict": "inverse",
+      "close": "3d 0h",
+      "mid_gap": -0.894,
+      "lim_mid": 0.0555,
+      "poly_mid": 0.9495,
+      "lim_yes_ask_touch": {
+        "price": 0.064,
+        "size": 555.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.054,
+        "size": 6.1
+      },
+      "poly_no_ask_touch": {
+        "price": 0.968,
+        "size": 19.09
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 855.0,
+          "notional": 58.42,
+          "vwap": 0.06832748538011696
+        },
+        "poly_yes_ask": {
+          "size": 571.77,
+          "notional": 70.52934,
+          "vwap": 0.1233526417965266
+        },
+        "poly_no_ask": {
+          "size": 7221.01,
+          "notional": 7166.0696800000005,
+          "vwap": 0.9923916017288441
+        },
+        "lim_no_ask_synth": {
+          "size": 1012.0,
+          "notional": 972.976,
+          "vwap": 0.9614387351778656
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.064,
+            "size": 555.0
+          },
+          {
+            "price": 0.071,
+            "size": 100.0
+          },
+          {
+            "price": 0.073,
+            "size": 100.0
+          },
+          {
+            "price": 0.085,
+            "size": 100.0
+          }
+        ],
+        "lim_no_asks_synth": [
+          {
+            "price": 0.953,
+            "size": 555.0
+          },
+          {
+            "price": 0.961,
+            "size": 101.0
+          },
+          {
+            "price": 0.974,
+            "size": 100.0
+          },
+          {
+            "price": 0.975,
+            "size": 256.0
+          }
+        ],
+        "poly_yes_asks": [
+          {
+            "price": 0.054,
+            "size": 6.1
+          },
+          {
+            "price": 0.063,
+            "size": 35.1
+          },
+          {
+            "price": 0.064,
+            "size": 64.0
+          },
+          {
+            "price": 0.073,
+            "size": 66.0
+          },
+          {
+            "price": 0.075,
+            "size": 80.0
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.968,
+            "size": 19.09
+          },
+          {
+            "price": 0.97,
+            "size": 40.0
+          },
+          {
+            "price": 0.971,
+            "size": 4.84
+          },
+          {
+            "price": 0.973,
+            "size": 40.0
+          },
+          {
+            "price": 0.974,
+            "size": 264.08
+          }
+        ]
+      },
+      "best_arb": {
+        "direction": "lim_yes+poly_yes",
+        "quantity": 571.77,
+        "cost": 107.24001000000003,
+        "haircut": 2.85885,
+        "edge": 461.6711399999999,
+        "edge_bps": 8074.420483760951,
+        "vwap_sum": 0.18755795162390476
+      },
+      "all_arbs": [
+        {
+          "direction": "lim_yes+poly_yes",
+          "quantity": 571.77,
+          "cost": 107.24001000000003,
+          "haircut": 2.85885,
+          "edge": 461.6711399999999,
+          "edge_bps": 8074.420483760951,
+          "vwap_sum": 0.18755795162390476
+        }
+      ]
+    },
+    {
+      "title": "Core PCE YoY - June 2026 \u2014 \u22643.3%",
+      "verdict": "inverse",
+      "close": "3d 14h",
+      "mid_gap": 0.4395,
+      "lim_mid": 0.7195,
+      "poly_mid": 0.28,
+      "lim_yes_ask_touch": {
+        "price": 0.745,
+        "size": 201.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.73,
+        "size": 309.0
+      },
+      "poly_no_ask_touch": {
+        "price": 0.29,
+        "size": 376.23
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 1901.0,
+          "notional": 1417.9450000000002,
+          "vwap": 0.7458942661756971
+        },
+        "poly_yes_ask": {
+          "size": 2341.66,
+          "notional": 1897.7663000000002,
+          "vwap": 0.8104363144094362
+        },
+        "poly_no_ask": {
+          "size": 1083.84,
+          "notional": 336.6669,
+          "vwap": 0.310624169619132
+        },
+        "lim_no_ask_synth": {
+          "size": 1800.0,
+          "notional": 552.4,
+          "vwap": 0.3068888888888889
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.745,
+            "size": 201.0
+          },
+          {
+            "price": 0.746,
+            "size": 1700.0
+          }
+        ],
+        "lim_no_asks_synth": [
+          {
+            "price": 0.306,
+            "size": 200.0
+          },
+          {
+            "price": 0.307,
+            "size": 1600.0
+          }
+        ],
+        "poly_yes_asks": [
+          {
+            "price": 0.73,
+            "size": 309.0
+          },
+          {
+            "price": 0.74,
+            "size": 683.76
+          },
+          {
+            "price": 0.75,
+            "size": 145.91
+          },
+          {
+            "price": 0.77,
+            "size": 10.0
+          },
+          {
+            "price": 0.78,
+            "size": 80.0
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.29,
+            "size": 376.23
+          },
+          {
+            "price": 0.3,
+            "size": 595.55
+          },
+          {
+            "price": 0.36,
+            "size": 49.99
+          },
+          {
+            "price": 0.48,
+            "size": 19.23
+          },
+          {
+            "price": 0.5,
+            "size": 18.0
+          }
+        ]
+      },
+      "best_arb": {
+        "direction": "lim_no+poly_no",
+        "quantity": 1083.84,
+        "cost": 669.2057799999999,
+        "haircut": 5.4192,
+        "edge": 409.21502000000004,
+        "edge_bps": 3775.6035946265138,
+        "vwap_sum": 0.6174396405373487
+      },
+      "all_arbs": [
+        {
+          "direction": "lim_no+poly_no",
+          "quantity": 1083.84,
+          "cost": 669.2057799999999,
+          "haircut": 5.4192,
+          "edge": 409.21502000000004,
+          "edge_bps": 3775.6035946265138,
+          "vwap_sum": 0.6174396405373487
+        }
+      ]
+    },
+    {
+      "title": "UECL, FC Nordsjaelland vs Gais \u2014 FC Nordsjaelland",
+      "verdict": "equivalent",
+      "close": "3d 17h",
+      "mid_gap": 0.46499999999999997,
+      "lim_mid": 0.62,
+      "poly_mid": 0.155,
+      "lim_yes_ask_touch": {
+        "price": 0.644,
+        "size": 69.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.16,
+        "size": 270.0
+      },
+      "poly_no_ask_touch": {
+        "price": 0.85,
+        "size": 5.0
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 969.0,
+          "notional": 644.7360000000001,
+          "vwap": 0.6653622291021672
+        },
+        "poly_yes_ask": {
+          "size": 6390.21,
+          "notional": 1349.3593,
+          "vwap": 0.21116040004945066
+        },
+        "poly_no_ask": {
+          "size": 9459.83,
+          "notional": 8753.125100000001,
+          "vwap": 0.925294122621654
+        },
+        "lim_no_ask_synth": {
+          "size": 575.0,
+          "notional": 234.32399999999998,
+          "vwap": 0.40752
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.644,
+            "size": 69.0
+          },
+          {
+            "price": 0.667,
+            "size": 900.0
+          }
+        ],
+        "lim_no_asks_synth": [
+          {
+            "price": 0.404,
+            "size": 69.0
+          },
+          {
+            "price": 0.408,
+            "size": 506.0
+          }
+        ],
+        "poly_yes_asks": [
+          {
+            "price": 0.16,
+            "size": 270.0
+          },
+          {
+            "price": 0.17,
+            "size": 579.59
+          },
+          {
+            "price": 0.18,
+            "size": 564.78
+          },
+          {
+            "price": 0.19,
+            "size": 771.35
+          },
+          {
+            "price": 0.2,
+            "size": 1302.0
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.85,
+            "size": 5.0
+          },
+          {
+            "price": 0.86,
+            "size": 899.78
+          },
+          {
+            "price": 0.87,
+            "size": 675.59
+          },
+          {
+            "price": 0.88,
+            "size": 580.81
+          },
+          {
+            "price": 0.89,
+            "size": 60.0
+          }
+        ]
+      },
+      "best_arb": {
+        "direction": "poly_yes+lim_no",
+        "quantity": 575.0,
+        "cost": 329.374,
+        "haircut": 2.875,
+        "edge": 242.75099999999998,
+        "edge_bps": 4221.75652173913,
+        "vwap_sum": 0.572824347826087
+      },
+      "all_arbs": [
+        {
+          "direction": "poly_yes+lim_no",
+          "quantity": 575.0,
+          "cost": 329.374,
+          "haircut": 2.875,
+          "edge": 242.75099999999998,
+          "edge_bps": 4221.75652173913,
+          "vwap_sum": 0.572824347826087
+        }
+      ]
+    },
+    {
+      "title": "UECL, Apollon Limassol vs Dila \u2014 Apollon Limassol",
+      "verdict": "inverse",
+      "close": "1d 17h",
+      "mid_gap": -0.18200000000000005,
+      "lim_mid": 0.708,
+      "poly_mid": 0.89,
+      "lim_yes_ask_touch": {
+        "price": 0.722,
+        "size": 1076.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.12,
+        "size": 302.96
+      },
+      "poly_no_ask_touch": {
+        "price": 0.9,
+        "size": 69.0
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 3346.0,
+          "notional": 2439.401,
+          "vwap": 0.7290499103407053
+        },
+        "poly_yes_ask": {
+          "size": 1544.17,
+          "notional": 247.4637,
+          "vwap": 0.16025677224657905
+        },
+        "poly_no_ask": {
+          "size": 6781.82,
+          "notional": 6645.5363,
+          "vwap": 0.9799045536448918
+        },
+        "lim_no_ask_synth": {
+          "size": 1027.0,
+          "notional": 333.7579999999999,
+          "vwap": 0.32498344693281395
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.722,
+            "size": 1076.0
+          },
+          {
+            "price": 0.731,
+            "size": 2000.0
+          },
+          {
+            "price": 0.736,
+            "size": 69.0
+          },
+          {
+            "price": 0.745,
+            "size": 201.0
+          }
+        ],
+        "lim_no_asks_synth": [
+          {
+            "price": 0.306,
+            "size": 100.0
+          },
+          {
+            "price": 0.307,
+            "size": 300.0
+          },
+          {
+            "price": 0.31,
+            "size": 69.0
+          },
+          {
+            "price": 0.312,
+            "size": 100.0
+          },
+          {
+            "price": 0.346,
+            "size": 458.0
+          }
+        ],
+        "poly_yes_asks": [
+          {
+            "price": 0.12,
+            "size": 302.96
+          },
+          {
+            "price": 0.13,
+            "size": 185.73
+          },
+          {
+            "price": 0.14,
+            "size": 222.75
+          },
+          {
+            "price": 0.15,
+            "size": 62.5
+          },
+          {
+            "price": 0.16,
+            "size": 87.32
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.9,
+            "size": 69.0
+          },
+          {
+            "price": 0.91,
+            "size": 5.0
+          },
+          {
+            "price": 0.92,
+            "size": 5.0
+          },
+          {
+            "price": 0.93,
+            "size": 50.53
+          },
+          {
+            "price": 0.94,
+            "size": 385.0
+          }
+        ]
+      },
+      "best_arb": {
+        "direction": "lim_yes+poly_yes",
+        "quantity": 1544.17,
+        "cost": 1366.56797,
+        "haircut": 7.72085,
+        "edge": 169.88118,
+        "edge_bps": 1100.1455798260554,
+        "vwap_sum": 0.8849854420173945
+      },
+      "all_arbs": [
+        {
+          "direction": "lim_yes+poly_yes",
+          "quantity": 1544.17,
+          "cost": 1366.56797,
+          "haircut": 7.72085,
+          "edge": 169.88118,
+          "edge_bps": 1100.1455798260554,
+          "vwap_sum": 0.8849854420173945
+        }
+      ]
+    },
+    {
+      "title": "Core PCE YoY - June 2026 \u2014 3.9%+",
+      "verdict": "inverse",
+      "close": "3d 14h",
+      "mid_gap": -0.9404999999999999,
+      "lim_mid": 0.03,
+      "poly_mid": 0.9704999999999999,
+      "lim_yes_ask_touch": {
+        "price": 0.059,
+        "size": 1000.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.057,
+        "size": 84.69
+      },
+      "poly_no_ask_touch": {
+        "price": 0.998,
+        "size": 15.3
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 2220.0,
+          "notional": 150.2,
+          "vwap": 0.06765765765765765
+        },
+        "poly_yes_ask": {
+          "size": 166.7,
+          "notional": 9.66391,
+          "vwap": 0.057971865626874626
+        },
+        "poly_no_ask": {
+          "size": 271.17,
+          "notional": 270.88353,
+          "vwap": 0.9989435778294059
+        },
+        "lim_no_ask_synth": {
+          "size": 0.0,
+          "notional": 0.0,
+          "vwap": null
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.059,
+            "size": 1000.0
+          },
+          {
+            "price": 0.06,
+            "size": 1000.0
+          },
+          {
+            "price": 0.066,
+            "size": 200.0
+          },
+          {
+            "price": 0.9,
+            "size": 20.0
+          }
+        ],
+        "lim_no_asks_synth": [],
+        "poly_yes_asks": [
+          {
+            "price": 0.057,
+            "size": 84.69
+          },
+          {
+            "price": 0.058,
+            "size": 42.01
+          },
+          {
+            "price": 0.06,
+            "size": 40.0
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.998,
+            "size": 15.3
+          },
+          {
+            "price": 0.999,
+            "size": 255.87
+          }
+        ]
+      },
+      "best_arb": {
+        "direction": "lim_yes+poly_yes",
+        "quantity": 166.7,
+        "cost": 19.499209999999998,
+        "haircut": 0.8334999999999999,
+        "edge": 146.36729,
+        "edge_bps": 8780.281343731254,
+        "vwap_sum": 0.11697186562687462
+      },
+      "all_arbs": [
+        {
+          "direction": "lim_yes+poly_yes",
+          "quantity": 166.7,
+          "cost": 19.499209999999998,
+          "haircut": 0.8334999999999999,
+          "edge": 146.36729,
+          "edge_bps": 8780.281343731254,
+          "vwap_sum": 0.11697186562687462
+        }
+      ]
+    },
+    {
+      "title": "UECL, Ballkani vs Bohemians \u2014 Bohemians",
+      "verdict": "equivalent",
+      "close": "3d 17h",
+      "mid_gap": 0.18050000000000002,
+      "lim_mid": 0.3355,
+      "poly_mid": 0.155,
+      "lim_yes_ask_touch": {
+        "price": 0.341,
+        "size": 379.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.16,
+        "size": 300.0
+      },
+      "poly_no_ask_touch": {
+        "price": 0.85,
+        "size": 5.0
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 548.0,
+          "notional": 192.986,
+          "vwap": 0.35216423357664234
+        },
+        "poly_yes_ask": {
+          "size": 2037.68,
+          "notional": 402.6696,
+          "vwap": 0.19761179380471908
+        },
+        "poly_no_ask": {
+          "size": 5804.08,
+          "notional": 5393.559800000001,
+          "vwap": 0.9292704097807062
+        },
+        "lim_no_ask_synth": {
+          "size": 1091.0,
+          "notional": 776.059,
+          "vwap": 0.7113281393217231
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.341,
+            "size": 379.0
+          },
+          {
+            "price": 0.363,
+            "size": 69.0
+          },
+          {
+            "price": 0.387,
+            "size": 100.0
+          }
+        ],
+        "lim_no_asks_synth": [
+          {
+            "price": 0.67,
+            "size": 33.0
+          },
+          {
+            "price": 0.677,
+            "size": 100.0
+          },
+          {
+            "price": 0.682,
+            "size": 69.0
+          },
+          {
+            "price": 0.719,
+            "size": 889.0
+          }
+        ],
+        "poly_yes_asks": [
+          {
+            "price": 0.16,
+            "size": 300.0
+          },
+          {
+            "price": 0.17,
+            "size": 398.65
+          },
+          {
+            "price": 0.18,
+            "size": 238.44
+          },
+          {
+            "price": 0.19,
+            "size": 133.0
+          },
+          {
+            "price": 0.2,
+            "size": 120.64
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.85,
+            "size": 5.0
+          },
+          {
+            "price": 0.86,
+            "size": 69.0
+          },
+          {
+            "price": 0.87,
+            "size": 333.52
+          },
+          {
+            "price": 0.88,
+            "size": 24.08
+          },
+          {
+            "price": 0.89,
+            "size": 310.0
+          }
+        ]
+      },
+      "best_arb": {
+        "direction": "poly_yes+lim_no",
+        "quantity": 1091.0,
+        "cost": 964.2007000000001,
+        "haircut": 5.455,
+        "edge": 121.3442999999999,
+        "edge_bps": 1112.230064161319,
+        "vwap_sum": 0.8837769935838681
+      },
+      "all_arbs": [
+        {
+          "direction": "poly_yes+lim_no",
+          "quantity": 1091.0,
+          "cost": 964.2007000000001,
+          "haircut": 5.455,
+          "edge": 121.3442999999999,
+          "edge_bps": 1112.230064161319,
+          "vwap_sum": 0.8837769935838681
+        }
+      ]
+    },
+    {
+      "title": "UECL, Atl\u00e8tic Club d'Escaldes vs FC Vaduz \u2014 FC Vaduz",
+      "verdict": "equivalent",
+      "close": "3d 14h",
+      "mid_gap": 0.42750000000000005,
+      "lim_mid": 0.6025,
+      "poly_mid": 0.175,
+      "lim_yes_ask_touch": {
+        "price": 0.626,
+        "size": 69.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.19,
+        "size": 47.29
+      },
+      "poly_no_ask_touch": {
+        "price": 0.84,
+        "size": 126.07
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 343.0,
+          "notional": 217.45800000000003,
+          "vwap": 0.63398833819242
+        },
+        "poly_yes_ask": {
+          "size": 1557.18,
+          "notional": 373.4209,
+          "vwap": 0.23980586701601614
+        },
+        "poly_no_ask": {
+          "size": 4676.59,
+          "notional": 4312.2554,
+          "vwap": 0.9220939616258855
+        },
+        "lim_no_ask_synth": {
+          "size": 245.0,
+          "notional": 105.74,
+          "vwap": 0.43159183673469387
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.626,
+            "size": 69.0
+          },
+          {
+            "price": 0.636,
+            "size": 274.0
+          }
+        ],
+        "lim_no_asks_synth": [
+          {
+            "price": 0.428,
+            "size": 69.0
+          },
+          {
+            "price": 0.433,
+            "size": 176.0
+          }
+        ],
+        "poly_yes_asks": [
+          {
+            "price": 0.19,
+            "size": 47.29
+          },
+          {
+            "price": 0.2,
+            "size": 17.96
+          },
+          {
+            "price": 0.21,
+            "size": 45.21
+          },
+          {
+            "price": 0.22,
+            "size": 89.0
+          },
+          {
+            "price": 0.23,
+            "size": 844.2
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.84,
+            "size": 126.07
+          },
+          {
+            "price": 0.85,
+            "size": 5.0
+          },
+          {
+            "price": 0.86,
+            "size": 21.0
+          },
+          {
+            "price": 0.87,
+            "size": 33.25
+          },
+          {
+            "price": 0.88,
+            "size": 64.41
+          }
+        ]
+      },
+      "best_arb": {
+        "direction": "poly_yes+lim_no",
+        "quantity": 245.0,
+        "cost": 157.8654,
+        "haircut": 1.225,
+        "edge": 85.90960000000001,
+        "edge_bps": 3506.514285714286,
+        "vwap_sum": 0.6443485714285714
+      },
+      "all_arbs": [
+        {
+          "direction": "poly_yes+lim_no",
+          "quantity": 245.0,
+          "cost": 157.8654,
+          "haircut": 1.225,
+          "edge": 85.90960000000001,
+          "edge_bps": 3506.514285714286,
+          "vwap_sum": 0.6443485714285714
+        }
+      ]
+    },
+    {
+      "title": "UECL, Zrinjski vs Valur Reykjavik \u2014 Valur Reykjavik",
+      "verdict": "inverse",
+      "close": "3d 19h",
+      "mid_gap": -0.167,
+      "lim_mid": 0.098,
+      "poly_mid": 0.265,
+      "lim_yes_ask_touch": {
+        "price": 0.114,
+        "size": 338.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.74,
+        "size": 20.0
+      },
+      "poly_no_ask_touch": {
+        "price": 0.27,
+        "size": 312.0
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 407.0,
+          "notional": 46.67400000000001,
+          "vwap": 0.11467813267813269
+        },
+        "poly_yes_ask": {
+          "size": 11803.62,
+          "notional": 9761.8618,
+          "vwap": 0.8270227099821919
+        },
+        "poly_no_ask": {
+          "size": 1601.44,
+          "notional": 496.9757,
+          "vwap": 0.3103305150364672
+        },
+        "lim_no_ask_synth": {
+          "size": 6590.0,
+          "notional": 6284.375999999999,
+          "vwap": 0.9536230652503792
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.114,
+            "size": 338.0
+          },
+          {
+            "price": 0.118,
+            "size": 69.0
+          }
+        ],
+        "lim_no_asks_synth": [
+          {
+            "price": 0.918,
+            "size": 69.0
+          },
+          {
+            "price": 0.954,
+            "size": 6521.0
+          }
+        ],
+        "poly_yes_asks": [
+          {
+            "price": 0.74,
+            "size": 20.0
+          },
+          {
+            "price": 0.75,
+            "size": 491.52
+          },
+          {
+            "price": 0.76,
+            "size": 369.0
+          },
+          {
+            "price": 0.77,
+            "size": 570.0
+          },
+          {
+            "price": 0.78,
+            "size": 321.0
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.27,
+            "size": 312.0
+          },
+          {
+            "price": 0.28,
+            "size": 300.0
+          },
+          {
+            "price": 0.29,
+            "size": 78.0
+          },
+          {
+            "price": 0.3,
+            "size": 109.0
+          },
+          {
+            "price": 0.31,
+            "size": 350.0
+          }
+        ]
+      },
+      "best_arb": {
+        "direction": "lim_yes+poly_yes",
+        "quantity": 407.0,
+        "cost": 351.724,
+        "haircut": 2.035,
+        "edge": 53.241000000000014,
+        "edge_bps": 1308.1326781326786,
+        "vwap_sum": 0.8641867321867321
+      },
+      "all_arbs": [
+        {
+          "direction": "lim_yes+poly_yes",
+          "quantity": 407.0,
+          "cost": 351.724,
+          "haircut": 2.035,
+          "edge": 53.241000000000014,
+          "edge_bps": 1308.1326781326786,
+          "vwap_sum": 0.8641867321867321
+        }
+      ]
+    },
+    {
+      "title": "UECL, Sutjeska vs ML Vitebsk \u2014 Sutjeska",
+      "verdict": "equivalent",
+      "close": "3d 19h",
+      "mid_gap": -0.03149999999999997,
+      "lim_mid": 0.2985,
+      "poly_mid": 0.32999999999999996,
+      "lim_yes_ask_touch": {
+        "price": 0.336,
+        "size": 150.0
+      },
+      "poly_yes_ask_touch": {
+        "price": 0.35,
+        "size": 80.0
+      },
+      "poly_no_ask_touch": {
+        "price": 0.69,
+        "size": 17.25
+      },
+      "depth_top": {
+        "lim_yes_ask": {
+          "size": 219.0,
+          "notional": 74.89500000000001,
+          "vwap": 0.3419863013698631
+        },
+        "poly_yes_ask": {
+          "size": 552.0200000000001,
+          "notional": 200.35689999999997,
+          "vwap": 0.36295224810695254
+        },
+        "poly_no_ask": {
+          "size": 1516.67,
+          "notional": 1219.8708000000001,
+          "vwap": 0.8043086498710993
+        },
+        "lim_no_ask_synth": {
+          "size": 509.0,
+          "notional": 379.939,
+          "vwap": 0.746442043222004
+        }
+      },
+      "levels": {
+        "lim_yes_asks": [
+          {
+            "price": 0.336,
+            "size": 150.0
+          },
+          {
+            "price": 0.355,
+            "size": 69.0
+          }
+        ],
+        "lim_no_asks_synth": [
+          {
+            "price": 0.715,
+            "size": 69.0
+          },
+          {
+            "price": 0.72,
+            "size": 34.0
+          },
+          {
+            "price": 0.754,
+            "size": 406.0
+          }
+        ],
+        "poly_yes_asks": [
+          {
+            "price": 0.35,
+            "size": 80.0
+          },
+          {
+            "price": 0.36,
+            "size": 418.36
+          },
+          {
+            "price": 0.38,
+            "size": 8.0
+          },
+          {
+            "price": 0.4,
+            "size": 13.33
+          },
+          {
+            "price": 0.41,
+            "size": 20.33
+          }
+        ],
+        "poly_no_asks": [
+          {
+            "price": 0.69,
+            "size": 17.25
+          },
+          {
+            "price": 0.7,
+            "size": 69.0
+          },
+          {
+            "price": 0.72,
+            "size": 19.75
+          },
+          {
+            "price": 0.73,
+            "size": 34.75
+          },
+          {
+            "price": 0.74,
+            "size": 38.25
+          }
+        ]
+      },
+      "best_arb": null,
+      "all_arbs": []
+    }
+  ]
+}
