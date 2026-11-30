@@ -4,7 +4,7 @@ The market-data pipeline behind [Emmett Labs](https://github.com/Emmett-Labs)
 research on capital locked in prediction-market positions. "Rika" is its
 internal name and the Python package name.
 
-Also here: [`prototype/`](prototype/) (reference identity codec and model batch runner for checking market relationships) and [`datasets/`](datasets/) (outputs from the July 2026 runs).
+Also here: [`prototype/`](prototype/) (reference identity codec and model batch runner for checking market relationships), [`public-collect/`](public-collect/) (sharded collection tasks and the wallet-basket studies), and [`datasets/`](datasets/) (outputs from the July 2026 runs).
 
 Rika records the highest-fidelity public feed each supported venue exposes
 without evading rate limits. It supports Polymarket, Opinion, Limitless, and
